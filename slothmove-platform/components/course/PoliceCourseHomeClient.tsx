@@ -14,6 +14,7 @@ export type HomeSubject = {
   href: string;
   setCount: number;
   drills: HomeSet[];
+  fullSets: HomeSet[];
 };
 
 type Scores = Record<string, number>;
@@ -72,7 +73,8 @@ export function PoliceCourseHomeClient({
   subjects: HomeSubject[];
 }) {
   const drills = subjects.flatMap((subject) => subject.drills);
-  const scores = useLatestScores([...mocks, ...miniMocks, ...drills].map((item) => item.id));
+  const fullSets = subjects.flatMap((subject) => subject.fullSets);
+  const scores = useLatestScores([...mocks, ...miniMocks, ...drills, ...fullSets].map((item) => item.id));
   const done = (items: HomeSet[]) => items.some((item) => scores[item.id] !== undefined);
   const firstOpen = (items: HomeSet[]) => items.find((item) => scores[item.id] === undefined) ?? items[0];
 
@@ -145,6 +147,7 @@ export function PoliceCourseHomeClient({
 
         <nav className={styles.jump} aria-label="ไปยังส่วน">
           <a href="#mock">Mock Test</a>
+          {fullSets.length ? <a href="#full">สนามจริงรายวิชา</a> : null}
           <a href="#mini">Mini Mock</a>
           <a href="#drill">Mini Drill รายวิชา</a>
           <a href="#subjects">คลังข้อสอบรายวิชา</a>
@@ -167,6 +170,40 @@ export function PoliceCourseHomeClient({
                 );
               })}
             </ol>
+          </section>
+        ) : null}
+
+        {fullSets.length ? (
+          <section className={styles.section} aria-labelledby="full">
+            <SectionHead id="full" kicker="ซ้อมทีละวิชา" title="สนามจริงรายวิชา" meta="จำนวนข้อเท่าข้อสอบจริง เลือกทำเฉพาะวิชาที่อยากซ้อม · ชุดที่ 1–7 ตรงกับ Mock Test ชุดเดียวกัน" />
+            <div className={styles.fullGrid}>
+              {subjects.filter((subject) => subject.fullSets.length).map((subject) => (
+                <div className={styles.drillRow} key={subject.id}>
+                  <span className={styles.drillIcon} aria-hidden="true"><SubjectIcon subjectId={subject.id} size={20} /></span>
+                  <strong className={styles.drillName}>
+                    {subject.title}
+                    <small className={styles.fullMeta}>{subject.fullSets[0].questions} ข้อ · {subject.fullSets[0].minutes} นาที</small>
+                  </strong>
+                  <span className={styles.fullCells}>
+                    {subject.fullSets.map((set, index) => {
+                      const score = scores[set.id];
+                      const no = setNo(set.title, index + 1);
+                      return (
+                        <Link
+                          key={set.id}
+                          href={set.href}
+                          className={`${styles.cell} ${tone(score)}`}
+                          aria-label={`${subject.title} ${set.questions} ข้อ ชุด ${no}${score !== undefined ? ` คะแนนล่าสุด ${score}%` : ''}`}
+                        >
+                          <b>ชุด {no}</b>
+                          <small>{score !== undefined ? `${score}%` : `${set.questions} ข้อ`}</small>
+                        </Link>
+                      );
+                    })}
+                  </span>
+                </div>
+              ))}
+            </div>
           </section>
         ) : null}
 

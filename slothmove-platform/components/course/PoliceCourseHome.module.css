@@ -147,6 +147,15 @@
 .cell.good, .cell.ok, .cell.low { border-color: color-mix(in srgb, var(--tone) 45%, #fff); background: color-mix(in srgb, var(--tone) 7%, #fff); }
 .cell.good small, .cell.ok small, .cell.low small { color: var(--tone); }
 
+/* สนามจริงรายวิชา: one row per subject, 7 sets that wrap on small screens */
+.fullGrid { display: grid; grid-template-columns: minmax(0, 1fr); }
+.fullCells { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; }
+.fullMeta { display: block; color: var(--muted); font-size: 12.5px; font-weight: 700; }
+@media (max-width: 720px) {
+  .fullGrid .drillRow { grid-template-columns: 36px minmax(0, 1fr); }
+  .fullCells { grid-column: 1 / -1; justify-content: flex-start; gap: 6px; }
+}
+
 /* Subjects */
 .subjectGrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
 .subject {

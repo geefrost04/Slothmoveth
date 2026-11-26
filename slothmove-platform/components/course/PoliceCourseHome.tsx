@@ -31,9 +31,10 @@ function toSet(examSet: CatalogExamSet, href: string): HomeSet {
 
 // Police course landing: Mock Test, Mini Mock, Mini Drill and subjects as separate sections.
 export async function PoliceCourseHome({ course }: { course: CourseConfig }) {
-  const [mockSets, miniSets, ...subjectCatalogs] = await Promise.all([
+  const [mockSets, miniSets, fullSets, ...subjectCatalogs] = await Promise.all([
     safeCatalog(course.id, 'mock_test'),
     safeCatalog(course.id, 'mini_mock'),
+    safeCatalog(course.id, 'subject_full'),
     ...SUBJECTS.map((subject) => safeCatalog(course.id, subject.id))
   ]);
 
@@ -52,6 +53,11 @@ export async function PoliceCourseHome({ course }: { course: CourseConfig }) {
     setCount: subjectCatalogs[index].length,
     drills: drills
       .filter((examSet) => examSet.title.includes(subject.drillKey))
+      .sort(byId)
+      .map((examSet) => toSet(examSet, miniHref(examSet))),
+    // สนามจริงรายวิชา: one subject at the real exam's question count, split from each Mock Test
+    fullSets: fullSets
+      .filter((examSet) => examSet.title.includes(`· ${subject.title} `))
       .sort(byId)
       .map((examSet) => toSet(examSet, miniHref(examSet)))
   }));
