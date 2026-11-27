@@ -770,7 +770,7 @@ export function StudySheetReader({ bundle, current }: { bundle: StudySheetBundle
   const dek = lesson ? lesson.lead : currentIndex === 0 ? sheet.description : '';
 
   return (
-    <div className={`${styles.readerShell} ${isCustomSheet ? styles.computerReader : ''} ${frame.frame} study-sheet-print-root`} style={local ? localTheme(local) : undefined}>
+    <div className={`${styles.readerShell} ${isCustomSheet ? styles.computerReader : ''} ${frame.frame} ${sheet.course_id === 'pat' ? 'reading-layout' : ''} study-sheet-print-root`} style={local ? localTheme(local) : undefined}>
       <BackToTopButton />
       <div className={`${frame.layout} ${outline.length ? '' : frame.noRail}`}>
         <aside className={frame.nav} aria-label="สารบัญชีทสรุป">
@@ -838,7 +838,7 @@ export function StudySheetReader({ bundle, current }: { bundle: StudySheetBundle
               </details>
             ) : null}
 
-            {lesson ? <LessonView lesson={lesson} inReader /> : null}
+            {lesson ? <LessonView lesson={lesson} inReader reading={sheet.course_id === 'pat'} /> : null}
             {mathLesson && current.slug === 'chapter-01' ? <SeriesLesson assets={assets} /> : null}
             {mathLesson && current.slug === 'chapter-02' ? <AnalogyLesson assets={assets} /> : null}
             {usesMarkdown ? <SafeMarkdown content={current.content_md} assets={assets} id={current.slug} anchors /> : null}
@@ -863,7 +863,7 @@ export function StudySheetReader({ bundle, current }: { bundle: StudySheetBundle
             {(() => {
               const printLesson = lessonFor(section.slug);
               return printLesson
-                ? <LessonView lesson={printLesson} />
+                ? <LessonView lesson={printLesson} reading={sheet.course_id === 'pat'} />
                 : <SafeMarkdown content={section.content_md} assets={assets} id={`print-${section.slug}`} />;
             })()}
           </section>

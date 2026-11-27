@@ -285,3 +285,41 @@
 
 /* Jump targets for the "ในบทนี้" outline */
 .anchor, .lesson > section[id] { scroll-margin-top: 96px; }
+
+
+/* ===== Reading layout (กทท.): long-form, calm, no marker highlight ===== */
+:global(.reading-layout) .hl { background: none; padding: 0; color: var(--sl-ink, #1b2333); font-weight: 700; }
+:global(.reading-layout) .callout .hl, :global(.reading-layout) .table td .hl { color: inherit; }
+.reading { gap: 30px; font-size: 16.5px; }
+.reading .notebook { background: #fff; background-image: none; }
+.reading .section { padding: 24px 24px 26px; border-radius: 18px; box-shadow: none; }
+.reading .sectionHeader { margin-bottom: 16px; }
+.reading .sectionHeader h2 { font-size: clamp(21px, 2.6vw, 25px); }
+.reading .sectionHeader > div > p { font-size: 16px; line-height: 1.85; color: var(--sl-body); }
+.reading .sectionEyebrow { letter-spacing: .04em; }
+.explain { display: grid; gap: 12px; margin-top: 12px; }
+.explain p { margin: 0 !important; color: var(--sl-body); font-size: 16.5px !important; line-height: 1.9 !important; }
+.reading .card { box-shadow: none; }
+.reading .card ul, .reading .compareSide ul { font-size: 15.5px; line-height: 1.75; }
+.reading .card li::before, .reading .compareSide li::before { content: '•'; font-weight: 900; }
+.reading .table { font-size: 15.5px; }
+.reading .table td { line-height: 1.75; }
+.reading .table td strong { color: var(--sl-ink); }
+.reading .callout { transform: none; border-radius: 0 14px 14px 0; border-left: 4px solid var(--sl-maroon); box-shadow: none; }
+.reading .callout::before { display: none; }
+.reading .callout_tip { background: var(--sl-maroon-soft); }
+.reading .callout_warn { background: #fdf1ec; border-left-color: #c2583a; }
+.reading .callout_law { background: #f2f6fd; }
+.reading .callout p { font-size: 16px; line-height: 1.8; }
+.reading .steps::before { opacity: .25; }
+.reading .steps li p { font-size: 15.5px; line-height: 1.75; }
+.reading .recallTiles > div > strong { font-weight: 600; }
+@media (max-width: 720px) {
+  .reading .table tr { padding: 10px 0 12px; }
+  .reading .table tbody tr:nth-child(even) td { background: transparent; }
+  .reading .table td:first-child::before { display: none; }
+  .reading .table td:first-child { font-size: 16.5px; padding-bottom: 4px; }
+  .reading .table td { font-size: 15px; display: grid; grid-template-columns: 96px 1fr; gap: 10px; align-items: baseline; }
+  .reading .table td:first-child { display: block; }
+  .reading .table td::before { font-size: 12.5px; font-weight: 600; }
+}

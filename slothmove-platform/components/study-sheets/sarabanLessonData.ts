@@ -13,7 +13,23 @@ export type LessonBlock =
   | { type: 'numbers'; eyebrow?: string; title: string; intro?: string; items: { value: string; unit?: string; label: string }[] }
   | { type: 'compare'; eyebrow?: string; title: string; intro?: string; left: { title: string; points: string[] }; right: { title: string; points: string[] }; verdict?: string }
   | { type: 'letter'; eyebrow?: string; title: string; intro?: string; noCrest?: boolean; lines: { pin: string; label: string; sample: string; rule: string; align?: 'left' | 'center' | 'right' | 'indent' }[] }
-  | { type: 'callout'; tone: 'tip' | 'warn' | 'law'; title: string; body: string };
+  | { type: 'callout'; tone: 'tip' | 'warn' | 'law'; title: string; body: string }
+  | { type: 'diagram'; title: string; badge?: string; foot?: string; diagram: Diagram };
+
+// Optional explanation paragraphs shown under a block's heading (used by the reading layout, e.g. กทท.).
+export type LessonBlockWithBody = LessonBlock & { explain?: string[] };
+
+// "Premium" visual explanations (rendered by PremiumDiagram.tsx). Tones: main = filled accent, warm = amber, soft = tinted.
+export type DiagramTone = 'main' | 'warm' | 'soft';
+export type Diagram =
+  | { kind: 'timeline'; items: { when: string; text: string }[] }
+  | { kind: 'tree'; levels: { label: string; boxes: { title: string; sub?: string; here?: boolean; dim?: boolean }[] }[] }
+  | { kind: 'groups'; groups: { title: string; chips: { text: string; tone?: DiagramTone }[] }[]; legend?: { tone: DiagramTone; text: string }[] }
+  | { kind: 'relation'; sources: { title: string; sub?: string; edge: string; dashed?: boolean }[]; target: { title: string; sub?: string } }
+  | { kind: 'flow'; steps: { title: string; sub?: string; who?: string; tone?: DiagramTone }[] }
+  | { kind: 'matrix'; cols?: number; cells: { title: string; points: string[]; tone?: DiagramTone }[] }
+  | { kind: 'formula'; parts: { text: string; label: string }[]; result?: string }
+  | { kind: 'bars'; unit?: string; items: { label: string; value: number; note?: string }[] };
 
 export type SarabanLesson = {
   slug: string;
@@ -25,7 +41,7 @@ export type SarabanLesson = {
   lead: string;
   formula: { label: string; value: string; note: string };
   recall: { label: string; value: string }[];
-  blocks: LessonBlock[];
+  blocks: LessonBlockWithBody[];
   traps: { wrong: string; right: string }[];
   quiz: { q: string; choices: string[]; answer: number; why: string }[];
   summary: string;
@@ -752,7 +768,7 @@ export function sarabanLessonOutline(slug: string) {
 
 export function lessonOutline(lesson: SarabanLesson) {
   const items = lesson.blocks
-    .filter((block) => block.type !== 'callout')
+    .filter((block) => block.type !== 'callout' && block.type !== 'diagram')
     .map((block, index) => ({ id: `h-${index + 1}`, title: block.title }));
   if (lesson.traps.length) items.push({ id: 'h-traps', title: 'จุดที่ข้อสอบชอบหลอก' });
   if (lesson.quiz.length) items.push({ id: 'h-quiz', title: 'ลองตอบท้ายบท' });

@@ -4,9 +4,10 @@ import { useState } from 'react';
 import { Rich } from './RichText';
 import shared from './StudySheetReader.module.css';
 import styles from './SarabanLesson.module.css';
-import { SARABAN_LESSONS, type LessonBlock, type SarabanLesson } from './sarabanLessonData';
+import { SARABAN_LESSONS, type LessonBlockWithBody as LessonBlock, type SarabanLesson } from './sarabanLessonData';
+import { PremiumDiagram } from './PremiumDiagram';
 
-function SectionHeader({ index, eyebrow, title, intro }: { index: number; eyebrow?: string; title: string; intro?: string }) {
+function SectionHeader({ index, eyebrow, title, intro, explain }: { index: number; eyebrow?: string; title: string; intro?: string; explain?: string[] }) {
   return (
     <div className={styles.sectionHeader}>
       <span className={styles.sectionIndex}>{String(index).padStart(2, '0')}</span>
@@ -14,6 +15,7 @@ function SectionHeader({ index, eyebrow, title, intro }: { index: number; eyebro
         {eyebrow ? <span className={styles.sectionEyebrow}>{eyebrow}</span> : null}
         <h2>{title}</h2>
         {intro ? <p><Rich text={intro} /></p> : null}
+        {explain?.length ? <div className={styles.explain}>{explain.map((para, i) => <p key={i}><Rich text={para} /></p>)}</div> : null}
       </div>
     </div>
   );
@@ -24,7 +26,7 @@ function Block({ block, index }: { block: LessonBlock; index: number }) {
     case 'code':
       return (
         <section className={`${styles.section} ${styles.notebook}`}>
-          <SectionHeader index={index} eyebrow={block.eyebrow} title={block.title} intro={block.intro} />
+          <SectionHeader index={index} eyebrow={block.eyebrow} title={block.title} intro={block.intro} explain={block.explain} />
           <div className={styles.codeStrip}>
             {block.parts.map((part, partIndex) => (
               <div className={styles.codePart} key={`${part.text}-${partIndex}`} style={{ ['--part' as string]: part.color }}>
@@ -39,7 +41,7 @@ function Block({ block, index }: { block: LessonBlock; index: number }) {
     case 'mindmap':
       return (
         <section className={`${styles.section} ${styles.notebook}`}>
-          <SectionHeader index={index} eyebrow="Mind map" title={block.title} />
+          <SectionHeader index={index} eyebrow="Mind map" title={block.title} explain={block.explain} />
           <div className={styles.mindmap}>
             <div className={styles.mindCenter}><span>{block.center}</span></div>
             <div className={styles.mindBranches}>
@@ -56,7 +58,7 @@ function Block({ block, index }: { block: LessonBlock; index: number }) {
     case 'cards':
       return (
         <section className={`${styles.section} ${styles.notebook}`}>
-          <SectionHeader index={index} eyebrow={block.eyebrow} title={block.title} intro={block.intro} />
+          <SectionHeader index={index} eyebrow={block.eyebrow} title={block.title} intro={block.intro} explain={block.explain} />
           <div className={styles.cardGrid}>
             {block.items.map((item) => (
               <article className={styles.card} key={item.name} style={item.accent ? { borderTopColor: item.accent } : undefined}>
@@ -77,7 +79,7 @@ function Block({ block, index }: { block: LessonBlock; index: number }) {
     case 'table':
       return (
         <section className={styles.section}>
-          <SectionHeader index={index} eyebrow={block.eyebrow} title={block.title} intro={block.intro} />
+          <SectionHeader index={index} eyebrow={block.eyebrow} title={block.title} intro={block.intro} explain={block.explain} />
           <div className={styles.tableWrap}>
             <table className={styles.table}>
               <thead>
@@ -100,7 +102,7 @@ function Block({ block, index }: { block: LessonBlock; index: number }) {
     case 'steps':
       return (
         <section className={styles.section}>
-          <SectionHeader index={index} eyebrow={block.eyebrow} title={block.title} intro={block.intro} />
+          <SectionHeader index={index} eyebrow={block.eyebrow} title={block.title} intro={block.intro} explain={block.explain} />
           <ol className={styles.steps}>
             {block.items.map((item, stepIndex) => (
               <li key={item.title}>
@@ -117,7 +119,7 @@ function Block({ block, index }: { block: LessonBlock; index: number }) {
     case 'numbers':
       return (
         <section className={styles.section}>
-          <SectionHeader index={index} eyebrow={block.eyebrow} title={block.title} intro={block.intro} />
+          <SectionHeader index={index} eyebrow={block.eyebrow} title={block.title} intro={block.intro} explain={block.explain} />
           <div className={styles.numberGrid}>
             {block.items.map((item) => (
               <div className={styles.numberTile} key={item.label}>
@@ -131,7 +133,7 @@ function Block({ block, index }: { block: LessonBlock; index: number }) {
     case 'compare':
       return (
         <section className={styles.section}>
-          <SectionHeader index={index} eyebrow={block.eyebrow} title={block.title} intro={block.intro} />
+          <SectionHeader index={index} eyebrow={block.eyebrow} title={block.title} intro={block.intro} explain={block.explain} />
           <div className={styles.compare}>
             {[block.left, block.right].map((side) => (
               <div className={styles.compareSide} key={side.title}>
@@ -146,7 +148,7 @@ function Block({ block, index }: { block: LessonBlock; index: number }) {
     case 'letter':
       return (
         <section className={styles.section}>
-          <SectionHeader index={index} eyebrow={block.eyebrow} title={block.title} intro={block.intro} />
+          <SectionHeader index={index} eyebrow={block.eyebrow} title={block.title} intro={block.intro} explain={block.explain} />
           <div className={styles.letterLayout}>
             <div className={styles.letterPaper} aria-label={block.title}>
               {block.noCrest ? null : <div className={styles.letterCrest} aria-hidden="true"><span>ครุฑ</span><small>สูง 3 ซม.</small></div>}
@@ -181,6 +183,8 @@ function Block({ block, index }: { block: LessonBlock; index: number }) {
           </div>
         </aside>
       );
+    case 'diagram':
+      return <PremiumDiagram block={block} />;
     default:
       return null;
   }
@@ -218,11 +222,12 @@ export function SarabanLessonView({ slug, inReader = false }: { slug: string; in
 
 // Note-style lesson for any subject (saraban, computer).
 // inReader: the page header already shows the title and key formula, so the lesson skips its own hero.
-export function LessonView({ lesson, inReader = false }: { lesson: SarabanLesson; inReader?: boolean }) {
+// reading: calmer long-form layout (no marker highlight, larger type, explanation paragraphs) used by กทท.
+export function LessonView({ lesson, inReader = false, reading = false }: { lesson: SarabanLesson; inReader?: boolean; reading?: boolean }) {
   let sectionIndex = 0;
 
   return (
-    <div className={`${shared.seriesLesson} ${styles.lesson}`}>
+    <div className={`${shared.seriesLesson} ${styles.lesson} ${reading ? styles.reading : ''}`}>
       {inReader ? null : <section className={`${shared.lessonHero} ${styles.hero}`}>
         <div>
           <span className={shared.lessonKicker}>{lesson.kicker}</span>
@@ -252,7 +257,7 @@ export function LessonView({ lesson, inReader = false }: { lesson: SarabanLesson
       </section>
 
       {lesson.blocks.map((block, index) => {
-        if (block.type === 'callout') return <Block block={block} index={sectionIndex} key={`${block.type}-${index}`} />;
+        if (block.type === 'callout' || block.type === 'diagram') return <Block block={block} index={sectionIndex} key={`${block.type}-${index}`} />;
         sectionIndex += 1;
         return <div id={`h-${sectionIndex}`} className={styles.anchor} key={`${block.type}-${index}`}><Block block={block} index={sectionIndex} /></div>;
       })}
