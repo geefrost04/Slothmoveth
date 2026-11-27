@@ -8,6 +8,9 @@ import { LESSONS as SOE } from './pat/soe';
 import { LESSONS as INVEST } from './pat/invest';
 import { LESSONS as PRACTICAL } from './pat/practical';
 import { LESSONS as INTERVIEW } from './pat/interview';
+import { LESSONS as PAT_GENERAL } from './pat/general';
+import { LESSONS as PAT_THAI } from './pat/thai';
+import { LESSONS as PAT_ENGLISH } from './pat/english';
 import TOPICS from './patTopics.json';
 import { thaiWrapDeep } from '@/lib/thaiText';
 
@@ -22,7 +25,10 @@ const SOURCES: Record<string, NoteLesson[]> = {
   'pat-soe': SOE,
   'pat-invest': INVEST,
   'pat-practical': PRACTICAL,
-  'pat-interview': INTERVIEW
+  'pat-interview': INTERVIEW,
+  'pat-general': PAT_GENERAL,
+  'pat-thai': PAT_THAI,
+  'pat-english': PAT_ENGLISH
 };
 
 function resolve(refs: string[][]): NoteLesson[] {

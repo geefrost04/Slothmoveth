@@ -10,13 +10,13 @@
     "content_format": "lesson",
     "version": 1,
     "status": "published",
-    "section_count": 4,
-    "chapter_count": 4,
+    "section_count": 5,
+    "chapter_count": 5,
     "intro_md": "# วิธีใช้โน้ตนี้\n\n* เนื้อหาสำหรับสอบ กทท. นักวิชาการ 6 (ประกาศรับสมัคร 25 ก.ย. 2569): ไวยากรณ์ คำศัพท์ บทสนทนา และการอ่าน\n* อ่านกล่อง **\"จำให้ได้ก่อน\"** ก่อนทุกบท แล้วลองตอบ **แบบฝึกท้ายบท**",
     "references_md": "## แหล่งอ้างอิง\n\n- ประกาศการท่าเรือแห่งประเทศไทย เรื่อง รับสมัครบุคคลทั่วไปเพื่อสอบคัดเลือกเข้าเป็นพนักงานการท่าเรือแห่งประเทศไทย ในตำแหน่งนักวิชาการ 6 สังกัดกองแผนวิสาหกิจ ฝ่ายกลยุทธ์องค์กร ลงวันที่ 25 กันยายน 2569",
     "recommended_renderer": "lesson",
     "metadata": {},
-    "updated_at": "2026-11-11T01:53:30.511Z"
+    "updated_at": "2026-11-27T15:23:45.793Z"
   },
   "sections": [
     {
@@ -25,10 +25,10 @@
       "section_type": "chapter",
       "chapter_no": 1,
       "slug": "lesson-01",
-      "title": "Tenses · Subject-Verb Agreement · Passive Voice",
+      "title": "Tenses · Subject-Verb Agreement · Passive Voice · Gerund/Infinitive",
       "sort_order": 1,
       "visual_placeholders": [],
-      "content_md": "# Tenses · Subject-Verb Agreement · Passive Voice\n\n**since/for → have+V3** · **ago/last/yesterday → V2** · **by + อนาคต → will have+V3** · ประธานแท้ (ตัด of/as well as) · **Neither...nor ตามตัวหลัง** · **The number of = เอกพจน์** · Passive = **be + V3**"
+      "content_md": "# Tenses · Subject-Verb Agreement · Passive Voice · Gerund/Infinitive\n\n**since/for → have+V3** · **ago/last/yesterday → V2** · **by + อนาคต → will have+V3** · ประธานแท้ (ตัด of/as well as) · **Neither...nor ตามตัวหลัง** · **The number of = เอกพจน์** · Passive = **be + V3** · **หลัง preposition → V-ing** · suggest/avoid/postpone + V-ing · plan/decide/aim + to V"
     },
     {
       "id": "pat-english-summary-lesson-02",
@@ -36,10 +36,10 @@
       "section_type": "chapter",
       "chapter_no": 2,
       "slug": "lesson-02",
-      "title": "Conditionals · Relative Clauses · Prepositions · Error Identification",
+      "title": "Conditionals · Relative Clauses · Comparison · Prepositions · Error Identification",
       "sort_order": 2,
       "visual_placeholders": [],
-      "content_md": "# Conditionals · Relative Clauses · Prepositions · Error Identification\n\n**If 1: V1/will · If 2: V2(were)/would · If 3: had V3/would have V3** · Unless = if not · **who คน · which สิ่ง · whose + N** · หลัง comma ห้าม that · **in ปี/เดือน · on วัน/วันที่ · at เวลา** · discuss/attend ไม่มี preposition"
+      "content_md": "# Conditionals · Relative Clauses · Comparison · Prepositions · Error Identification\n\n**If 1: V1/will · If 2: V2(were)/would · If 3: had V3/would have V3** · Unless = if not · **who คน · which สิ่ง · whose + N** · หลัง comma ห้าม that · ย่อ clause: **ทำเอง V-ing / ถูกทำ V3** · **-er/more + than · the -est/most** · **bad → worse → worst** · ห้าม more better · **in ปี/เดือน · on วัน/วันที่ · at เวลา** · discuss/attend ไม่มี preposition"
     },
     {
       "id": "pat-english-summary-lesson-03",
@@ -50,7 +50,7 @@
       "title": "Vocabulary: เศรษฐกิจ นโยบาย และงานสำนักงาน",
       "sort_order": 3,
       "visual_placeholders": [],
-      "content_md": "# Vocabulary: เศรษฐกิจ นโยบาย และงานสำนักงาน\n\n**GDP** ผลิตภัณฑ์มวลรวม · **inflation** เฟ้อ / **deflation** ฝืด / **recession** ถดถอย · **fiscal คลัง / monetary การเงิน** · **deficit ขาด / surplus เกิน** · formulate → **implement** → **monitor** → **evaluate** · **memo** บันทึกข้อความ · **agenda** วาระ / **minutes** รายงานการประชุม"
+      "content_md": "# Vocabulary: เศรษฐกิจ นโยบาย และงานสำนักงาน\n\n**GDP** ผลิตภัณฑ์มวลรวม · **inflation** เฟ้อ / **deflation** ฝืด / **recession** ถดถอย · **fiscal คลัง / monetary การเงิน** · **deficit ขาด / surplus เกิน** · formulate → **implement** → **monitor** → **evaluate** · **memo** บันทึกข้อความ · **agenda** วาระ / **minutes** รายงานการประชุม · economic/economical · affect (v.)/effect (n.)"
     },
     {
       "id": "pat-english-summary-lesson-04",
@@ -61,7 +61,18 @@
       "title": "Conversation และ Reading Comprehension",
       "sort_order": 4,
       "visual_placeholders": [],
-      "content_md": "# Conversation และ Reading Comprehension\n\nThank you → **My pleasure** · Sorry → **That's all right** · **Do you mind if ...? → No, not at all** · โทรศัพท์ → **May I take a message? / Hold on** · อ่าน: **main idea · detail · vocab · inference** · **contract = หดตัว · slow down = ชะลอ · recover = ฟื้น** · despite + N / although + ประโยค"
+      "content_md": "# Conversation และ Reading Comprehension\n\nThank you → **My pleasure** · Sorry → **That's all right** · **Do you mind if ...? → No, not at all** · โทรศัพท์ → **May I take a message? / Hold on** · อ่าน: **main idea · detail · vocab · inference** · **contract = หดตัว · slow down = ชะลอ · recover = ฟื้น** · despite + N / although + ประโยค · **unless = if not** (ห้าม not ซ้ำ) · **otherwise = มิฉะนั้น** · **so + adj + that / such + N + that**"
+    },
+    {
+      "id": "pat-english-summary-lesson-05",
+      "sheet_id": "pat-english-summary",
+      "section_type": "chapter",
+      "chapter_no": 5,
+      "slug": "lesson-05",
+      "title": "คำศัพท์งานท่าเรือ โลจิสติกส์ และแผนงาน",
+      "sort_order": 5,
+      "visual_placeholders": [],
+      "content_md": "# คำศัพท์งานท่าเรือ โลจิสติกส์ และแผนงาน\n\n**port** ทั้งพื้นที่ · **terminal** ท่าเฉพาะประเภท · **berth** จุดจอด · **vessel** เรือ · **cargo** สินค้า (นับไม่ได้) · **TEU** เทียบตู้ 20 ฟุต · **throughput** ผ่านจริง / **capacity** รองรับสูงสุด · **dredging** ขุดลอก · **transshipment** ถ่ายลำ · **feasibility study** ศึกษาความเป็นไปได้ · **concession** สัมปทาน · **port tariff** อัตราค่าบริการ · **KPI** ตัวชี้วัดหลัก · **stakeholder** ผู้มีส่วนได้ส่วนเสีย"
     }
   ],
   "assets": []
