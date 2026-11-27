@@ -5,6 +5,7 @@ import { useEffect, useState } from 'react';
 import styles from './PoliceCourseHome.module.css';
 import own from './PatCourseHome.module.css';
 import { thaiWrap } from '@/lib/thaiText';
+import { PatIcon } from '@/components/icons/PatIcons';
 
 export type PatSet = { id: string; title: string; href: string; questions: number; minutes: number };
 
@@ -74,7 +75,7 @@ function TopicGrid({ subjects }: { subjects: PatSubjectCard[] }) {
     <div className={styles.subjectGrid}>
       {subjects.map((subject) => (
         <Link href={subject.href} className={styles.subject} key={subject.id}>
-          <span className={styles.subjectIcon} aria-hidden="true">{subject.icon}</span>
+          <span className={styles.subjectIcon} aria-hidden="true"><PatIcon id={subject.id} /></span>
           <span className={styles.subjectText}>
             <strong>{thaiWrap(subject.title)}</strong>
             <small>{thaiWrap(subject.desc)}</small>
@@ -94,7 +95,7 @@ function NotesLink({ card, icon, title, desc }: { card: NotesCard; icon: string;
   if (!card) return null;
   return (
     <Link href={card.href} className={`${styles.subject} ${own.notesCard}`}>
-      <span className={styles.subjectIcon} aria-hidden="true">{icon}</span>
+      <span className={styles.subjectIcon} aria-hidden="true"><PatIcon id={icon} /></span>
       <span className={styles.subjectText}>
         <strong>{title}</strong>
         <small>{thaiWrap(desc)}</small>
@@ -226,8 +227,8 @@ export function PatCourseHomeClient({
               <TopicGrid subjects={group.ids.map((id) => subjects.find((subject) => subject.id === id)).filter((subject): subject is PatSubjectCard => Boolean(subject))} />
             </section>
           ))}
-          <NotesLink card={practical} icon="✍️" title="ภาคปฏิบัติการ (100 คะแนน)" desc="วิธีเขียนตอบ พร้อมโจทย์ฝึกและแนวคำตอบ: ขั้นตอนโครงการร่วมลงทุน ความเป็นไปได้โครงการ และวิเคราะห์ KPI" />
-          <NotesLink card={interview} icon="🎤" title="เตรียมสอบสัมภาษณ์ (100 คะแนน)" desc="เกณฑ์ที่กรรมการดู คำถามที่ถามบ่อย และตัวอย่างคำตอบสำหรับ กทท." />
+          <NotesLink card={practical} icon="practical" title="ภาคปฏิบัติการ (100 คะแนน)" desc="วิธีเขียนตอบ พร้อมโจทย์ฝึกและแนวคำตอบ: ขั้นตอนโครงการร่วมลงทุน ความเป็นไปได้โครงการ และวิเคราะห์ KPI" />
+          <NotesLink card={interview} icon="interview" title="เตรียมสอบสัมภาษณ์ (100 คะแนน)" desc="เกณฑ์ที่กรรมการดู คำถามที่ถามบ่อย และตัวอย่างคำตอบสำหรับ กทท." />
         </div>
       </div>
     </div>
