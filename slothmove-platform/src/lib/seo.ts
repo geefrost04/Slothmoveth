@@ -13,10 +13,10 @@ export const siteConfig = {
   name: 'SlothMove',
   siteName: 'SlothMove',
   baseUrl,
-  defaultTitle: 'ติวสอบนายสิบตำรวจ พร้อมข้อสอบและเฉลย | SlothMove',
+  defaultTitle: 'ข้อสอบราชการพร้อมเฉลย ฟรี: นายสิบตำรวจ สศช. สทนช. กทท. | SlothMove',
   titleTemplate: '%s | SlothMove',
   description:
-    'เตรียมสอบนายสิบตำรวจด้วยข้อสอบออนไลน์ 6 วิชา Mock Test 150 ข้อ จับเวลา พร้อมเฉลยละเอียดและวิเคราะห์จุดอ่อนรายวิชา',
+    'ข้อสอบราชการออนไลน์ฟรี พร้อมเฉลยละเอียดและโน้ตสรุป: นายสิบตำรวจ สศช. สทนช. และการท่าเรือแห่งประเทศไทย (กทท.) จับเวลาเหมือนสนามจริง ไม่ต้องสมัคร',
   keywords: [
     'SlothMove',
     'เตรียมสอบราชการ',
@@ -29,8 +29,12 @@ export const siteConfig = {
     'Mock Test นายสิบตำรวจ',
     'ภาค ก',
     'สอบ ก.พ.',
+    'ข้อสอบการท่าเรือ',
+    'สอบ กทท.',
+    'ข้อสอบ สศช.',
+    'ข้อสอบ สทนช.',
   ],
-  ogImage: '/og/site.png',
+  ogImage: '/og/site-all.png',
   facebook: 'https://www.facebook.com/profile.php?id=61589670089745',
   tiktok: 'https://www.tiktok.com/@geefrostt',
 } as const;
