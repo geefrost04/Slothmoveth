@@ -17,6 +17,7 @@ import { ocscConfig } from './ocsc/config';
 import { onwrConfig } from './onwr/config';
 import { nesdcConfig } from './nesdc/config';
 import { patConfig } from './pat/config';
+import { kpConfig } from './kp/config';
 
 export const COURSES: CourseConfig[] = [
   policeAdminConfig,
@@ -24,14 +25,15 @@ export const COURSES: CourseConfig[] = [
   onwrConfig,
   nesdcConfig,
   patConfig,
+  kpConfig,
 ];
 
 // The MVP launches with the police preparation track first. Keep OCSC in the
 // registry so its content can be reopened later without deleting it.
-export const OPEN_COURSE_IDS = new Set(['police_admin', 'onwr', 'nesdc', 'pat']);
+export const OPEN_COURSE_IDS = new Set(['police_admin', 'onwr', 'nesdc', 'pat', 'kp']);
 
 /** Only show courses that aren't hidden from the platform index */
-export const VISIBLE_COURSES = COURSES.filter((c) => !c.hidden);
+export const VISIBLE_COURSES = COURSES.filter((c) => !c.hidden && c.id !== 'ocsc'); // ocsc = old game-based ก.พ., replaced by kp
 
 export function isCourseOpen(courseId: string) {
   return OPEN_COURSE_IDS.has(courseId);

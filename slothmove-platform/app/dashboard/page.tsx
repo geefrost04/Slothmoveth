@@ -69,7 +69,10 @@ const SUBJECT_TITLES: Record<string, string> = {
   // กทท. (PAT) topics: saved as pat_<topic>
   pat_general: 'ความสามารถทั่วไป', pat_thai: 'ภาษาไทย', pat_english: 'ภาษาอังกฤษ', pat_port: 'ความรู้เกี่ยวกับ กทท.',
   pat_ppp: 'การร่วมลงทุนรัฐและเอกชน (PPP) และ EEC', pat_soe: 'รัฐวิสาหกิจและแผนวิสาหกิจ', pat_invest: 'การวิเคราะห์โครงการลงทุน',
-  pat_mini_mock: 'Mini Mock กทท.'
+  pat_mini_mock: 'Mini Mock กทท.',
+  // ก.พ. ภาค ก: saved as kp_<topic>
+  kp_analytical: 'ความสามารถในการคิดวิเคราะห์', kp_english: 'ภาษาอังกฤษ', kp_civil: 'ความรู้และลักษณะการเป็นข้าราชการที่ดี',
+  kp_mini_mock: 'Mini Mock ก.พ.'
 };
 const ONWR_TOPIC_IDS = new Set(['org', 'admin', 'rules', 'policy', 'masterplan', 'monitoring', 'project', 'meeting', 'wateract']);
 function isOnwrSubject(subjectId: string) {
@@ -102,7 +105,7 @@ const COURSE_PRACTICE_SUBJECTS = Object.fromEntries(DASH_COURSES.map((course) =>
 ])) as Record<DashCourseId, string[]>;
 
 function isMockAttempt(subjectId: string) {
-  return subjectId === 'mock_test' || subjectId === 'mini_mock' || subjectId === 'onwr_mini_mock' || subjectId === 'nesdc_mini_mock' || subjectId === 'pat_mini_mock';
+  return subjectId === 'mock_test' || subjectId === 'mini_mock' || subjectId === 'onwr_mini_mock' || subjectId === 'nesdc_mini_mock' || subjectId === 'pat_mini_mock' || subjectId === 'kp_mini_mock';
 }
 
 function getAttemptGroup(subjectId: string): AttemptGroup {
@@ -126,6 +129,9 @@ function normalizeAttemptSubject(attempt: Pick<AttemptRow, 'subject_id' | 'quiz_
   if (attempt.quiz_id.startsWith('pat-mini_mock-')) return 'pat_mini_mock';
   const patSet = attempt.quiz_id.match(/^pat-([a-z]+)-set-\d{2}$/);
   if (patSet) return `pat_${patSet[1]}`;
+  if (attempt.quiz_id.startsWith('kp-mini_mock-')) return 'kp_mini_mock';
+  const kpSet = attempt.quiz_id.match(/^kp-([a-z]+)-set-\d{2}$/);
+  if (kpSet) return `kp_${kpSet[1]}`;
   return attempt.subject_id;
 }
 
@@ -136,6 +142,11 @@ function summarizeAttempts(groupAttempts: AttemptRow[]) {
 }
 
 function getPracticeHref(subjectId: string, examSetId?: string | null) {
+  if (examSetId?.startsWith('kp-mini_mock-')) return `/courses/kp/mini-mock/${examSetId}`;
+  const kpSet = examSetId?.match(/^kp-([a-z]+)-set-\d{2}$/);
+  if (kpSet) return `/courses/kp/${kpSet[1]}/exams/${examSetId}`;
+  if (subjectId === 'kp_mini_mock') return '/courses/kp#mini';
+  if (subjectId.startsWith('kp_')) return `/courses/kp/${subjectId.slice('kp_'.length)}`;
   if (examSetId?.startsWith('pat-mini_mock-')) return `/courses/pat/mini-mock/${examSetId}`;
   const patSet = examSetId?.match(/^pat-([a-z]+)-set-\d{2}$/);
   if (patSet) return `/courses/pat/${patSet[1]}/exams/${examSetId}`;

@@ -1,0 +1,447 @@
+{
+  "examSet": {
+    "id": "kp-english-set-01",
+    "title": "ภาษาอังกฤษ ชุดที่ 1",
+    "description": "ภาษาอังกฤษ 25 ข้อ พร้อมเฉลยละเอียด สำหรับสอบ ก.พ. ภาค ก ระดับปริญญาตรี",
+    "accessType": "free",
+    "durationMinutes": 30,
+    "totalQuestions": 25,
+    "catalogOrder": 1
+  },
+  "qualityNotes": {
+    "generatedBy": "scripts/kp/build-sets.mjs",
+    "answerDistribution": [
+      7,
+      6,
+      6,
+      6
+    ]
+  },
+  "questions": [
+    {
+      "position": 1,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "She ___ in this department since 2020.",
+      "choices": [
+        "is working",
+        "works",
+        "worked",
+        "has worked"
+      ],
+      "correctChoiceIndex": 3,
+      "explanation": "since + จุดเวลา บอกว่าเริ่มในอดีตและยังทำอยู่ถึงปัจจุบัน → Present Perfect (has + V3) จึงตอบ **has worked** · worked (Past Simple) ใช้กับเหตุการณ์ที่จบไปแล้ว ใช้กับ since ไม่ได้",
+      "tip": "since / for + ช่วงเวลาถึงปัจจุบัน → have/has V3",
+      "sourceRef": ""
+    },
+    {
+      "position": 2,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "When the director arrived, we ___ the meeting room.",
+      "choices": [
+        "were preparing",
+        "prepare",
+        "have prepared",
+        "are preparing"
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "เหตุการณ์ที่กำลังทำอยู่ในอดีต (เตรียมห้อง) แล้วมีเหตุการณ์สั้นแทรก (director arrived) → Past Continuous (were + V-ing) จึงตอบ **were preparing** · have prepared เป็นปัจจุบัน ไม่เข้ากับ arrived",
+      "tip": "เหตุการณ์ยาวในอดีต was/were V-ing + เหตุการณ์แทรก V2",
+      "sourceRef": ""
+    },
+    {
+      "position": 3,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "The officer ___ helped me yesterday was very kind.",
+      "choices": [
+        "whose",
+        "where",
+        "which",
+        "who"
+      ],
+      "correctChoiceIndex": 3,
+      "explanation": "คำนามข้างหน้าเป็นคน (The officer) และทำหน้าที่ประธานของ helped จึงใช้ **who** · which ใช้กับสิ่งของ · whose ต้องตามด้วยคำนาม",
+      "tip": "คน + กริยา → who · สิ่งของ → which/that",
+      "sourceRef": ""
+    },
+    {
+      "position": 4,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "The staff member ___ car was parked in front of the gate must move it now.",
+      "choices": [
+        "whom",
+        "whose",
+        "who",
+        "which"
+      ],
+      "correctChoiceIndex": 1,
+      "explanation": "ต้องการคำแสดงความเป็นเจ้าของ (รถของพนักงานคนนั้น) และตามด้วยคำนาม car จึงใช้ **whose** · who ตามด้วยกริยา ไม่ตามด้วยคำนาม",
+      "tip": "___ + คำนาม (เป็นเจ้าของ) → whose",
+      "sourceRef": ""
+    },
+    {
+      "position": 5,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "The meeting will start ___ 9:30 a.m.",
+      "choices": [
+        "by",
+        "in",
+        "at",
+        "on"
+      ],
+      "correctChoiceIndex": 2,
+      "explanation": "เวลาที่เป็นนาฬิกาใช้ **at** · on ใช้กับวันและวันที่ · in ใช้กับเดือน ปี ช่วงเวลา (in the morning)",
+      "tip": "at + เวลา · on + วัน · in + เดือน/ปี",
+      "sourceRef": ""
+    },
+    {
+      "position": 6,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Please submit the form ___ Friday at the latest.",
+      "choices": [
+        "in",
+        "until",
+        "during",
+        "by"
+      ],
+      "correctChoiceIndex": 3,
+      "explanation": "by = ไม่เกินเวลานั้น (เส้นตาย) เข้ากับ at the latest จึงตอบ **by** · until = ต่อเนื่องจนถึง ใช้กับการกระทำที่ทำยาวไปจนถึงเวลานั้น เช่น wait until Friday",
+      "tip": "เส้นตาย → by · ทำต่อเนื่องจนถึง → until",
+      "sourceRef": ""
+    },
+    {
+      "position": 7,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "This year's budget is ___ than last year's.",
+      "choices": [
+        "larger",
+        "largest",
+        "large",
+        "more large"
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "มีคำว่า than เปรียบเทียบสองสิ่ง ใช้ขั้นกว่า คำพยางค์เดียว large เติม -r เป็น **larger** · more large ผิดรูป · largest เป็นขั้นสูงสุด",
+      "tip": "than → ขั้นกว่า (-er / more)",
+      "sourceRef": ""
+    },
+    {
+      "position": 8,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "If it rains tomorrow, the outdoor ceremony ___ moved to the hall.",
+      "choices": [
+        "is being",
+        "would have been",
+        "would be",
+        "will be"
+      ],
+      "correctChoiceIndex": 3,
+      "explanation": "If + Present Simple (rains) = เป็นไปได้จริงในอนาคต → Conditional type 1 ใช้ will + V1 และพิธีถูกย้าย จึงเป็น passive **will be** moved · would be ใช้กับ type 2",
+      "tip": "If + V1, will + V1",
+      "sourceRef": ""
+    },
+    {
+      "position": 9,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "All applications ___ by the committee next week.",
+      "choices": [
+        "will review",
+        "are reviewing",
+        "will be reviewed",
+        "reviewed"
+      ],
+      "correctChoiceIndex": 2,
+      "explanation": "ใบสมัครเป็นสิ่งที่ถูกพิจารณา (มี by the committee) จึงใช้ passive และ next week เป็นอนาคต → **will be reviewed** · will review เป็น active แปลว่าใบสมัครจะพิจารณาเอง ผิดความหมาย",
+      "tip": "ประธานถูกกระทำ + by … → be + V3",
+      "sourceRef": ""
+    },
+    {
+      "position": 10,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "Would you mind ___ the window?",
+      "choices": [
+        "open",
+        "to open",
+        "opened",
+        "opening"
+      ],
+      "correctChoiceIndex": 3,
+      "explanation": "mind ต้องตามด้วย Gerund (V-ing) จึงตอบ **opening** · to open เป็นตัวลวงที่พบบ่อย",
+      "tip": "mind / enjoy / finish / avoid + V-ing",
+      "sourceRef": ""
+    },
+    {
+      "position": 11,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "He was tired, ___ he finished the report before going home.",
+      "choices": [
+        "so",
+        "but",
+        "because",
+        "or"
+      ],
+      "correctChoiceIndex": 1,
+      "explanation": "สองใจความขัดแย้งกัน (เหนื่อย แต่ก็ทำรายงานเสร็จ) จึงใช้ **but** · so แสดงผล ซึ่งไม่เข้ากับความหมาย",
+      "tip": "ขัดแย้ง → but / although · ผล → so",
+      "sourceRef": ""
+    },
+    {
+      "position": 12,
+      "category": "Vocabulary",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "The meeting has been ___ until next Monday because the chairman is ill.",
+      "choices": [
+        "approved",
+        "canceled",
+        "postponed",
+        "attended"
+      ],
+      "correctChoiceIndex": 2,
+      "explanation": "until next Monday บอกว่ายังจัดแต่**เลื่อนออกไป** จึงตอบ **postponed** · canceled = ยกเลิก ไม่จัดเลย ขัดกับ until next Monday",
+      "tip": "postpone = เลื่อน · cancel = ยกเลิก",
+      "sourceRef": ""
+    },
+    {
+      "position": 13,
+      "category": "Vocabulary",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "Ms. Napa is ___ for answering questions from the public.",
+      "choices": [
+        "responsible",
+        "available",
+        "possible",
+        "comfortable"
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "be responsible for = **รับผิดชอบ**งานใด ตรงกับหน้าที่ตอบคำถามประชาชน · available = ว่างหรือพร้อมให้ใช้ ใช้กับ for ได้ แต่ความหมายไม่ใช่หน้าที่",
+      "tip": "be responsible for + V-ing/นาม",
+      "sourceRef": ""
+    },
+    {
+      "position": 14,
+      "category": "Vocabulary",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "The word \"confidential\" in \"This document is confidential\" is closest in meaning to ___.",
+      "choices": [
+        "secret",
+        "urgent",
+        "public",
+        "official"
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "confidential = **เป็นความลับ** ใกล้เคียงกับ **secret** · public = เปิดเผย ความหมายตรงข้าม · urgent = ด่วน",
+      "tip": "confidential = secret = ลับ",
+      "sourceRef": ""
+    },
+    {
+      "position": 15,
+      "category": "Vocabulary",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "Applicants must ___ a copy of their degree certificate with the form.",
+      "choices": [
+        "admire",
+        "attach",
+        "remove",
+        "attend"
+      ],
+      "correctChoiceIndex": 1,
+      "explanation": "แนบสำเนาวุฒิการศึกษามากับแบบฟอร์ม = **attach** (แนบ) · attend = เข้าร่วม สะกดคล้ายแต่ความหมายต่าง",
+      "tip": "attach a file / a copy = แนบ",
+      "sourceRef": ""
+    },
+    {
+      "position": 16,
+      "category": "Conversation",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "A: How long does it take to get a new passport?\nB: ___",
+      "choices": [
+        "Twice a year.",
+        "About five working days.",
+        "At the main office.",
+        "It costs 1,000 baht."
+      ],
+      "correctChoiceIndex": 1,
+      "explanation": "How long does it take = ใช้**เวลานานเท่าไร** จึงตอบเป็นช่วงเวลา **About five working days.** · It costs ตอบคำถาม How much · At the main office ตอบ Where",
+      "tip": "How long does it take → ตอบระยะเวลา",
+      "sourceRef": ""
+    },
+    {
+      "position": 17,
+      "category": "Conversation",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "A: I'm sorry I'm late. The traffic was terrible.\nB: ___",
+      "choices": [
+        "You're welcome.",
+        "Congratulations!",
+        "That's all right. We've just started.",
+        "Yes, please."
+      ],
+      "correctChoiceIndex": 2,
+      "explanation": "A **ขอโทษ** คำตอบที่เหมาะคือให้อภัย **That's all right. We've just started.** · You're welcome ใช้ตอบคำขอบคุณ · Congratulations ใช้แสดงความยินดี",
+      "tip": "ตอบคำขอโทษ → That's all right / No problem / Never mind",
+      "sourceRef": ""
+    },
+    {
+      "position": 18,
+      "category": "Conversation",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "A: May I speak to Mr. Prasit, please?\nB: ___",
+      "choices": [
+        "I'm fine, thank you.",
+        "I'm afraid he's in a meeting. Can I take a message?",
+        "He is speaking well.",
+        "Yes, you may speak English."
+      ],
+      "correctChoiceIndex": 1,
+      "explanation": "บทสนทนาทางโทรศัพท์ขอสายบุคคล คำตอบที่สุภาพเมื่อเขาไม่ว่างคือ **I'm afraid he's in a meeting. Can I take a message?** · I'm fine ใช้ตอบ How are you",
+      "tip": "ปลายสายไม่ว่าง → I'm afraid … Can I take a message?",
+      "sourceRef": ""
+    },
+    {
+      "position": 19,
+      "category": "Conversation",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "A: I have a terrible headache today.\nB: ___",
+      "choices": [
+        "You should take a rest.",
+        "It's my pleasure.",
+        "Help yourself.",
+        "Congratulations!"
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "A บอกว่า**ไม่สบาย** คำตอบที่เหมาะคือให้คำแนะนำ **You should take a rest.** · Help yourself ใช้เชิญให้หยิบอาหารเอง",
+      "tip": "ให้คำแนะนำ → You should …",
+      "sourceRef": ""
+    },
+    {
+      "position": 20,
+      "category": "Conversation",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "A: Shall we have lunch together after the meeting?\nB: ___",
+      "choices": [
+        "No, I don't meet.",
+        "Good idea. Let's go to the canteen.",
+        "I had lunch with you.",
+        "Yes, I shall."
+      ],
+      "correctChoiceIndex": 1,
+      "explanation": "Shall we … = **ชวน**ทำอะไรด้วยกัน คำตอบรับคำชวนคือ **Good idea. Let's go to the canteen.** · Yes, I shall ไม่ใช้ตอบคำชวน",
+      "tip": "Shall we …? / Why don't we …? → Good idea / Sounds great",
+      "sourceRef": ""
+    },
+    {
+      "position": 21,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "Read the notice:\n“NOTICE TO ALL VISITORS\nThe Civil Registration Office will be closed on Friday, 12 December, for system maintenance. Online services will not be available from 8:00 p.m. on Thursday until 6:00 a.m. on Saturday. Visitors who need to renew an ID card urgently may go to the branch office at City Hall, which will open as usual. We apologize for any inconvenience.”\n\nWhat is the main purpose of this notice?",
+      "choices": [
+        "To invite people to City Hall",
+        "To advertise a new ID card",
+        "To inform visitors that the office will be closed",
+        "To explain how to repair a computer system"
+      ],
+      "correctChoiceIndex": 2,
+      "explanation": "ประกาศแจ้งว่าสำนักงานจะ**ปิด**วันศุกร์เพื่อปรับปรุงระบบ จึงตอบ **To inform visitors that the office will be closed** · City Hall เป็นแค่ทางเลือกสำหรับคนที่รีบ ไม่ใช่จุดประสงค์หลัก",
+      "tip": "main purpose → ดูประโยคแรกของประกาศ",
+      "sourceRef": ""
+    },
+    {
+      "position": 22,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Read the notice:\n“NOTICE TO ALL VISITORS\nThe Civil Registration Office will be closed on Friday, 12 December, for system maintenance. Online services will not be available from 8:00 p.m. on Thursday until 6:00 a.m. on Saturday. Visitors who need to renew an ID card urgently may go to the branch office at City Hall, which will open as usual. We apologize for any inconvenience.”\n\nWhen will online services be available again?",
+      "choices": [
+        "Saturday at 6:00 a.m.",
+        "Friday at 6:00 a.m.",
+        "Thursday at 8:00 p.m.",
+        "Friday at 8:00 p.m."
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "ระบบออนไลน์ปิด from 8:00 p.m. on Thursday **until 6:00 a.m. on Saturday** จึงกลับมาใช้ได้ **Saturday at 6:00 a.m.** · Thursday 8:00 p.m. คือเวลาที่เริ่มปิด",
+      "tip": "until = เวลาสิ้นสุด",
+      "sourceRef": ""
+    },
+    {
+      "position": 23,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "Read the email:\n“To: All staff\nFrom: Human Resources Section\nSubject: English training course\nDear colleagues,\nA free English communication course for staff will start on 5 January. Classes are held every Tuesday and Thursday from 4:00 to 5:30 p.m. in Training Room 2 for eight weeks. The course is limited to 25 participants, so please register with Ms. Suda by 20 December. Priority will be given to staff who often deal with foreign visitors. Participants who attend at least 80 percent of the classes will receive a certificate.\nBest regards,\nHR Section”\n\nWho should staff contact to join the course?",
+      "choices": [
+        "Ms. Suda",
+        "The director",
+        "The trainer",
+        "Their division head"
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "อีเมลบอก please register with **Ms. Suda** by 20 December · ผู้สอนและหัวหน้ากองไม่ได้ถูกกล่าวถึง",
+      "tip": "register with + ชื่อ = ติดต่อใคร",
+      "sourceRef": ""
+    },
+    {
+      "position": 24,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "Read the memo:\n“MEMO\nTo: Heads of all divisions\nFrom: Director of Administration\nSubject: Saving electricity in the office\nOur electricity bill rose by 15 percent last year. From next month, air conditioners must be set at 25°C or higher and switched off during the lunch break from 12:00 to 1:00 p.m. The last person to leave each room must turn off all lights and computers. Each division head is responsible for reminding staff of these rules. Divisions that reduce their electricity use the most will be recognized at the end of the year.”\n\nWhat is the memo mainly about?",
+      "choices": [
+        "An award ceremony",
+        "A new air conditioner",
+        "Rules to save electricity in the office",
+        "The lunch break schedule"
+      ],
+      "correctChoiceIndex": 2,
+      "explanation": "บันทึกทั้งฉบับพูดถึงมาตรการ**ประหยัดไฟฟ้า** ตรงกับหัวเรื่อง Subject จึงตอบ **Rules to save electricity in the office** · lunch break เป็นแค่รายละเอียดหนึ่ง",
+      "tip": "mainly about → ดู Subject ของ memo",
+      "sourceRef": ""
+    },
+    {
+      "position": 25,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Read the memo:\n“MEMO\nTo: Heads of all divisions\nFrom: Director of Administration\nSubject: Saving electricity in the office\nOur electricity bill rose by 15 percent last year. From next month, air conditioners must be set at 25°C or higher and switched off during the lunch break from 12:00 to 1:00 p.m. The last person to leave each room must turn off all lights and computers. Each division head is responsible for reminding staff of these rules. Divisions that reduce their electricity use the most will be recognized at the end of the year.”\n\nThe word \"recognized\" in the last sentence is closest in meaning to ___.",
+      "choices": [
+        "forgotten",
+        "checked",
+        "punished",
+        "praised"
+      ],
+      "correctChoiceIndex": 3,
+      "explanation": "กองที่ลดการใช้ไฟได้มากที่สุดจะได้รับ**การยกย่อง** recognized ในที่นี้จึงใกล้กับ **praised** · punished = ถูกลงโทษ ความหมายตรงข้ามกับบริบทที่เป็นรางวัล",
+      "tip": "เดาความหมายศัพท์จากบริบท (ทำดีที่สุด → ได้รางวัล)",
+      "sourceRef": ""
+    }
+  ]
+}

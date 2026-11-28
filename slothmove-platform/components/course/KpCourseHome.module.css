@@ -1,0 +1,27 @@
+/* ก.พ. landing: the police course template (PoliceCourseHome.module.css) in teal. */
+.page {
+  --ink: #12221f;
+  --muted: #566572;
+  --line: #dce8e5;
+  --line-strong: #c4d9d4;
+  --arrow: #98bab3;
+  --accent: #0f5e55;
+  --accent-soft: #e5f3f0;
+  --page-bg: #f5f9f8;
+  --shadow-tint: rgb(10, 68, 61);
+}
+
+.partCard { display: grid; gap: 14px; padding: 18px 22px; border: 1px solid var(--line); border-radius: 14px; background: #fff; }
+.parts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
+.parts li { display: grid; gap: 4px; align-content: start; padding: 12px 14px; border-radius: 10px; background: var(--accent-soft); font-size: 14px; line-height: 1.5; }
+.parts b { color: var(--accent); font-weight: 800; }
+.parts strong { color: var(--ink); font-size: 15px; }
+.parts span { color: var(--muted); font-size: 13px; }
+.rule { margin: 0; color: var(--muted); font-size: 13.5px; line-height: 1.6; }
+.notice { margin: 0; padding: 12px 14px; border-left: 3px solid #c98a12; border-radius: 8px; background: #fdf6e7; color: #5c4510; font-size: 13.5px; line-height: 1.6; }
+.notice a { color: inherit; font-weight: 700; }
+
+@media (max-width: 760px) {
+  .parts { grid-template-columns: 1fr; gap: 8px; }
+  .partCard { padding: 14px; }
+}

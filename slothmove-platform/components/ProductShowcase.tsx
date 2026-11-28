@@ -34,12 +34,12 @@ const examFields = [
     active: true,
   },
   {
-    title: 'ก.พ.',
-    description: 'กำลังเตรียมเนื้อหา',
-    href: '/courses/ocsc',
+    title: 'ก.พ. ภาค ก',
+    description: 'คิดวิเคราะห์ · อังกฤษ · ข้าราชการที่ดี',
+    href: '/courses/kp',
     image: '/pic/logo_ocsc.png',
-    cta: 'เร็ว ๆ นี้',
-    active: false,
+    cta: 'โน้ตสรุป + ข้อสอบฟรี',
+    active: true,
   },
 ];
 

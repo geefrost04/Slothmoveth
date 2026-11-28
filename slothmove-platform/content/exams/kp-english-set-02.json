@@ -1,0 +1,447 @@
+{
+  "examSet": {
+    "id": "kp-english-set-02",
+    "title": "ภาษาอังกฤษ ชุดที่ 2",
+    "description": "ภาษาอังกฤษ 25 ข้อ พร้อมเฉลยละเอียด สำหรับสอบ ก.พ. ภาค ก ระดับปริญญาตรี",
+    "accessType": "free",
+    "durationMinutes": 30,
+    "totalQuestions": 25,
+    "catalogOrder": 2
+  },
+  "qualityNotes": {
+    "generatedBy": "scripts/kp/build-sets.mjs",
+    "answerDistribution": [
+      7,
+      6,
+      6,
+      6
+    ]
+  },
+  "questions": [
+    {
+      "position": 1,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "Mr. Somchai usually ___ to work by bus.",
+      "choices": [
+        "went",
+        "is going",
+        "go",
+        "goes"
+      ],
+      "correctChoiceIndex": 3,
+      "explanation": "usually บอกกิจวัตร → Present Simple ประธานเอกพจน์บุรุษที่ 3 (Mr. Somchai) กริยาเติม -es จึงตอบ **goes** · go ใช้กับประธานพหูพจน์หรือ I/you",
+      "tip": "usually / always / every day → V1 (เอกพจน์เติม s/es)",
+      "sourceRef": ""
+    },
+    {
+      "position": 2,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "The number of applicants ___ increased this year.",
+      "choices": [
+        "were",
+        "are",
+        "have",
+        "has"
+      ],
+      "correctChoiceIndex": 3,
+      "explanation": "the number of + นามพหูพจน์ = จำนวน (เอกพจน์) จึงใช้ **has** · ตัวลวง have มาจากการดูคำว่า applicants · ถ้าเป็น a number of (= หลาย) จึงใช้กริยาพหูพจน์",
+      "tip": "the number of → เอกพจน์ · a number of → พหูพจน์",
+      "sourceRef": ""
+    },
+    {
+      "position": 3,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "This is the building ___ the new training center is located.",
+      "choices": [
+        "whose",
+        "who",
+        "which",
+        "where"
+      ],
+      "correctChoiceIndex": 3,
+      "explanation": "the building เป็นสถานที่ และประโยคหลังครบแล้ว (the center is located) ไม่ขาดกรรม จึงใช้ **where** (= in which) · which ใช้เมื่อประโยคหลังขาดประธานหรือกรรม",
+      "tip": "สถานที่ + ประโยคครบ → where",
+      "sourceRef": ""
+    },
+    {
+      "position": 4,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "The documents ___ you asked for are on your desk.",
+      "choices": [
+        "whose",
+        "that",
+        "who",
+        "where"
+      ],
+      "correctChoiceIndex": 1,
+      "explanation": "the documents เป็นสิ่งของ และเป็นกรรมของ asked for จึงใช้ **that** (หรือ which) · who ใช้กับคน · where ใช้เมื่อประโยคหลังครบ แต่ asked for ยังขาดกรรม",
+      "tip": "สิ่งของ + ประโยคขาดกรรม → that/which",
+      "sourceRef": ""
+    },
+    {
+      "position": 5,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "The new rules will take effect ___ 1 October.",
+      "choices": [
+        "on",
+        "since",
+        "at",
+        "in"
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "วันที่ (1 October) ใช้ **on** · in ใช้กับเดือนเฉย ๆ (in October) · since ใช้กับ Perfect tense",
+      "tip": "มีวันที่ → on",
+      "sourceRef": ""
+    },
+    {
+      "position": 6,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "Most staff in this office come to work ___ motorcycle.",
+      "choices": [
+        "by",
+        "on",
+        "with",
+        "in"
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "บอกวิธีเดินทางโดยไม่มีคำนำหน้านาม ใช้ **by** + ยานพาหนะ (by bus, by car, by motorcycle) · on ใช้เมื่อมีคำนำหน้า เช่น on a motorcycle หรือ on foot",
+      "tip": "by + ยานพาหนะ (ไม่มี a/the) · on foot",
+      "sourceRef": ""
+    },
+    {
+      "position": 7,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "The new system is not as ___ as the old one.",
+      "choices": [
+        "faster",
+        "fast",
+        "fastest",
+        "more fast"
+      ],
+      "correctChoiceIndex": 1,
+      "explanation": "โครงสร้าง as + คุณศัพท์รูปปกติ + as จึงใช้ **fast** · faster ต้องคู่กับ than",
+      "tip": "as … as → คุณศัพท์รูปเดิม",
+      "sourceRef": ""
+    },
+    {
+      "position": 8,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "hard",
+      "prompt": "If she had left home earlier, she ___ the train.",
+      "choices": [
+        "would not have missed",
+        "will not miss",
+        "did not miss",
+        "would not miss"
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "If + had + V3 = สมมติขัดกับอดีต (ความจริงคือออกช้าและตกรถ) → Conditional type 3 ใช้ would (not) have + V3 จึงตอบ **would not have missed** · would not miss ใช้กับ type 2",
+      "tip": "If had V3, would have V3",
+      "sourceRef": ""
+    },
+    {
+      "position": 9,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "The new office building ___ in 2023.",
+      "choices": [
+        "completed",
+        "has completed",
+        "is completing",
+        "was completed"
+      ],
+      "correctChoiceIndex": 3,
+      "explanation": "อาคารถูกสร้างเสร็จ (ไม่ได้ทำเอง) จึงเป็น passive และ in 2023 เป็นอดีตที่ระบุเวลา → Past Simple passive **was completed** · completed เป็น active ใช้ไม่ได้เพราะอาคารไม่ได้เป็นผู้ทำ",
+      "tip": "อดีต + ถูกกระทำ → was/were V3",
+      "sourceRef": ""
+    },
+    {
+      "position": 10,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "The department decided ___ a new filing system.",
+      "choices": [
+        "used",
+        "use",
+        "using",
+        "to use"
+      ],
+      "correctChoiceIndex": 3,
+      "explanation": "decide ต้องตามด้วย to + V1 จึงตอบ **to use** · using ใช้หลังกริยากลุ่ม enjoy, finish, avoid",
+      "tip": "decide / plan / want / hope + to V1",
+      "sourceRef": ""
+    },
+    {
+      "position": 11,
+      "category": "Vocabulary",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "Please fill in the application form and ___ it to the front desk.",
+      "choices": [
+        "borrow",
+        "receive",
+        "submit",
+        "delay"
+      ],
+      "correctChoiceIndex": 2,
+      "explanation": "กรอกแบบฟอร์มแล้ว**ยื่น**ที่เคาน์เตอร์ → **submit** (ยื่น ส่ง) · receive = ได้รับ ทิศกลับกัน",
+      "tip": "submit a form = ยื่นแบบฟอร์ม",
+      "sourceRef": ""
+    },
+    {
+      "position": 12,
+      "category": "Vocabulary",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "The officer will ___ your identity before giving you the documents.",
+      "choices": [
+        "verify",
+        "invent",
+        "replace",
+        "ignore"
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "ก่อนให้เอกสารต้อง**ตรวจสอบยืนยัน**ตัวตน → **verify** · replace = แทนที่ ไม่เข้ากับบริบท",
+      "tip": "verify = check that something is true",
+      "sourceRef": ""
+    },
+    {
+      "position": 13,
+      "category": "Vocabulary",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "Please keep your ___ as proof of payment.",
+      "choices": [
+        "request",
+        "recipe",
+        "receipt",
+        "report"
+      ],
+      "correctChoiceIndex": 2,
+      "explanation": "หลักฐานการชำระเงิน = **receipt** (ใบเสร็จ) · recipe = สูตรอาหาร ตัวลวงที่สะกดคล้ายกัน",
+      "tip": "receipt (ใบเสร็จ) ≠ recipe (สูตรอาหาร)",
+      "sourceRef": ""
+    },
+    {
+      "position": 14,
+      "category": "Vocabulary",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "The new online system is very ___. You can learn to use it in five minutes.",
+      "choices": [
+        "time-consuming",
+        "user-friendly",
+        "out-of-date",
+        "expensive"
+      ],
+      "correctChoiceIndex": 1,
+      "explanation": "เรียนใช้ได้ใน 5 นาที แปลว่า**ใช้งานง่าย** → **user-friendly** · time-consuming = ใช้เวลามาก ขัดกับประโยคหลัง",
+      "tip": "user-friendly = ใช้ง่าย",
+      "sourceRef": ""
+    },
+    {
+      "position": 15,
+      "category": "Vocabulary",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "The director gave a short ___ to welcome the new officers.",
+      "choices": [
+        "species",
+        "speed",
+        "space",
+        "speech"
+      ],
+      "correctChoiceIndex": 3,
+      "explanation": "กล่าวต้อนรับข้าราชการใหม่ = give a **speech** (สุนทรพจน์ คำกล่าว) · speed = ความเร็ว ตัวลวงที่สะกดคล้าย",
+      "tip": "give / make a speech = กล่าวสุนทรพจน์",
+      "sourceRef": ""
+    },
+    {
+      "position": 16,
+      "category": "Conversation",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "A: Could you tell me where the Personnel Division is?\nB: ___",
+      "choices": [
+        "It's on the third floor, next to the lift.",
+        "It opens at 8:30.",
+        "Yes, I could.",
+        "I'm a personnel officer."
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "ถามทาง**ว่าอยู่ที่ไหน** ต้องตอบสถานที่ **It's on the third floor, next to the lift.** · Yes, I could ตอบแค่ว่าบอกได้ แต่ไม่ให้ข้อมูล จึงไม่สุภาพและไม่ตอบคำถาม",
+      "tip": "Could you tell me where … → ตอบตำแหน่ง",
+      "sourceRef": ""
+    },
+    {
+      "position": 17,
+      "category": "Conversation",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "A: Thank you so much for your help with the report.\nB: ___",
+      "choices": [
+        "I'm sorry.",
+        "You're welcome.",
+        "Never mind.",
+        "Same to you."
+      ],
+      "correctChoiceIndex": 1,
+      "explanation": "ตอบคำ**ขอบคุณ**ใช้ **You're welcome.** · Never mind ใช้ตอบคำขอโทษ · Same to you ใช้ตอบคำอวยพร",
+      "tip": "Thank you → You're welcome / My pleasure",
+      "sourceRef": ""
+    },
+    {
+      "position": 18,
+      "category": "Conversation",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "A: I passed the civil service exam!\nB: ___",
+      "choices": [
+        "Never mind.",
+        "Congratulations! You worked very hard.",
+        "I'm sorry to hear that.",
+        "Get well soon."
+      ],
+      "correctChoiceIndex": 1,
+      "explanation": "A บอก**ข่าวดี** จึงแสดงความยินดี **Congratulations!** · I'm sorry to hear that ใช้กับข่าวร้าย · Get well soon ใช้กับคนป่วย",
+      "tip": "ข่าวดี → Congratulations · ข่าวร้าย → I'm sorry to hear that",
+      "sourceRef": ""
+    },
+    {
+      "position": 19,
+      "category": "Conversation",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "A: What does your new colleague look like?\nB: ___",
+      "choices": [
+        "She works in Finance.",
+        "She is tall and has short hair.",
+        "She likes reading.",
+        "She is fine, thanks."
+      ],
+      "correctChoiceIndex": 1,
+      "explanation": "What does … look like = ถาม**รูปร่างหน้าตา** จึงตอบ **She is tall and has short hair.** · She likes reading ตอบ What does she like",
+      "tip": "look like → รูปร่างหน้าตา · like → ความชอบ",
+      "sourceRef": ""
+    },
+    {
+      "position": 20,
+      "category": "Conversation",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "A: Excuse me, is this seat taken?\nB: ___",
+      "choices": [
+        "Excuse me, too.",
+        "Yes, please take it.",
+        "No, it's free. Please sit down.",
+        "I took a seat."
+      ],
+      "correctChoiceIndex": 2,
+      "explanation": "is this seat taken = มีคนนั่งหรือยัง ถ้าว่างต้องตอบ **No, it's free.** · Yes, please take it ขัดกันเอง เพราะ Yes แปลว่ามีคนจองแล้ว",
+      "tip": "Is it taken? → ว่าง = No",
+      "sourceRef": ""
+    },
+    {
+      "position": 21,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "Read the notice:\n“NOTICE TO ALL VISITORS\nThe Civil Registration Office will be closed on Friday, 12 December, for system maintenance. Online services will not be available from 8:00 p.m. on Thursday until 6:00 a.m. on Saturday. Visitors who need to renew an ID card urgently may go to the branch office at City Hall, which will open as usual. We apologize for any inconvenience.”\n\nWhy will the office be closed?",
+      "choices": [
+        "Because staff are on training",
+        "For a new building",
+        "For system maintenance",
+        "Because it is a public holiday"
+      ],
+      "correctChoiceIndex": 2,
+      "explanation": "ประโยคแรกบอกว่าปิด **for system maintenance** (ปรับปรุงระบบ) · วันหยุดราชการไม่ได้กล่าวไว้ในประกาศ",
+      "tip": "Why → หาคำว่า for / because ในเรื่อง",
+      "sourceRef": ""
+    },
+    {
+      "position": 22,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "Read the notice:\n“NOTICE TO ALL VISITORS\nThe Civil Registration Office will be closed on Friday, 12 December, for system maintenance. Online services will not be available from 8:00 p.m. on Thursday until 6:00 a.m. on Saturday. Visitors who need to renew an ID card urgently may go to the branch office at City Hall, which will open as usual. We apologize for any inconvenience.”\n\nWhat can a visitor who needs an ID card urgently do?",
+      "choices": [
+        "Go to the branch office at City Hall",
+        "Call the office on Thursday night",
+        "Use the online service on Friday",
+        "Wait until next month"
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "ประกาศบอกว่าคนที่ต้องต่อบัตรด่วน may go to **the branch office at City Hall** · บริการออนไลน์วันศุกร์ใช้ไม่ได้เพราะระบบปิด",
+      "tip": "หาคำ urgently ในเรื่องแล้วอ่านต่อท้าย",
+      "sourceRef": ""
+    },
+    {
+      "position": 23,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Read the email:\n“To: All staff\nFrom: Human Resources Section\nSubject: English training course\nDear colleagues,\nA free English communication course for staff will start on 5 January. Classes are held every Tuesday and Thursday from 4:00 to 5:30 p.m. in Training Room 2 for eight weeks. The course is limited to 25 participants, so please register with Ms. Suda by 20 December. Priority will be given to staff who often deal with foreign visitors. Participants who attend at least 80 percent of the classes will receive a certificate.\nBest regards,\nHR Section”\n\nWhich staff will be given priority?",
+      "choices": [
+        "Those who already speak good English",
+        "Those who register first",
+        "Those who often deal with foreign visitors",
+        "Those who work in HR"
+      ],
+      "correctChoiceIndex": 2,
+      "explanation": "อีเมลระบุ Priority will be given to staff **who often deal with foreign visitors** · การลงทะเบียนก่อนไม่ได้ถูกระบุว่าเป็นเกณฑ์ แม้จะจำกัด 25 คน",
+      "tip": "priority = สิทธิ์ก่อน หาคำนี้ในเรื่อง",
+      "sourceRef": ""
+    },
+    {
+      "position": 24,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Read the memo:\n“MEMO\nTo: Heads of all divisions\nFrom: Director of Administration\nSubject: Saving electricity in the office\nOur electricity bill rose by 15 percent last year. From next month, air conditioners must be set at 25°C or higher and switched off during the lunch break from 12:00 to 1:00 p.m. The last person to leave each room must turn off all lights and computers. Each division head is responsible for reminding staff of these rules. Divisions that reduce their electricity use the most will be recognized at the end of the year.”\n\nAccording to the memo, what must happen during the lunch break?",
+      "choices": [
+        "All computers must be updated",
+        "Staff must leave the building",
+        "Air conditioners must be switched off",
+        "Lights must be checked by the director"
+      ],
+      "correctChoiceIndex": 2,
+      "explanation": "บันทึกบอกว่าเครื่องปรับอากาศต้อง **switched off during the lunch break** · การปิดคอมพิวเตอร์เป็นหน้าที่ของคนสุดท้ายที่ออกจากห้อง ไม่ใช่ช่วงพักกลางวัน",
+      "tip": "According to … → ตอบตามข้อความ ไม่ใช่ความเห็น",
+      "sourceRef": ""
+    },
+    {
+      "position": 25,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "Read the memo:\n“MEMO\nTo: Heads of all divisions\nFrom: Director of Administration\nSubject: Saving electricity in the office\nOur electricity bill rose by 15 percent last year. From next month, air conditioners must be set at 25°C or higher and switched off during the lunch break from 12:00 to 1:00 p.m. The last person to leave each room must turn off all lights and computers. Each division head is responsible for reminding staff of these rules. Divisions that reduce their electricity use the most will be recognized at the end of the year.”\n\nWho is responsible for reminding staff of the rules?",
+      "choices": [
+        "Each division head",
+        "The electricity company",
+        "The last person to leave the room",
+        "The Director of Administration"
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "บันทึกระบุ **Each division head** is responsible for reminding staff · ผู้อำนวยการเป็นผู้ออกบันทึก ส่วนคนสุดท้ายที่ออกจากห้องมีหน้าที่ปิดไฟและคอมพิวเตอร์",
+      "tip": "responsible for → หาคำนี้แล้วดูประธานของประโยค",
+      "sourceRef": ""
+    }
+  ]
+}

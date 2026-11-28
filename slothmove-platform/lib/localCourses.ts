@@ -49,6 +49,18 @@ export const LOCAL_COURSES: Record<string, LocalCourseMeta> = {
     line: '#d2dcec',
     ink: '#15202f',
     accentRgb: '22, 62, 122'
+  },
+  kp: {
+    id: 'kp',
+    short: 'ก.พ.',
+    readerLabel: 'ก.พ. ภาค ก',
+    accent: '#0f5e55',
+    accentDark: '#0a443d',
+    accentLight: '#2b9488',
+    soft: '#e5f3f0',
+    line: '#d0e6e1',
+    ink: '#12221f',
+    accentRgb: '15, 94, 85'
   }
 };
 

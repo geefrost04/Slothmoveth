@@ -103,21 +103,20 @@ export const COURSES: Course[] = [
     status: 'ready'
   },
   {
-    id: 'ocsc',
+    id: 'kp',
     category: 'ภาค ก. ก.พ.',
-    updatedAt: '2026-06-26',
-    priority: 95,
-    title: 'สอบ ก.พ. ภาค ก.',
+    updatedAt: '2026-11-28',
+    priority: 98,
+    title: 'สอบ ก.พ. ภาค ก',
     subtitle: 'สำนักงานคณะกรรมการข้าราชการพลเรือน',
-    type: 'ข้าราชการพลเรือน · ทุกสายงาน',
-    desc: 'สรุปครบ 3 วิชาหลัก · ความสามารถในการคิดวิเคราะห์ ภาษาอังกฤษ และความรู้การเป็นข้าราชการที่ดี',
+    type: 'ข้าราชการพลเรือน · ระดับปริญญาตรี · ทุกสายงาน',
+    desc: 'โน้ตสรุปและข้อสอบพร้อมเฉลยครบ 3 วิชา · คิดวิเคราะห์ ภาษาอังกฤษ และความรู้การเป็นข้าราชการที่ดี',
     image: '/pic/logo_ocsc.png',
-    fullLink: platformCourseUrl('ocsc'),
-    tags: ['คิดวิเคราะห์', 'ภาษาอังกฤษ', 'ข้าราชการที่ดี'],
-    moreTags: '+เกมฝึกวิเคราะห์',
+    fullLink: platformCourseUrl('kp'),
+    tags: ['อนุกรม', 'เงื่อนไขสัญลักษณ์', 'ภาษาอังกฤษ', 'ข้าราชการที่ดี'],
     subjects: 3,
-    questions: 635,
-    status: 'coming-soon'
+    questions: 0,
+    status: 'ready'
   }
 ];
 

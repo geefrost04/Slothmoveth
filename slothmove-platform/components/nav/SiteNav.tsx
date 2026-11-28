@@ -65,6 +65,16 @@ const COURSE_NAV: Record<string, CourseNavMeta> = {
     hubNote: 'Mini Mock · โน้ตและข้อสอบรายหัวข้อ · ภาคปฏิบัติการ · สัมภาษณ์',
     topicWord: 'หัวข้อ',
     primary: { label: 'Mini Mock', href: '/courses/pat/mini-mock/pat-mini_mock-set-01', title: 'Mini Mock 30 ข้อ', note: 'คละครบ 7 หัวข้อ จับเวลา 36 นาที' }
+  },
+  kp: {
+    chip: 'ก.พ. ภาค ก',
+    accent: '#0f5e55',
+    soft: '#e5f3f0',
+    line: '#d0e6e1',
+    hubTitle: 'หน้ารวม 3 วิชา ก.พ.',
+    hubNote: 'Mini Mock · โน้ตและข้อสอบรายวิชา',
+    topicWord: 'วิชา',
+    primary: { label: 'Mini Mock', href: '/courses/kp/mini-mock/kp-mini_mock-set-01', title: 'Mini Mock 40 ข้อ', note: 'คละ 3 วิชาตามสัดส่วนคะแนน จับเวลา 48 นาที' }
   }
 };
 

@@ -159,11 +159,16 @@ function SeriesConceptVisual({ assets, assetKey, label, title, description, asse
   return <SeriesImageSlot label={label} title={title} description={description} assetName={assetName} />;
 }
 
+// Courses whose lesson notes use the calm long-form reading layout (no marker highlight).
+const READING_COURSES = new Set(['pat', 'kp', 'police_admin']);
+
+
 const COURSE_LABELS: Record<string, string> = {
   police_admin: 'นายสิบตำรวจ',
   onwr: 'สทนช. นักวิเคราะห์นโยบายฯ',
   nesdc: 'สศช. งานวิเคราะห์นโยบายและแผน',
-  pat: 'กทท. นักวิชาการ 6'
+  pat: 'กทท. นักวิชาการ 6',
+  kp: 'ก.พ. ภาค ก'
 };
 
 const SUBJECT_LABELS: Record<string, string> = {
@@ -770,7 +775,7 @@ export function StudySheetReader({ bundle, current }: { bundle: StudySheetBundle
   const dek = lesson ? lesson.lead : currentIndex === 0 ? sheet.description : '';
 
   return (
-    <div className={`${styles.readerShell} ${isCustomSheet ? styles.computerReader : ''} ${frame.frame} ${sheet.course_id === 'pat' ? 'reading-layout' : ''} study-sheet-print-root`} style={local ? localTheme(local) : undefined}>
+    <div className={`${styles.readerShell} ${isCustomSheet ? styles.computerReader : ''} ${frame.frame} ${READING_COURSES.has(sheet.course_id) ? 'reading-layout' : ''} study-sheet-print-root`} style={local ? localTheme(local) : undefined}>
       <BackToTopButton />
       <div className={`${frame.layout} ${outline.length ? '' : frame.noRail}`}>
         <aside className={frame.nav} aria-label="สารบัญชีทสรุป">
@@ -838,7 +843,7 @@ export function StudySheetReader({ bundle, current }: { bundle: StudySheetBundle
               </details>
             ) : null}
 
-            {lesson ? <LessonView lesson={lesson} inReader reading={sheet.course_id === 'pat'} /> : null}
+            {lesson ? <LessonView lesson={lesson} inReader reading={READING_COURSES.has(sheet.course_id)} /> : null}
             {mathLesson && current.slug === 'chapter-01' ? <SeriesLesson assets={assets} /> : null}
             {mathLesson && current.slug === 'chapter-02' ? <AnalogyLesson assets={assets} /> : null}
             {usesMarkdown ? <SafeMarkdown content={current.content_md} assets={assets} id={current.slug} anchors /> : null}
@@ -863,7 +868,7 @@ export function StudySheetReader({ bundle, current }: { bundle: StudySheetBundle
             {(() => {
               const printLesson = lessonFor(section.slug);
               return printLesson
-                ? <LessonView lesson={printLesson} reading={sheet.course_id === 'pat'} />
+                ? <LessonView lesson={printLesson} reading={READING_COURSES.has(sheet.course_id)} />
                 : <SafeMarkdown content={section.content_md} assets={assets} id={`print-${section.slug}`} />;
             })()}
           </section>
