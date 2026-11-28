@@ -17,7 +17,7 @@
 .box :global(strong) { font-weight: 700; }
 
 /* tones */
-.main { background: var(--sl-maroon); color: #fff; }
+.main { background: var(--lesson-fill, var(--sl-maroon)); color: var(--lesson-on-fill, #fff); }
 .warm { background: #fff4d6; color: #7a4f00; }
 .soft { background: var(--sl-maroon-soft); color: var(--sl-maroon); }
 
@@ -35,7 +35,7 @@
 .treeLabel { color: var(--sl-maroon); font-size: 12.5px; font-weight: 800; text-align: right; }
 .treeBoxes { display: flex; flex-wrap: wrap; gap: 8px; }
 .treeBox { flex: 1 1 150px; padding: 9px 14px; border: 1px solid color-mix(in srgb, var(--sl-maroon) 22%, #fff); border-radius: 12px; background: #fff; color: var(--sl-ink); font-size: 15px; line-height: 1.5; }
-.treeBox.here { background: var(--sl-maroon); border-color: var(--sl-maroon); color: #fff; box-shadow: 0 6px 18px -6px color-mix(in srgb, var(--sl-maroon) 60%, transparent); }
+.treeBox.here { background: var(--lesson-fill, var(--sl-maroon)); border-color: var(--lesson-fill, var(--sl-maroon)); color: var(--lesson-on-fill, #fff); box-shadow: 0 6px 18px -6px color-mix(in srgb, var(--lesson-fill, var(--sl-maroon)) 60%, transparent); }
 .treeBox.here small { color: rgba(255, 255, 255, .82); }
 .treeBox.dim { opacity: .55; }
 .treeLink { display: block; width: 2px; height: 16px; margin-left: 98px; background: color-mix(in srgb, var(--sl-maroon) 30%, #fff); }
@@ -54,7 +54,7 @@
 .relCol { display: grid; gap: 6px; justify-items: center; }
 .node { width: 100%; max-width: 340px; padding: 10px 12px; border: 1.5px solid var(--sl-maroon); border-radius: 12px; background: #fff; color: var(--sl-ink); text-align: center; font-size: 15px; line-height: 1.5; }
 .node.dashed { border-style: dashed; border-color: #9aa3b2; }
-.nodeMain { background: var(--sl-maroon); color: #fff; }
+.nodeMain { background: var(--lesson-fill, var(--sl-maroon)); color: var(--lesson-on-fill, #fff); }
 .nodeMain small { color: rgba(255, 255, 255, .8); }
 .edge { color: var(--sl-maroon); font-size: 13px; font-weight: 700; text-align: center; line-height: 1.35; }
 .edgeDashed { color: #7d8799; font-weight: 500; }
@@ -69,8 +69,8 @@
 .flow strong { color: var(--sl-ink); font-size: 15.5px; }
 .flow em { display: inline-block; margin-left: 8px; padding: 0 8px; border-radius: 99px; background: var(--sl-maroon-soft); color: var(--sl-maroon); font-size: 12px; font-style: normal; font-weight: 700; vertical-align: 1px; }
 .flow p { margin: 2px 0 0; color: var(--sl-body); font-size: 14.5px; line-height: 1.65; }
-.flow_main .flowNo { background: var(--sl-maroon); color: #fff; }
-.flow_main > div { border-color: var(--sl-maroon); }
+.flow_main .flowNo { background: var(--lesson-fill, var(--sl-maroon)); color: var(--lesson-on-fill, #fff); }
+.flow_main > div { border-color: var(--lesson-fill, var(--sl-maroon)); }
 .flow_warm .flowNo { background: #fff4d6; border-color: #c99a2e; color: #7a4f00; }
 
 /* matrix */
@@ -78,8 +78,8 @@
 .cell { padding: 12px 14px; border: 1px solid color-mix(in srgb, var(--sl-maroon) 16%, #fff); border-radius: 12px; background: #fff; }
 .cell h5 { margin: 0 0 6px; color: var(--sl-maroon); font-size: 15px; font-weight: 800; }
 .cell ul { margin: 0; padding-left: 18px; color: var(--sl-body); font-size: 14.5px; line-height: 1.65; }
-.cell_main { background: var(--sl-maroon); border-color: var(--sl-maroon); }
-.cell_main h5, .cell_main ul { color: #fff; }
+.cell_main { background: var(--lesson-fill, var(--sl-maroon)); border-color: var(--lesson-fill, var(--sl-maroon)); }
+.cell_main h5, .cell_main ul { color: var(--lesson-on-fill, #fff); }
 .cell_warm { background: #fffaeb; border-color: #f0d898; }
 .cell_soft { background: var(--sl-maroon-soft); }
 
@@ -88,7 +88,7 @@
 .formulaPart { display: grid; gap: 4px; justify-items: center; min-width: 74px; padding: 10px 12px; border-radius: 12px; background: #fff; border: 1px solid color-mix(in srgb, var(--sl-maroon) 18%, #fff); text-align: center; }
 .formulaPart strong { color: var(--sl-maroon); font-size: 22px; line-height: 1.2; font-family: var(--font-display); }
 .formulaPart span { color: var(--sl-muted); font-size: 12.5px; line-height: 1.45; }
-.formulaResult { margin: 12px 0 0; padding: 10px 14px; border-radius: 12px; background: var(--sl-maroon); color: #fff; font-size: 15px; line-height: 1.6; text-align: center; }
+.formulaResult { margin: 12px 0 0; padding: 10px 14px; border-radius: 12px; background: var(--lesson-fill, var(--sl-maroon)); color: var(--lesson-on-fill, #fff); font-size: 15px; line-height: 1.6; text-align: center; }
 
 /* bars */
 .bars { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 8px; align-items: end; }
@@ -98,7 +98,7 @@
 .barUp { align-items: flex-end; border-bottom: 1px solid color-mix(in srgb, var(--sl-maroon) 30%, #fff); }
 .barDown { align-items: flex-start; }
 .barUp span, .barDown span { display: block; width: 100%; height: var(--h); min-height: 3px; }
-.barPos { background: var(--sl-maroon); border-radius: 6px 6px 0 0; }
+.barPos { background: var(--lesson-fill, var(--sl-maroon)); border-radius: 6px 6px 0 0; }
 .barNeg { background: #d86a4f; border-radius: 0 0 6px 6px; }
 .bar b { color: var(--sl-ink); font-size: 13px; }
 .bar span { color: var(--sl-body); font-size: 12.5px; line-height: 1.35; }
@@ -112,5 +112,5 @@
 }
 
 /* Bold text on filled (dark) surfaces stays white */
-.formulaResult strong, .nodeMain strong, .treeBox.here strong, .chip.main strong, .cell_main strong, .flow_main .flowNo strong { color: #fff !important; }
+.formulaResult strong, .nodeMain strong, .treeBox.here strong, .chip.main strong, .cell_main strong, .flow_main .flowNo strong { color: var(--lesson-on-fill, #fff) !important; }
 .chip.warm strong { color: inherit !important; }

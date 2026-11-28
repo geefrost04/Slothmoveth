@@ -18,7 +18,7 @@ export const DASH_COURSES: DashCourse[] = [
   { id: 'onwr', name: 'สทนช. นักวิเคราะห์นโยบายและแผน', short: 'สทนช.', agency: 'สำนักงานทรัพยากรน้ำแห่งชาติ', href: '/courses/onwr', accent: '#0b5f86', soft: '#e3f3fa', icon: '/pic/logo_onwr.png' },
   { id: 'nesdc', name: 'สศช. งานวิเคราะห์นโยบายและแผน', short: 'สศช.', agency: 'สำนักงานสภาพัฒนาการเศรษฐกิจและสังคมแห่งชาติ', href: '/courses/nesdc', accent: '#5b3fa6', soft: '#f1ecfb', icon: '/pic/logo_nesdc.png' },
   { id: 'pat', name: 'กทท. นักวิชาการ 6', short: 'กทท.', agency: 'การท่าเรือแห่งประเทศไทย', href: '/courses/pat', accent: '#163e7a', soft: '#e8eef8', icon: '/pic/logo_pat.png' },
-  { id: 'kp', name: 'ก.พ. ภาค ก', short: 'ก.พ.', agency: 'สำนักงาน ก.พ.', href: '/courses/kp', accent: '#0f5e55', soft: '#e5f3f0', icon: '/pic/logo_ocsc.png' }
+  { id: 'kp', name: 'ก.พ. ภาค ก', short: 'ก.พ.', agency: 'สำนักงาน ก.พ.', href: '/courses/kp', accent: '#1c1917', soft: '#fff6d1', icon: '/pic/logo_ocsc.png' }
 ];
 
 const ONWR_TOPIC_IDS = new Set(['org', 'admin', 'rules', 'policy', 'masterplan', 'monitoring', 'project', 'meeting', 'wateract']);

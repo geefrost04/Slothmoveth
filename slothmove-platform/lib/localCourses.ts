@@ -11,6 +11,10 @@ export type LocalCourseMeta = {
   line: string;
   ink: string;
   accentRgb: string; // "r, g, b" of accent, for translucent fills
+  // Optional light fill (kp yellow): filled cards/chips use fill + onFill text instead of accent + white.
+  fill?: string;
+  onFill?: string;
+  onFillMuted?: string;
 };
 
 export const LOCAL_COURSES: Record<string, LocalCourseMeta> = {
@@ -54,13 +58,16 @@ export const LOCAL_COURSES: Record<string, LocalCourseMeta> = {
     id: 'kp',
     short: 'ก.พ.',
     readerLabel: 'ก.พ. ภาค ก',
-    accent: '#0f5e55',
-    accentDark: '#0a443d',
-    accentLight: '#2b9488',
-    soft: '#e5f3f0',
-    line: '#d0e6e1',
-    ink: '#12221f',
-    accentRgb: '15, 94, 85'
+    accent: '#1c1917',
+    accentDark: '#000000',
+    accentLight: '#ffc72c',
+    soft: '#fff6d1',
+    line: '#f2e2a4',
+    ink: '#1c1917',
+    accentRgb: '245, 184, 0',
+    fill: '#f5b800',
+    onFill: '#1c1917',
+    onFillMuted: '#4a3b00'
   }
 };
 

@@ -49,8 +49,8 @@ const QUICK_STARTS = [
     note: 'ภาค ก ระดับปริญญาตรี',
     href: '/courses/kp/mini-mock/kp-mini_mock-set-01',
     icon: '/pic/logo_ocsc.png',
-    accent: '#0f5e55',
-    soft: '#e5f3f0',
+    accent: '#1c1917',
+    soft: '#fff6d1',
     label: 'Mini Mock 40 ข้อ'
   }
 ];

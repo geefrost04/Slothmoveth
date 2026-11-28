@@ -32,7 +32,7 @@
 .navBack:hover { color: var(--accent); }
 .navTitle { margin: 18px 0 8px; color: var(--ink); font-size: 14px; font-weight: 800; }
 .navProgress { height: 4px; margin: 0 0 6px; border-radius: 2px; background: #eadfe0; overflow: hidden; }
-.navProgress span { display: block; height: 100%; background: var(--accent); }
+.navProgress span { display: block; height: 100%; background: var(--reader-fill, var(--accent)); }
 
 .tocGroup + .tocGroup { margin-top: 6px; }
 .tocGroupLabel { margin: 18px 10px 6px; color: var(--accent); font-size: 12px; font-weight: 800; }
@@ -49,7 +49,7 @@
   text-decoration: none;
 }
 .tocLink:hover { background: #f3ecec; color: var(--ink); }
-.tocActive { background: var(--accent-soft); color: var(--accent); font-weight: 700; box-shadow: inset 3px 0 0 var(--accent); }
+.tocActive { background: var(--accent-soft); color: var(--accent); font-weight: 700; box-shadow: inset 3px 0 0 var(--reader-fill, var(--accent)); }
 .tocNo { color: #a39599; font-size: 12px; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.75; }
 .tocActive .tocNo { color: var(--accent); }
 
@@ -104,11 +104,11 @@
   gap: 8px;
   padding: 20px 22px;
   border-radius: 14px;
-  background: var(--accent);
-  color: #fff;
+  background: var(--reader-fill, var(--accent));
+  color: var(--reader-on-fill, #fff);
   box-shadow: 0 18px 36px -24px rgba(90, 16, 28, .7);
 }
-.formula span, .formula small { color: #f3cfd5; font-size: 13px; font-weight: 700; }
+.formula span, .formula small { color: var(--reader-on-fill-muted, #f3cfd5); font-size: 13px; font-weight: 700; }
 .formula strong { font-family: var(--font-display); font-size: 22px; line-height: 1.35; }
 
 /* Chapter tracker: one segment per chapter of this part */
@@ -117,7 +117,7 @@
 .track a { display: block; height: 6px; border-radius: 3px; background: #eadfe0; transition: background .15s ease; }
 .track a:hover { background: #d4b9bd; }
 .track li.trackDone a { background: #cfa6ac; }
-.track li.trackNow a { background: var(--accent); }
+.track li.trackNow a { background: var(--reader-fill, var(--accent)); }
 
 /* Content */
 .frame .main .body { max-width: var(--measure); margin-top: 30px; }
@@ -182,7 +182,7 @@
   text-decoration: none;
 }
 .rail a:hover { color: var(--ink); }
-.rail a.railActive { border-left-color: var(--accent); color: var(--accent); font-weight: 700; }
+.rail a.railActive { border-left-color: var(--reader-fill, var(--accent)); color: var(--accent); font-weight: 700; }
 
 @media (max-width: 1280px) {
   .layout { grid-template-columns: 248px minmax(0, 1fr); }

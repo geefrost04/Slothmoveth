@@ -19,6 +19,9 @@ type CourseNavMeta = {
   accent: string;
   soft: string;
   line: string;
+  /** Optional filled-button colour + text colour, for light accents (kp yellow). */
+  fill?: string;
+  onFill?: string;
   hubTitle: string;
   hubNote: string;
   topicWord: string;
@@ -68,9 +71,11 @@ const COURSE_NAV: Record<string, CourseNavMeta> = {
   },
   kp: {
     chip: 'ก.พ. ภาค ก',
-    accent: '#0f5e55',
-    soft: '#e5f3f0',
-    line: '#d0e6e1',
+    accent: '#1c1917',
+    soft: '#fff6d1',
+    line: '#f2e2a4',
+    fill: '#f5b800',
+    onFill: '#1c1917',
     hubTitle: 'หน้ารวม 3 วิชา ก.พ.',
     hubNote: 'Mini Mock · โน้ตและข้อสอบรายวิชา',
     topicWord: 'วิชา',
@@ -181,7 +186,7 @@ export function SiteNav({ course }: { course?: CourseConfig }) {
     window.location.href = '/';
   }
 
-  const style = meta ? ({ '--nav-accent': meta.accent, '--nav-soft': meta.soft, '--nav-line': meta.line } as React.CSSProperties) : undefined;
+  const style = meta ? ({ '--nav-accent': meta.accent, '--nav-soft': meta.soft, '--nav-line': meta.line, ...(meta.fill ? { '--nav-fill': meta.fill, '--nav-on-fill': meta.onFill } : {}) } as React.CSSProperties) : undefined;
 
   return (
     <>

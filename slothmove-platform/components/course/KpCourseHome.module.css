@@ -1,14 +1,18 @@
-/* ก.พ. landing: the police course template (PoliceCourseHome.module.css) in teal. */
+/* ก.พ. landing: the police course template (PoliceCourseHome.module.css) in yellow. */
 .page {
-  --ink: #12221f;
+  --ink: #1c1917;
   --muted: #566572;
-  --line: #dce8e5;
-  --line-strong: #c4d9d4;
-  --arrow: #98bab3;
-  --accent: #0f5e55;
-  --accent-soft: #e5f3f0;
-  --page-bg: #f5f9f8;
-  --shadow-tint: rgb(10, 68, 61);
+  --line: #ece7d8;
+  --line-strong: #e0d6b8;
+  --arrow: #c9b77a;
+  --accent: #1c1917;
+  --accent-soft: #fff6d1;
+  /* Yellow fills carry dark ink text; --accent stays near-black for text and links. */
+  --accent-fill: #f5b800;
+  --accent-fill-hover: #ffc72c;
+  --on-accent-fill: #1c1917;
+  --page-bg: #fafaf8;
+  --shadow-tint: rgb(90, 70, 0);
 }
 
 .partCard { display: grid; gap: 14px; padding: 18px 22px; border: 1px solid var(--line); border-radius: 14px; background: #fff; }

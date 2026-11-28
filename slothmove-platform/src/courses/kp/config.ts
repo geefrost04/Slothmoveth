@@ -15,10 +15,10 @@ export const kpConfig: CourseConfig = {
   category: 'ก.พ. (ภาค ก)',
   type: 'สอบภาค ก. (ก.พ.)',
   theme: {
-    primary: '#0f5e55',
-    primaryDark: '#0a443d',
-    accent: '#2b9488',
-    accentSoft: '#e5f3f0',
+    primary: '#1c1917',
+    primaryDark: '#000000',
+    accent: '#f5b800',
+    accentSoft: '#fff6d1',
     surface: '#ffffff',
     logo: '/pic/logo_ocsc.png'
   },

@@ -252,7 +252,7 @@
   display: block;
   height: 100%;
   border-radius: inherit;
-  background: linear-gradient(90deg, var(--exam-red), var(--exam-accent));
+  background: var(--exam-fill, linear-gradient(90deg, var(--exam-red), var(--exam-accent)));
   transition: width 280ms ease;
 }
 
@@ -398,13 +398,13 @@
 }
 
 .primaryButton {
-  border: 1px solid var(--exam-red);
-  color: #fff;
-  background: linear-gradient(135deg, var(--exam-red), var(--exam-accent));
+  border: 1px solid var(--exam-fill, var(--exam-red));
+  color: var(--exam-on-fill, #fff);
+  background: var(--exam-fill, linear-gradient(135deg, var(--exam-red), var(--exam-accent)));
   box-shadow: 0 8px 18px color-mix(in srgb, var(--exam-red) 20%, transparent);
 }
 
-.primaryButton:hover { background: var(--exam-red-dark); transform: translateY(-1px); }
+.primaryButton:hover { background: var(--exam-fill-hover, var(--exam-red-dark)); transform: translateY(-1px); }
 
 .secondaryButton {
   border: 1px solid #cdd3dc;
@@ -453,7 +453,7 @@
 }
 
 .numberButton:hover { border-color: var(--exam-red); }
-.answeredNumber { border-color: var(--exam-red); color: #fff; background: var(--exam-red); }
+.answeredNumber { border-color: var(--exam-fill, var(--exam-red)); color: var(--exam-on-fill, #fff); background: var(--exam-fill, var(--exam-red)); }
 .flaggedNumber { border-color: var(--exam-orange); color: #fff; background: var(--exam-orange); }
 .currentNumber { outline: 2px solid var(--exam-red); outline-offset: 2px; }
 .answeredNumber.currentNumber { outline-color: var(--exam-red-dark); }
@@ -473,7 +473,7 @@
 .legend div { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 9px; }
 .legend strong { color: var(--exam-ink); }
 .answeredDot, .flaggedDot, .emptyDot { width: 14px; height: 14px; border-radius: 50%; }
-.answeredDot { background: var(--exam-red); }
+.answeredDot { background: var(--exam-fill, var(--exam-red)); }
 .flaggedDot { background: var(--exam-orange); }
 .emptyDot { background: #dfe3e9; }
 
@@ -878,7 +878,7 @@
   cursor: pointer;
 }
 
-.submitConfirmActions button:last-child { border-color: var(--exam-red); color: #fff; background: var(--exam-red); }
+.submitConfirmActions button:last-child { border-color: var(--exam-fill, var(--exam-red)); color: var(--exam-on-fill, #fff); background: var(--exam-fill, var(--exam-red)); }
 .submitConfirmActions button:last-child:hover { background: var(--exam-red-dark); }
 
 .loginPromptBackdrop {
@@ -1115,7 +1115,7 @@
 .completionOfferAllIn strong { font-size: 16px; line-height: 1.35; }
 .completionOfferIndividual small,
 .completionOfferAllIn small { color: #657382; font-size: 11px; line-height: 1.5; }
-.completionOfferAllIn { border-color: var(--exam-red); color: #fff; background: var(--exam-red); }
+.completionOfferAllIn { border-color: var(--exam-fill, var(--exam-red)); color: var(--exam-on-fill, #fff); background: var(--exam-fill, var(--exam-red)); }
 .completionOfferAllIn > span { color: #f8db8a; }
 .completionOfferAllIn small { color: #f8dfe3; }
 .completionOfferCheckout { display: block; margin-top: auto; }
@@ -2037,7 +2037,7 @@
 .startCard > p { margin: 0; color: #5b6475; font-size: 15px; line-height: 1.7; }
 .startStats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
 .startStats div { display: grid; justify-items: center; gap: 2px; padding: 12px 8px; border-radius: 12px; background: #f6f7fa; }
-.startStats strong { color: var(--exam-accent, #8b1e3f); font-size: 26px; line-height: 1.1; }
+.startStats strong { color: var(--exam-accent-text, var(--exam-accent, #8b1e3f)); font-size: 26px; line-height: 1.1; }
 .startStats span { color: #5b6475; font-size: 13px; font-weight: 700; }
 .startTopics { font-size: 13.5px !important; }
 .startRules { display: grid; gap: 6px; margin: 0; padding-left: 20px; color: #3b4252; font-size: 14px; line-height: 1.6; }

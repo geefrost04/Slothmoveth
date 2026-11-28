@@ -117,7 +117,8 @@ function localTheme(meta: LocalCourseMeta) {
     '--lesson-accent-soft': `rgba(${meta.accentRgb}, .08)`,
     '--lesson-ink': meta.ink,
     '--lesson-line': meta.line,
-    '--lesson-paper': `color-mix(in srgb, ${meta.soft} 45%, #fff)`
+    '--lesson-paper': `color-mix(in srgb, ${meta.soft} 45%, #fff)`,
+    ...(meta.fill ? { '--reader-fill': meta.fill, '--reader-on-fill': meta.onFill, '--reader-on-fill-muted': meta.onFillMuted, '--lesson-fill': meta.fill, '--lesson-on-fill': meta.onFill, '--lesson-paper': '#fafaf9' } : {})
   } as React.CSSProperties;
 }
 

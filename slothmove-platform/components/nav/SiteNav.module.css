@@ -32,7 +32,7 @@
   white-space: nowrap;
   text-decoration: none;
 }
-.chip i { width: 6px; height: 6px; border-radius: 50%; background: var(--nav-accent); }
+.chip i { width: 6px; height: 6px; border-radius: 50%; background: var(--nav-fill, var(--nav-accent)); }
 .chip img { width: 18px; height: 18px; margin-left: -4px; object-fit: contain; }
 
 .back {
@@ -74,8 +74,8 @@
 .action:hover { border-color: var(--nav-accent); color: var(--nav-accent); }
 .action svg { width: 17px; height: 17px; flex: 0 0 auto; }
 .current { border-color: var(--nav-line); background: var(--nav-soft); color: var(--nav-accent); }
-.primary { border-color: var(--nav-accent); background: var(--nav-accent); color: #fff; }
-.primary:hover { color: #fff; filter: brightness(1.08); }
+.primary { border-color: var(--nav-fill, var(--nav-accent)); background: var(--nav-fill, var(--nav-accent)); color: var(--nav-on-fill, #fff); }
+.primary:hover { color: var(--nav-on-fill, #fff); filter: brightness(1.08); }
 .register { border-color: #16a34a; background: #16a34a; color: #fff; }
 .register:hover { color: #fff; border-color: #15803d; background: #15803d; }
 .quiet { color: #64748b; }
@@ -150,9 +150,9 @@
 .drawerList > a > svg { color: #94a3b8; }
 .drawerIcon { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 11px; background: var(--nav-soft); color: var(--nav-accent); font-weight: 900; }
 .drawerIcon svg { width: 18px; height: 18px; }
-.drawerPrimary { margin-bottom: 4px; border-color: var(--nav-accent) !important; background: var(--nav-accent) !important; color: #fff !important; }
-.drawerPrimary small, .drawerPrimary > svg { color: rgba(255, 255, 255, 0.85) !important; }
-.drawerPrimary .drawerIcon { background: rgba(255, 255, 255, 0.16); color: #fff; }
+.drawerPrimary { margin-bottom: 4px; border-color: var(--nav-fill, var(--nav-accent)) !important; background: var(--nav-fill, var(--nav-accent)) !important; color: var(--nav-on-fill, #fff) !important; }
+.drawerPrimary small, .drawerPrimary > svg { color: var(--nav-on-fill, rgba(255, 255, 255, 0.85)) !important; }
+.drawerPrimary .drawerIcon { background: rgba(255, 255, 255, 0.16); color: var(--nav-on-fill, #fff); }
 .drawerQuiet { margin-top: 6px; color: #64748b !important; }
 
 @media (max-width: 1080px) {

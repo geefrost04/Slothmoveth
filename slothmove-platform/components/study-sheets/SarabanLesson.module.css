@@ -45,7 +45,7 @@
 .sectionHeader { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 14px; margin-bottom: 18px; }
 .sectionIndex {
   display: grid; place-items: center; width: 44px; height: 44px; border-radius: 12px;
-  background: var(--sl-maroon); color: #fff; font-weight: 900; font-size: 15px;
+  background: var(--lesson-fill, var(--sl-maroon)); color: var(--lesson-on-fill, #fff); font-weight: 900; font-size: 15px;
 }
 .sectionEyebrow { display: block; color: var(--sl-maroon); font-size: 11px; font-weight: 900; letter-spacing: .08em; text-transform: uppercase; }
 .sectionHeader h2 { margin: 2px 0 0; color: var(--sl-ink); font-family: var(--font-display); font-size: clamp(20px, 2.6vw, 26px); line-height: 1.3; }
@@ -55,7 +55,7 @@
 .cardGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; }
 .card {
   display: flex; flex-direction: column; gap: 8px; padding: 16px 18px;
-  border: 1px solid #f3dfd7; border-top: 4px solid var(--sl-maroon); border-radius: 12px; background: var(--sl-paper);
+  border: 1px solid #f3dfd7; border-top: 4px solid var(--lesson-fill, var(--sl-maroon)); border-radius: 12px; background: var(--sl-paper);
 }
 .cardTag { align-self: flex-start; padding: 3px 9px; border-radius: 999px; background: var(--sl-maroon-soft); color: var(--sl-maroon); font-size: 11px; font-weight: 900; }
 .card h3 { margin: 0; color: var(--sl-ink); font-size: 18px; line-height: 1.35; }
@@ -117,7 +117,7 @@
 .align_indent { justify-content: flex-start; padding-left: 18%; }
 .letterPin {
   display: inline-grid; place-items: center; flex: 0 0 22px; width: 22px; height: 22px; border-radius: 50%;
-  background: var(--sl-maroon); color: #fff; font-size: 11px; font-weight: 900;
+  background: var(--lesson-fill, var(--sl-maroon)); color: var(--lesson-on-fill, #fff); font-size: 11px; font-weight: 900;
 }
 .letterText { color: #2b2124; line-height: 1.45; }
 .letterLegend { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
@@ -151,7 +151,7 @@
 .quizGrid { display: grid; gap: 14px; }
 .quizCard { padding: 16px 18px; border-radius: 12px; background: var(--sl-paper); border: 1px solid #f1ddd5; }
 .quizQuestion { margin: 0 0 10px; color: var(--sl-ink); font-size: 15.5px; font-weight: 700; line-height: 1.6; }
-.quizQuestion > span:first-child { display: inline-block; margin-right: 8px; padding: 2px 8px; border-radius: 6px; background: var(--sl-maroon); color: #fff; font-size: 12px; }
+.quizQuestion > span:first-child { display: inline-block; margin-right: 8px; padding: 2px 8px; border-radius: 6px; background: var(--lesson-fill, var(--sl-maroon)); color: var(--lesson-on-fill, #fff); font-size: 12px; }
 .quizChoices { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .quizChoice {
   display: flex; gap: 10px; align-items: center; padding: 10px 12px; border-radius: 10px; border: 1px solid #e9d3ca;

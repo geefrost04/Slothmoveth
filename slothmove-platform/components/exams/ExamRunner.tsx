@@ -195,7 +195,7 @@ function DocumentIcon() {
 function localExamTheme(courseId?: string) {
   const meta = localCourse(courseId);
   return meta
-    ? ({ '--exam-red': meta.accent, '--exam-red-dark': meta.accentDark, '--exam-red-soft': meta.soft, '--exam-accent': meta.accentLight } as React.CSSProperties)
+    ? ({ '--exam-red': meta.accent, '--exam-red-dark': meta.accentDark, '--exam-red-soft': meta.soft, '--exam-accent': meta.accentLight, ...(meta.fill ? { '--exam-fill': meta.fill, '--exam-on-fill': meta.onFill, '--exam-fill-hover': meta.accentLight, '--exam-accent-text': meta.accent } : {}) } as React.CSSProperties)
     : undefined;
 }
 
