@@ -143,8 +143,8 @@
 .clip::after { content: ''; position: absolute; inset: .35em .15em .5em; border: .16em solid #b6c0bb; border-radius: 1em; border-top-color: transparent; }
 
 /* real product mockup */
-.photo { display: grid; place-items: center; width: 100%; height: 250px; }
-.photo img { width: auto; max-width: 100%; height: 100%; object-fit: contain; }
+.photo { display: flex; align-items: center; justify-content: center; width: 100%; height: 250px; min-height: 0; }
+.photo img { display: block; width: auto; max-width: 100%; height: 100%; min-height: 0; object-fit: contain; }
 .photoLg { width: 100%; }
 .photoLg img { display: block; width: 100%; height: auto; }
 @media (max-width: 720px) { .photo { height: 170px; } }

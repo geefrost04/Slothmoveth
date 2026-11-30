@@ -9,8 +9,8 @@ import { DEMO_PRODUCTS } from '@/lib/shopDemo';
 import styles from '@/components/shop/Shop.module.css';
 
 export const metadata: Metadata = buildMetadata({
-  title: 'ร้านค้า SlothMove: ชีทสรุปและ Template เตรียมสอบราชการ',
-  description: 'ชีทสรุปเตรียมสอบราชการแบบ PDF และ Template วางแผนอ่าน ซื้อครั้งเดียว ดาวน์โหลดซ้ำได้ตลอดจากบัญชีของคุณ',
+  title: 'ร้านค้า SlothMove: ชีทสรุปเตรียมสอบราชการ',
+  description: 'ชีทสรุปเตรียมสอบราชการแบบ PDF ซื้อครั้งเดียว ดาวน์โหลดซ้ำได้ตลอดจากบัญชีของคุณ',
   path: '/shop',
 });
 
@@ -79,7 +79,7 @@ export default async function ShopPage({ searchParams }: { searchParams: Promise
             {demo ? <p className={styles.demoNote}>โหมดตัวอย่าง: สินค้าส่วนใหญ่ในหน้านี้เป็นของสมมติ เห็นเฉพาะในเครื่อง</p> : null}
             <p className={styles.eyebrow}>ร้านค้า SlothMove</p>
             <h1>ตัวช่วยเตรียมสอบ <span className={styles.mark}>พร้อมใช้</span></h1>
-            <p className={styles.lead}>ชีทสรุปจากตัวกฎหมายฉบับจริง และ Template วางแผนอ่าน ซื้อครั้งเดียว ดาวน์โหลดซ้ำได้ตลอดจากบัญชีของคุณ</p>
+            <p className={styles.lead}>ชีทสรุปจากตัวกฎหมายฉบับจริง ซื้อครั้งเดียว ดาวน์โหลดซ้ำได้ตลอดจากบัญชีของคุณ</p>
             <ul className={styles.trust}>
               <li>ดาวน์โหลดได้ทันทีหลังจ่าย</li>
               <li>อัปเดตฟรีเมื่อเนื้อหาเปลี่ยน</li>

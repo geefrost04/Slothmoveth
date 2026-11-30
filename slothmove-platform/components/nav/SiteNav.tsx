@@ -303,7 +303,7 @@ export function SiteNav({ course }: { course?: CourseConfig }) {
           </Link>
           <Link href="/shop">
             <span className={styles.drawerIcon}><BagIcon /></span>
-            <span><strong>ร้านค้า</strong><small>ชีทสรุป · Template ดาวน์โหลดได้ตลอด</small></span>
+            <span><strong>ร้านค้า</strong><small>ชีทสรุป ดาวน์โหลดได้ตลอด</small></span>
             <ArrowIcon />
           </Link>
           <Link href="/dashboard">
