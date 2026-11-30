@@ -9,7 +9,9 @@ const FILES = {
   water: ['onwrWaterLessons.ts'],
   planning: ['onwrPlanningLessons.ts'],
   // One extra chapter per thin topic, one file each.
-  extra: fs.readdirSync('components/study-sheets/onwrExtra').filter((f) => f.endsWith('.ts')).map((f) => `onwrExtra/${f}`)
+  extra: fs.readdirSync('components/study-sheets/onwrExtra').filter((f) => f.endsWith('.ts')).map((f) => `onwrExtra/${f}`),
+  // Deep reading-layout chapters, one file per written topic: source 'onwr-<topic>'.
+  ...Object.fromEntries(fs.readdirSync('components/study-sheets/onwr').filter((f) => f.endsWith('.ts')).map((f) => [`onwr-${f.replace(/\.ts$/, '')}`, [`onwr/${f}`]]))
 };
 const REVIEW_TITLES = { general: 'ทบทวนความรู้ทั่วไป', water: 'ทบทวน พ.ร.บ.น้ำและแผนแม่บทน้ำ', planning: 'ทบทวนนโยบาย แผน และการประเมินผล' };
 

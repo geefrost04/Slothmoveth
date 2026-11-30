@@ -114,3 +114,7 @@
 /* Bold text on filled (dark) surfaces stays white */
 .formulaResult strong, .nodeMain strong, .treeBox.here strong, .chip.main strong, .cell_main strong, .flow_main .flowNo strong { color: var(--lesson-on-fill, #fff) !important; }
 .chip.warm strong { color: inherit !important; }
+
+/* Phones: stack relation sources so long agency names never push the page sideways. */
+.relCol, .node { min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 560px) { .relSources { grid-template-columns: minmax(0, 1fr); } }

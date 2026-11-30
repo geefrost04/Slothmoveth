@@ -9,6 +9,15 @@ import { LESSON as EXTRA_PROJECT } from './onwrExtra/project';
 import { LESSON as EXTRA_MEETING } from './onwrExtra/meeting';
 import { LESSON as EXTRA_RULES } from './onwrExtra/rules';
 import { LESSONS as EXTRA_INTERVIEW } from './onwrExtra/interview';
+import { LESSONS as DEEP_ORG } from './onwr/org';
+import { LESSONS as DEEP_ADMIN } from './onwr/admin';
+import { LESSONS as DEEP_RULES } from './onwr/rules';
+import { LESSONS as DEEP_POLICY } from './onwr/policy';
+import { LESSONS as DEEP_MASTERPLAN } from './onwr/masterplan';
+import { LESSONS as DEEP_MONITORING } from './onwr/monitoring';
+import { LESSONS as DEEP_PROJECT } from './onwr/project';
+import { LESSONS as DEEP_MEETING } from './onwr/meeting';
+import { LESSONS as DEEP_WATERACT } from './onwr/wateract';
 import TOPICS from './onwrTopics.json';
 import { thaiWrapDeep } from '@/lib/thaiText';
 
@@ -19,6 +28,16 @@ const SOURCES: Record<string, NoteLesson[]> = {
   water: ONWR_WATER_LESSONS,
   planning: ONWR_PLANNING_LESSONS,
   // Extra chapters for thin topics (components/study-sheets/onwrExtra/<topic>.ts).
+  // Deep reading-layout chapters per topic (components/study-sheets/onwr/<topic>.ts), used for the 9 written topics.
+  'onwr-org': DEEP_ORG,
+  'onwr-admin': DEEP_ADMIN,
+  'onwr-rules': DEEP_RULES,
+  'onwr-policy': DEEP_POLICY,
+  'onwr-masterplan': DEEP_MASTERPLAN,
+  'onwr-monitoring': DEEP_MONITORING,
+  'onwr-project': DEEP_PROJECT,
+  'onwr-meeting': DEEP_MEETING,
+  'onwr-wateract': DEEP_WATERACT,
   extra: [EXTRA_ORG, EXTRA_MASTERPLAN, EXTRA_MONITORING, EXTRA_PROJECT, EXTRA_MEETING, EXTRA_RULES, ...EXTRA_INTERVIEW]
 };
 

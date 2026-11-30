@@ -4,12 +4,20 @@
     "intro": "ความรู้เกี่ยวกับสำนักงานทรัพยากรน้ำแห่งชาติ",
     "lessons": [
       [
-        "general",
-        "lesson-01"
+        "onwr-org",
+        "onwr-org-1"
       ],
       [
-        "extra",
-        "extra-org"
+        "onwr-org",
+        "onwr-org-2"
+      ],
+      [
+        "onwr-org",
+        "onwr-org-3"
+      ],
+      [
+        "onwr-org",
+        "onwr-org-4"
       ]
     ]
   },
@@ -18,12 +26,20 @@
     "intro": "ความรู้เบื้องต้นเกี่ยวกับการบริหารจัดการองค์กรภาครัฐ",
     "lessons": [
       [
-        "general",
-        "lesson-02"
+        "onwr-admin",
+        "onwr-admin-1"
       ],
       [
-        "general",
-        "lesson-03"
+        "onwr-admin",
+        "onwr-admin-2"
+      ],
+      [
+        "onwr-admin",
+        "onwr-admin-3"
+      ],
+      [
+        "onwr-admin",
+        "onwr-admin-4"
       ]
     ]
   },
@@ -32,16 +48,24 @@
     "intro": "กฎ ระเบียบเกี่ยวกับพนักงานราชการและการปฏิบัติราชการทั่วไป",
     "lessons": [
       [
-        "general",
-        "lesson-04"
+        "onwr-rules",
+        "onwr-rules-1"
       ],
       [
-        "general",
-        "lesson-05"
+        "onwr-rules",
+        "onwr-rules-2"
       ],
       [
-        "extra",
-        "extra-rules"
+        "onwr-rules",
+        "onwr-rules-3"
+      ],
+      [
+        "onwr-rules",
+        "onwr-rules-4"
+      ],
+      [
+        "onwr-rules",
+        "onwr-rules-5"
       ]
     ]
   },
@@ -50,12 +74,20 @@
     "intro": "ความรู้เกี่ยวกับการจัดทำนโยบายและแผน",
     "lessons": [
       [
-        "planning",
-        "lesson-01"
+        "onwr-policy",
+        "onwr-policy-1"
       ],
       [
-        "planning",
-        "lesson-02"
+        "onwr-policy",
+        "onwr-policy-2"
+      ],
+      [
+        "onwr-policy",
+        "onwr-policy-3"
+      ],
+      [
+        "onwr-policy",
+        "onwr-policy-4"
       ]
     ]
   },
@@ -64,12 +96,20 @@
     "intro": "ความรู้เกี่ยวกับนโยบายและแผนแม่บทบริหารจัดการทรัพยากรน้ำ",
     "lessons": [
       [
-        "water",
-        "lesson-05"
+        "onwr-masterplan",
+        "onwr-masterplan-1"
       ],
       [
-        "extra",
-        "extra-masterplan"
+        "onwr-masterplan",
+        "onwr-masterplan-2"
+      ],
+      [
+        "onwr-masterplan",
+        "onwr-masterplan-3"
+      ],
+      [
+        "onwr-masterplan",
+        "onwr-masterplan-4"
       ]
     ]
   },
@@ -78,12 +118,20 @@
     "intro": "ความรู้เกี่ยวกับการติดตามและการประเมินผลงานโครงการ",
     "lessons": [
       [
-        "planning",
-        "lesson-04"
+        "onwr-monitoring",
+        "onwr-monitoring-1"
       ],
       [
-        "extra",
-        "extra-monitoring"
+        "onwr-monitoring",
+        "onwr-monitoring-2"
+      ],
+      [
+        "onwr-monitoring",
+        "onwr-monitoring-3"
+      ],
+      [
+        "onwr-monitoring",
+        "onwr-monitoring-4"
       ]
     ]
   },
@@ -92,12 +140,20 @@
     "intro": "ความรู้เกี่ยวกับการวิเคราะห์แผนงานโครงการ",
     "lessons": [
       [
-        "planning",
-        "lesson-03"
+        "onwr-project",
+        "onwr-project-1"
       ],
       [
-        "extra",
-        "extra-project"
+        "onwr-project",
+        "onwr-project-2"
+      ],
+      [
+        "onwr-project",
+        "onwr-project-3"
+      ],
+      [
+        "onwr-project",
+        "onwr-project-4"
       ]
     ]
   },
@@ -106,12 +162,20 @@
     "intro": "ความรู้เกี่ยวกับการบริหารจัดการประชุมและการมีส่วนร่วม",
     "lessons": [
       [
-        "planning",
-        "lesson-05"
+        "onwr-meeting",
+        "onwr-meeting-1"
       ],
       [
-        "extra",
-        "extra-meeting"
+        "onwr-meeting",
+        "onwr-meeting-2"
+      ],
+      [
+        "onwr-meeting",
+        "onwr-meeting-3"
+      ],
+      [
+        "onwr-meeting",
+        "onwr-meeting-4"
       ]
     ]
   },
@@ -120,20 +184,20 @@
     "intro": "พระราชบัญญัติทรัพยากรน้ำ พ.ศ. 2561",
     "lessons": [
       [
-        "water",
-        "lesson-01"
+        "onwr-wateract",
+        "onwr-wateract-1"
       ],
       [
-        "water",
-        "lesson-02"
+        "onwr-wateract",
+        "onwr-wateract-2"
       ],
       [
-        "water",
-        "lesson-03"
+        "onwr-wateract",
+        "onwr-wateract-3"
       ],
       [
-        "water",
-        "lesson-04"
+        "onwr-wateract",
+        "onwr-wateract-4"
       ]
     ]
   },

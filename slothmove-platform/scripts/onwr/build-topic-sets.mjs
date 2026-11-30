@@ -8,6 +8,9 @@ import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { TOPICS, topicOf } from './topics.mjs';
 
+// content/exams/onwr-*.json are now the source of truth (hand-corrected after these banks were written).
+if (process.env.ONWR_REBUILD !== 'overwrite') throw new Error('This would overwrite corrected ONWR sets. Set ONWR_REBUILD=overwrite only if you mean it.');
+
 function mulberry32(seed) {
   return function () {
     let t = (seed += 0x6d2b79f5);

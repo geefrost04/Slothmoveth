@@ -16,16 +16,17 @@ export type OnwrSubjectCard = {
   summaryHref: string | null;
   icon: string;
   lessonCount: number;
+  minutes: number; // estimated reading time of the topic's notes
   sets: OnwrSet[];
 };
 
 
 // Facts from the announcement of 22 ต.ค. 2569 (ตำแหน่งเจ้าหน้าที่วิเคราะห์นโยบายและแผน).
 const KEY_DATES = [
-  { date: '2–20 พ.ย. 2569', label: 'สมัครทาง onwr.thaijobjob.com' },
-  { date: 'ภายใน 21 พ.ย.', label: 'ชำระค่าสมัคร 380 บาท' },
-  { date: 'ภายใน 9 ธ.ค.', label: 'ประกาศผู้มีสิทธิสอบ + วันสอบข้อเขียน' },
-  { date: 'ตั้งแต่ 11 ธ.ค.', label: 'พิมพ์บัตรประจำตัวสอบ' }
+  { date: 'ภายใน 9 ธ.ค. 2569', label: 'ประกาศผู้มีสิทธิสอบ + วันสอบข้อเขียน' },
+  { date: 'ตั้งแต่ 11 ธ.ค. 2569', label: 'พิมพ์บัตรประจำตัวสอบ' },
+  { date: '2–20 พ.ย. 2569', label: 'รับสมัคร', past: true },
+  { date: 'ภายใน 21 พ.ย. 2569', label: 'ชำระค่าสมัคร 380 บาท', past: true }
 ];
 
 function useLatestScores(ids: string[]) {
@@ -77,28 +78,37 @@ function SectionHead({ id, kicker, title, meta }: { id: string; kicker: string; 
   );
 }
 
-function TopicGrid({ subjects }: { subjects: OnwrSubjectCard[] }) {
+const hours = (minutes: number) => (minutes >= 60 ? `${Math.floor(minutes / 60)} ชม. ${minutes % 60 ? `${minutes % 60} นาที` : ''}`.trim() : `${minutes} นาที`);
+
+// Topic tile: number, what it covers, reading time bar, and two actions (read notes / practise).
+function TopicGrid({ subjects, start, maxMinutes }: { subjects: OnwrSubjectCard[]; start: number; maxMinutes: number }) {
   return (
-    <div className={styles.subjectGrid}>
-      {subjects.map((subject) => (
-        <Link href={subject.href} className={styles.subject} key={subject.id}>
-          <span className={styles.subjectIcon} aria-hidden="true">{subject.icon}</span>
-          <span className={styles.subjectText}>
-            <strong>{thaiWrap(subject.title)}</strong>
-            <small>{thaiWrap(subject.desc)}</small>
-            <em>
-              {subject.sets.length ? `${subject.sets.length} ชุด` : 'เร็ว ๆ นี้'}
-              {subject.lessonCount ? ` · โน้ต ${subject.lessonCount} บท` : ''}
-            </em>
-          </span>
-          <span className={styles.subjectArrow} aria-hidden="true">→</span>
-        </Link>
+    <ol className={own.topicGrid} start={start}>
+      {subjects.map((subject, index) => (
+        <li className={own.topic} key={subject.id}>
+          <div className={own.topicHead}>
+            <span className={own.topicNo}>{String(start + index).padStart(2, '0')}</span>
+            <span className={own.topicIcon} aria-hidden="true">{subject.icon}</span>
+          </div>
+          <strong className={own.topicTitle}>{thaiWrap(subject.title)}</strong>
+          <p className={own.topicDesc}>{thaiWrap(subject.desc)}</p>
+          {subject.minutes ? (
+            <div className={own.topicTime} aria-label={`อ่านประมาณ ${hours(subject.minutes)}`}>
+              <span className={own.topicBar}><i style={{ width: `${Math.max(8, Math.round((subject.minutes / maxMinutes) * 100))}%` }} /></span>
+              <small>อ่าน ~{hours(subject.minutes)} · โน้ต {subject.lessonCount} บท · {subject.sets.length ? `${subject.sets.length} ชุด` : 'ชุดข้อสอบเร็ว ๆ นี้'}</small>
+            </div>
+          ) : null}
+          <div className={own.topicActions}>
+            {subject.summaryHref ? <Link href={subject.summaryHref} className={own.topicRead}>อ่านโน้ต</Link> : null}
+            <Link href={subject.href} className={own.topicPractice}>ทำข้อสอบ <b aria-hidden="true">→</b></Link>
+          </div>
+        </li>
       ))}
-    </div>
+    </ol>
   );
 }
 
-// ONWR landing on the same template as the police course page, in the water-blue theme.
+// ONWR landing: a deep-water hero band, then the police course sections, topic tiles with reading time.
 export function OnwrCourseHomeClient({
   miniMocks,
   drills,
@@ -121,6 +131,9 @@ export function OnwrCourseHomeClient({
   const done = (items: OnwrSet[]) => items.some((item) => scores[item.id] !== undefined);
   const firstOpen = (items: OnwrSet[]) => items.find((item) => scores[item.id] === undefined) ?? items[0];
   const general = subjects.slice(0, 3);
+  const totalMinutes = subjects.reduce((sum, subject) => sum + subject.minutes, 0);
+  const maxMinutes = Math.max(1, ...subjects.map((subject) => subject.minutes));
+  const chapterCount = subjects.reduce((sum, subject) => sum + subject.lessonCount, 0);
   const specific = subjects.slice(3);
   const drillGroups = drills.reduce<{ group: string; items: OnwrSet[] }[]>((groups, drill) => {
     const { group } = drillParts(drill.title);
@@ -133,7 +146,7 @@ export function OnwrCourseHomeClient({
   // Suggested path: short mixed test → quick drills → topic sets.
   const steps = [
     { label: 'Mini Mock', title: 'ลองสนามสั้น 30 ข้อ', note: 'ดูว่าหัวข้อไหนยังอ่อน', set: firstOpen(miniMocks), done: done(miniMocks) },
-    { label: 'Mini Drill', title: 'ทวนเร็วชุดละ 10 ข้อ', note: 'เน้นเรื่องที่ออกบ่อย', set: firstOpen(drills), done: done(drills), href: '#drill' },
+    { label: 'Mini Drill', title: 'ทวนเร็วชุดละ 10 ข้อ', note: 'ทบทวนเรื่องสำคัญ', set: firstOpen(drills), done: done(drills), href: '#drill' },
     { label: 'ข้อสอบรายหัวข้อ', title: 'ฝึกครบ 9 หัวข้อ', note: 'อ่านโน้ตแล้วทำชุดของหัวข้อนั้น', set: firstOpen(topicSets), done: done(topicSets), href: '#general' }
   ];
   const nextStep = steps.find((step) => !step.done) ?? steps[2];
@@ -142,43 +155,50 @@ export function OnwrCourseHomeClient({
 
   return (
     <div className={`${styles.page} ${own.page}`}>
+      <div className={own.band}>
+        <div className={`container ${own.bandInner}`}>
+          <nav className={`${styles.crumbs} ${own.crumbs}`} aria-label="breadcrumb">
+            <Link href="/">หน้าแรก</Link><span>/</span><Link href="/courses">สนามสอบ</Link><span>/</span><span aria-current="page">สทนช.</span>
+          </nav>
+
+          <section className={`${styles.hero} ${own.hero}`}>
+            <div className={styles.heroText}>
+              <span className={`${styles.eyebrow} ${own.eyebrow}`}>พนักงานราชการ · สำนักงานทรัพยากรน้ำแห่งชาติ</span>
+              <h1>เจ้าหน้าที่วิเคราะห์<br />นโยบายและแผน</h1>
+              <p className={`${styles.lead} ${own.lead}`}>{thaiWrap('โน้ตเจาะลึกพร้อมแผนภาพ วิธีคิด และข้อสอบแนวสถานการณ์ ครบ 9 หัวข้อสอบข้อเขียนตามประกาศรับสมัคร 22 ต.ค. 2569 เริ่มได้ฟรีโดยไม่ต้องสมัคร')}</p>
+              <ul className={own.facts}>
+                <li><strong>{hours(totalMinutes)}</strong><span>เนื้อหาให้อ่าน</span></li>
+                <li><strong>{chapterCount}</strong><span>บทโน้ต</span></li>
+                <li><strong>{topicSets.length + miniMocks.length + drills.length}</strong><span>ชุดข้อสอบ</span></li>
+                <li><strong>200</strong><span>คะแนนข้อเขียน</span></li>
+              </ul>
+            </div>
+
+            <aside className={`${styles.path} ${own.path}`} aria-label="เส้นทางแนะนำ">
+              <p className={styles.pathTitle}>{anyDone ? 'ทำต่อจากที่ค้างไว้' : 'ไม่รู้จะเริ่มตรงไหน? ทำตามนี้'}</p>
+              <ol>
+                {steps.map((step, index) => (
+                  <li key={step.label} className={`${step.done ? styles.stepDone : ''} ${step === nextStep ? styles.stepNow : ''}`}>
+                    <span className={styles.stepNo}>{step.done ? '✓' : index + 1}</span>
+                    <span className={styles.stepText}>
+                      <b>{step.label}</b> · {step.title}
+                      <small>{step.note}</small>
+                    </span>
+                  </li>
+                ))}
+              </ol>
+              <Link href={nextHref} className={styles.pathCta}>
+                {anyDone ? 'ทำต่อ' : 'เริ่ม'} {nextStep.label} ฟรี <b aria-hidden="true">→</b>
+              </Link>
+            </aside>
+          </section>
+        </div>
+        <svg className={own.wave} viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0 48 C 240 8 480 8 720 40 S 1200 80 1440 30 L1440 80 L0 80 Z" />
+        </svg>
+      </div>
+
       <div className="container">
-        <nav className={styles.crumbs} aria-label="breadcrumb">
-          <Link href="/">หน้าแรก</Link><span>/</span><Link href="/courses">สนามสอบ</Link><span>/</span><span aria-current="page">สทนช.</span>
-        </nav>
-
-        <section className={styles.hero}>
-          <div className={styles.heroText}>
-            <span className={styles.eyebrow}>พนักงานราชการ · สทนช. · ฟรีทั้งหมด</span>
-            <h1>เจ้าหน้าที่วิเคราะห์<br />นโยบายและแผน</h1>
-            <p className={styles.lead}>{thaiWrap('โน้ตสรุปและข้อสอบพร้อมเฉลย ครบทุกหัวข้อสอบข้อเขียนตามประกาศรับสมัคร 22 ต.ค. 2569 ไม่ต้องสมัครก็เริ่มได้')}</p>
-            <ul className={styles.facts}>
-              <li><strong>{miniMocks.length}</strong> Mini Mock</li>
-              <li><strong>{drills.length}</strong> Mini Drill</li>
-              <li><strong>{topicSets.length}</strong> ชุดรายหัวข้อ</li>
-              <li><strong>9</strong> หัวข้อ</li>
-            </ul>
-          </div>
-
-          <aside className={styles.path} aria-label="เส้นทางแนะนำ">
-            <p className={styles.pathTitle}>{anyDone ? 'ทำต่อจากที่ค้างไว้' : 'ไม่รู้จะเริ่มตรงไหน? ทำตามนี้'}</p>
-            <ol>
-              {steps.map((step, index) => (
-                <li key={step.label} className={`${step.done ? styles.stepDone : ''} ${step === nextStep ? styles.stepNow : ''}`}>
-                  <span className={styles.stepNo}>{step.done ? '✓' : index + 1}</span>
-                  <span className={styles.stepText}>
-                    <b>{step.label}</b> · {step.title}
-                    <small>{step.note}</small>
-                  </span>
-                </li>
-              ))}
-            </ol>
-            <Link href={nextHref} className={styles.pathCta}>
-              {anyDone ? 'ทำต่อ' : 'เริ่ม'} {nextStep.label} ฟรี <b aria-hidden="true">→</b>
-            </Link>
-          </aside>
-        </section>
-
         <nav className={styles.jump} aria-label="ไปยังส่วน">
           <a href="#dates">วันสำคัญ</a>
           {miniMocks.length ? <a href="#mini">Mini Mock</a> : null}
@@ -192,13 +212,13 @@ export function OnwrCourseHomeClient({
           <div className={own.dateCard}>
             <ol className={own.dates}>
               {KEY_DATES.map((item) => (
-                <li key={item.label}>
+                <li key={item.label} className={item.past ? own.past : undefined}>
                   <b>{item.date}</b>
-                  <span>{thaiWrap(item.label)}</span>
+                  <span>{thaiWrap(item.label)}{item.past ? ' · ปิดแล้ว' : ''}</span>
                 </li>
               ))}
             </ol>
-            <p className={own.rule}>{thaiWrap('ผ่านเมื่อได้คะแนนแต่ละครั้งไม่ต่ำกว่า 60% ทั้งสอบข้อเขียนและสอบสัมภาษณ์')}</p>
+            <p className={own.rule}>{thaiWrap('ดูประกาศและวันสอบจริงที่ onwr.thaijobjob.com · ผ่านเมื่อได้คะแนนแต่ละครั้งไม่ต่ำกว่า 60% ทั้งสอบข้อเขียนและสอบสัมภาษณ์')}</p>
           </div>
         </section>
 
@@ -225,7 +245,7 @@ export function OnwrCourseHomeClient({
 
         {drills.length ? (
           <section className={styles.section} aria-labelledby="drill">
-            <SectionHead id="drill" kicker="ทวนเร็ว" title="Mini Drill" meta="ชุดละ 10 ข้อ · 12 นาที แต่ละชุดเน้นเรื่องที่ออกบ่อย" />
+            <SectionHead id="drill" kicker="ทวนเร็ว" title="Mini Drill" meta="ชุดละ 10 ข้อ · 12 นาที แต่ละชุดทบทวนเรื่องสำคัญ" />
             <div className={styles.drillGrid}>
               {drillGroups.map(({ group, items }) => {
                 const meta = DRILL_GROUPS[group] ?? { label: group, icon: '📘' };
@@ -258,13 +278,13 @@ export function OnwrCourseHomeClient({
         ) : null}
 
         <section className={styles.section} aria-labelledby="general">
-          <SectionHead id="general" kicker="หัวข้อสอบตามประกาศ" title="ความรู้ทั่วไป" meta="3 หัวข้อ · แต่ละหัวข้อมีโน้ตสรุปและชุดข้อสอบ" />
-          <TopicGrid subjects={general} />
+          <SectionHead id="general" kicker="หัวข้อสอบตามประกาศ" title="ความรู้ทั่วไป" meta="3 หัวข้อ · อ่านโน้ตเจาะลึกก่อน แล้วทำชุดข้อสอบของหัวข้อนั้น" />
+          <TopicGrid subjects={general} start={1} maxMinutes={maxMinutes} />
         </section>
 
         <section className={styles.section} aria-labelledby="specific">
           <SectionHead id="specific" kicker="หัวข้อสอบตามประกาศ" title="ความรู้เฉพาะตำแหน่ง" meta="6 หัวข้อ · เรียงตามลำดับในประกาศรับสมัคร" />
-          <TopicGrid subjects={specific} />
+          <TopicGrid subjects={specific} start={4} maxMinutes={maxMinutes} />
           {reviewHref ? (
             <Link href={reviewHref} className={`${styles.subject} ${own.reviewCard}`}>
               <span className={styles.subjectIcon} aria-hidden="true">⭐</span>

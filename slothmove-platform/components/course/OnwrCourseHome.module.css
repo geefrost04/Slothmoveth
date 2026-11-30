@@ -1,28 +1,110 @@
-/* ONWR landing: the police course template (PoliceCourseHome.module.css) in water blue. */
+/* ONWR landing: police course sections (PoliceCourseHome.module.css) under a deep-water hero band. */
 .page {
-  --ink: #14232b;
-  --muted: #5d6e77;
-  --line: #dde8ed;
-  --line-strong: #c9dae2;
+  --ink: #0f2733;
+  --muted: #56707c;
+  --line: #dbe7ec;
+  --line-strong: #c4d7df;
   --arrow: #9fb6c1;
   --accent: #0b5f86;
-  --accent-soft: #e3f3fa;
-  --page-bg: #f6fafb;
+  --accent-soft: #e6f3f9;
+  --accent-fill: #0b6d99;
+  --accent-fill-hover: #085678;
+  --deep: #05263a;
+  --page-bg: #f5f9fb;
   --shadow-tint: rgb(12, 52, 72);
+  padding-top: 0;
 }
 
+/* Hero band */
+.band {
+  position: relative;
+  overflow: hidden;
+  padding: 22px 0 64px;
+  color: #eaf6fb;
+  background:
+    radial-gradient(900px 420px at 85% -10%, rgba(64, 170, 214, .35), transparent 60%),
+    radial-gradient(700px 380px at 0% 110%, rgba(18, 120, 160, .35), transparent 60%),
+    linear-gradient(160deg, #04202f 0%, var(--deep) 45%, #0a4f70 100%);
+}
+.band::before {
+  /* faint contour lines, like a basin map */
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: repeating-radial-gradient(circle at 78% 30%, rgba(255, 255, 255, .055) 0 1px, transparent 1px 34px);
+  pointer-events: none;
+}
+.bandInner { position: relative; }
+.wave { position: absolute; left: 0; right: 0; bottom: -1px; width: 100%; height: 56px; fill: var(--page-bg); }
+
+.crumbs, .crumbs a { color: rgba(234, 246, 251, .7); }
+.crumbs a:hover { color: #fff; }
+.crumbs span[aria-current] { color: #fff; }
+
+.hero { padding-bottom: 10px; }
+.hero h1 { color: #fff; }
+.eyebrow { color: #8fd3ef; }
+.eyebrow::before { background: #4cc0ea; }
+.lead { color: rgba(234, 246, 251, .82); }
+
+.facts { display: grid; grid-template-columns: repeat(4, auto); justify-content: start; gap: 0; margin: 30px 0 0; padding: 0; list-style: none; }
+.facts li { display: grid; gap: 2px; padding: 0 22px; border-left: 1px solid rgba(255, 255, 255, .18); }
+.facts li:first-child { padding-left: 0; border-left: 0; }
+.facts strong { color: #fff; font-family: var(--font-display); font-size: 26px; line-height: 1.15; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.facts span { color: rgba(234, 246, 251, .7); font-size: 13.5px; }
+
+.path { border: 1px solid rgba(255, 255, 255, .5); box-shadow: 0 24px 60px rgba(2, 20, 32, .45); color: var(--ink); }
+
+/* Key dates */
 .dateCard { display: grid; gap: 14px; padding: 18px 22px; border: 1px solid var(--line); border-radius: 14px; background: #fff; }
 .dates { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
 .dates li { display: grid; gap: 4px; padding: 12px 14px; border-radius: 10px; background: var(--accent-soft); font-size: 14px; line-height: 1.5; }
+.dates li.past { background: #f1f4f6; opacity: .72; }
 .dates b { color: var(--accent); font-weight: 800; }
 .dates span { color: var(--ink); }
 .rule { margin: 0; color: var(--muted); font-size: 13.5px; line-height: 1.6; }
 .reviewCard { margin-top: 14px; background: var(--accent-soft); }
 
+/* Topic tiles */
+.topicGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 0; padding: 0; list-style: none; }
+.topic {
+  display: flex; flex-direction: column; gap: 10px; padding: 20px; border: 1px solid var(--line); border-radius: 16px; background: #fff;
+  transition: border-color .15s ease, box-shadow .15s ease, transform .15s ease;
+}
+.topic:hover { border-color: var(--line-strong); box-shadow: 0 14px 34px rgba(12, 52, 72, .1); transform: translateY(-2px); }
+.topicHead { display: flex; align-items: center; justify-content: space-between; }
+.topicNo { color: var(--accent); font-family: var(--font-display); font-size: 30px; font-weight: 700; line-height: 1; letter-spacing: -.02em; opacity: .9; }
+.topicIcon { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: var(--accent-soft); font-size: 19px; }
+.topicTitle { color: var(--ink); font-size: 17px; line-height: 1.4; }
+.topicDesc { flex: 1; margin: 0; color: var(--muted); font-size: 13.5px; line-height: 1.55; }
+.topicTime { display: grid; gap: 6px; }
+.topicBar { display: block; height: 6px; border-radius: 999px; background: var(--accent-soft); overflow: hidden; }
+.topicBar i { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg, #2a9bc9, var(--accent)); }
+.topicTime small { color: var(--muted); font-size: 12.5px; font-weight: 600; }
+.topicActions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 4px; }
+.topicRead, .topicPractice {
+  display: flex; align-items: center; justify-content: center; gap: 6px; padding: 10px 12px; border-radius: 10px;
+  font-size: 14px; font-weight: 800; text-decoration: none; transition: background .15s ease, color .15s ease;
+}
+.topicRead { background: var(--accent-fill); color: #fff; }
+.topicRead:hover { background: var(--accent-fill-hover); color: #fff; }
+.topicPractice { border: 1px solid var(--line-strong); color: var(--accent); background: #fff; }
+.topicPractice:hover { border-color: var(--accent); color: var(--accent); }
+.topicActions > :only-child { grid-column: 1 / -1; }
+
+@media (max-width: 1080px) {
+  .topicGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 @media (max-width: 860px) {
   .dates { grid-template-columns: 1fr 1fr; }
+  .band { padding-bottom: 54px; }
 }
 @media (max-width: 560px) {
   .dateCard { padding: 14px; }
   .dates { grid-template-columns: 1fr; gap: 8px; }
+  .facts { grid-template-columns: 1fr 1fr; gap: 14px 0; }
+  .facts li:nth-child(odd) { padding-left: 0; border-left: 0; }
+  .facts strong { font-size: 22px; }
+  .topicGrid { grid-template-columns: 1fr; }
+  .wave { height: 36px; }
 }

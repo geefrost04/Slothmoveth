@@ -323,3 +323,22 @@
   .reading .table td:first-child { display: block; }
   .reading .table td::before { font-size: 12.5px; font-weight: 600; }
 }
+
+/* "อ่านแค่นี้ก่อน" layer and folded explanations (lessons with `quick`) */
+.quick { padding: clamp(18px, 3vw, 28px); border: 1px solid color-mix(in srgb, var(--sl-maroon) 28%, #fff); border-radius: 16px; background: color-mix(in srgb, var(--sl-maroon) 7%, #fff); }
+.quick h2 { margin: 0 0 12px; color: var(--sl-ink); font-family: var(--font-display); font-size: 22px; line-height: 1.3; }
+.quick ul { display: grid; gap: 9px; margin: 0; padding: 0; list-style: none; }
+.quick li { position: relative; padding-left: 26px; color: var(--sl-ink); font-size: 16px; line-height: 1.6; }
+.quick li::before { content: '✓'; position: absolute; left: 2px; color: var(--sl-maroon); font-weight: 800; }
+.quick > p { margin: 12px 0 0; color: var(--sl-muted); font-size: 13.5px; }
+.fold { margin-top: 8px; }
+.fold > summary { display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border: 1px solid var(--sl-line); border-radius: 999px; color: var(--sl-maroon); font-size: 14px; font-weight: 700; cursor: pointer; list-style: none; }
+.fold > summary::-webkit-details-marker { display: none; }
+.fold > summary::after { content: '▾'; margin-left: 8px; }
+.fold[open] > summary::after { content: '▴'; }
+
+/* Glued Thai compounds (word joiners) may still break rather than overflow a phone. */
+@media (max-width: 720px) {
+  .lesson { overflow-wrap: anywhere; }
+  .lesson > * { min-width: 0; max-width: 100%; }
+}

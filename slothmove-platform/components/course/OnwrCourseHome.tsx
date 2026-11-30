@@ -3,6 +3,17 @@ import { getPublishedExamCatalog, type CatalogExamSet } from '@/lib/exam-data';
 import { ONWR_LESSONS } from '@/components/study-sheets/onwrLessonData';
 import { OnwrCourseHomeClient, type OnwrSet, type OnwrSubjectCard } from './OnwrCourseHomeClient';
 
+// Reading time of a topic's notes: every text string in the lessons at 800 characters a minute (lib/daily-lessons/estimate.ts).
+function textLength(value: unknown): number {
+  if (typeof value === 'string') return value.replace(/\*\*/g, '').length;
+  if (Array.isArray(value)) return value.reduce((sum: number, item) => sum + textLength(item), 0);
+  if (value && typeof value === 'object') {
+    return Object.entries(value).reduce((sum, [key, item]) => (key === 'slug' || key === 'type' || key === 'kind' || key === 'tone' || key === 'color' ? sum : sum + textLength(item)), 0);
+  }
+  return 0;
+}
+const readMinutes = (value: unknown) => Math.max(1, Math.round(textLength(value) / 800));
+
 async function safeCatalog(courseId: string, subjectId: string): Promise<CatalogExamSet[]> {
   try {
     return await getPublishedExamCatalog(courseId, subjectId);
@@ -42,6 +53,7 @@ export async function OnwrCourseHome({ course }: { course: CourseConfig }) {
       href: `/courses/${course.id}/${subject.id}`,
       summaryHref: lessons.length ? `/courses/${course.id}/${subject.id}/summary/${lessons[0].slug}` : null,
       lessonCount: lessons.filter((lesson) => lesson.sectionType === 'chapter').length,
+      minutes: lessons.length ? readMinutes(lessons) : 0,
       sets: [...catalogs[index]].sort(byId).map((examSet) => toSet(examSet, `/courses/${course.id}/${subject.id}/exams/${examSet.id}`))
     };
   });

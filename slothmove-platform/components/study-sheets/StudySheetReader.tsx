@@ -161,7 +161,7 @@ function SeriesConceptVisual({ assets, assetKey, label, title, description, asse
 }
 
 // Courses whose lesson notes use the calm long-form reading layout (no marker highlight).
-const READING_COURSES = new Set(['pat', 'kp', 'police_admin']);
+const READING_COURSES = new Set(['pat', 'kp', 'police_admin', 'onwr']);
 
 
 const COURSE_LABELS: Record<string, string> = {

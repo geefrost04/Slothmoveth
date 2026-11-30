@@ -223,7 +223,7 @@ function localSubjectDetails(course: CourseConfig, subject: SubjectMeta) {
   const outline: Outline = lessons.map((lesson) => ({
     label: lesson.sectionType === 'chapter' ? `บท ${lesson.chapterNo}` : '★',
     title: lesson.title,
-    meta: lesson.sectionType === 'chapter' ? '1 บท' : '1 หน้า'
+    meta: `${Math.max(1, Math.round(JSON.stringify(lesson).length / 900))} นาที`
   }));
   return {
     details: {

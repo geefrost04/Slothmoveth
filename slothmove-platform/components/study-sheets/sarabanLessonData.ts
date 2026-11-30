@@ -17,7 +17,7 @@ export type LessonBlock =
   | { type: 'diagram'; title: string; badge?: string; foot?: string; diagram: Diagram };
 
 // Optional explanation paragraphs shown under a block's heading (used by the reading layout, e.g. กทท.).
-export type LessonBlockWithBody = LessonBlock & { explain?: string[] };
+export type LessonBlockWithBody = LessonBlock & { explain?: string[]; fold?: boolean };
 
 // "Premium" visual explanations (rendered by PremiumDiagram.tsx). Tones: main = filled accent, warm = amber, soft = tinted.
 export type DiagramTone = 'main' | 'warm' | 'soft';
@@ -39,6 +39,8 @@ export type SarabanLesson = {
   kicker: string;
   heroTitle: string;
   lead: string;
+  /** "อ่านแค่นี้ก่อน": the core of the chapter in 6-9 lines. When set, long explanations fold away in the web reader. */
+  quick?: string[];
   formula: { label: string; value: string; note: string };
   recall: { label: string; value: string }[];
   blocks: LessonBlockWithBody[];
