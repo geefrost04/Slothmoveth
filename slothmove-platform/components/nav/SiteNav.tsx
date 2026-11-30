@@ -86,6 +86,15 @@ const COURSE_NAV: Record<string, CourseNavMeta> = {
 const FACEBOOK_URL = 'https://www.facebook.com/profile.php?id=61589670089745';
 const COURSE_LEVEL_PAGES = new Set(['mini-mock', 'mini-drill', 'mock-test', 'leaderboard']);
 
+function BagIcon() {
+  return (
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M5 8h14l-1.2 12.1a1 1 0 0 1-1 .9H7.2a1 1 0 0 1-1-.9z" />
+      <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+    </svg>
+  );
+}
+
 function metaFor(course: CourseConfig): CourseNavMeta {
   return COURSE_NAV[course.id] ?? {
     chip: course.title,
@@ -216,6 +225,9 @@ export function SiteNav({ course }: { course?: CourseConfig }) {
           <Link href="/courses" className={`${styles.action} ${isActive('/courses') && !course ? styles.current : ''}`}>
             <NavControlIcon type="exam" /><span>สนามสอบ</span>
           </Link>
+          <Link href="/shop" className={`${styles.action} ${isActive('/shop') ? styles.current : ''}`}>
+            <BagIcon /><span>ร้านค้า</span>
+          </Link>
           {user ? (
             <>
               <Link href="/dashboard" className={`${styles.action} ${isActive('/dashboard') ? styles.current : ''}`} title={displayName || 'สมาชิก'}>
@@ -287,6 +299,11 @@ export function SiteNav({ course }: { course?: CourseConfig }) {
           <Link href="/courses">
             <span className={styles.drawerIcon}><NavControlIcon type="exam" /></span>
             <span><strong>สนามสอบทั้งหมด</strong><small>นายสิบตำรวจ · สทนช. · สนามอื่น</small></span>
+            <ArrowIcon />
+          </Link>
+          <Link href="/shop">
+            <span className={styles.drawerIcon}><BagIcon /></span>
+            <span><strong>ร้านค้า</strong><small>ชีทสรุป · Template ดาวน์โหลดได้ตลอด</small></span>
             <ArrowIcon />
           </Link>
           <Link href="/dashboard">

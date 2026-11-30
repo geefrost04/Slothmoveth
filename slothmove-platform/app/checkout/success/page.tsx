@@ -4,6 +4,7 @@ import { assertLiveStripeOnPublicSite, getStripe } from '@/lib/stripe';
 import { completePaidCheckoutSession } from '@/lib/stripe-orders';
 import { getSupabaseAdmin } from '@/lib/supabase-admin';
 import { TrackEventOnMount } from '@/components/analytics/TrackEventOnMount';
+import { getProductByProductId } from '@/lib/shop';
 
 export const dynamic = 'force-dynamic';
 
@@ -16,6 +17,7 @@ export default async function CheckoutSuccessPage({
   let completed = false;
   let returnHref = '/courses/police_admin/math';
   let returnLabel = 'กลับไปเลือกชุดข้อสอบ';
+  let isShopProduct = false;
   let purchaseAnalytics: {
     eventKey: string;
     parameters: {
@@ -41,6 +43,12 @@ export default async function CheckoutSuccessPage({
       if (session.metadata?.product_id?.startsWith('police_mock_test_set_')) {
         returnHref = '/courses/police_admin/mock-test';
         returnLabel = 'เริ่มทำ Mock Test';
+      }
+      const shopProduct = getProductByProductId(session.metadata?.product_id || '');
+      if (shopProduct) {
+        returnHref = `/shop/${shopProduct.slug}`;
+        returnLabel = 'ไปดาวน์โหลดไฟล์';
+        isShopProduct = true;
       }
       if (session.status === 'complete' && session.payment_status === 'paid') {
         await completePaidCheckoutSession(session);
@@ -95,7 +103,9 @@ export default async function CheckoutSuccessPage({
         <h1>{completed ? 'ปลดล็อกเนื้อหาแล้ว' : 'ยังยืนยันสิทธิ์ไม่สำเร็จ'}</h1>
         <p>
           {completed
-            ? 'สิทธิ์ถูกบันทึกเข้าบัญชีแล้ว คุณสามารถเริ่มทำข้อสอบได้ทันที'
+            ? isShopProduct
+              ? 'สิทธิ์ถูกบันทึกเข้าบัญชีแล้ว กดปุ่มด้านล่างเพื่อดาวน์โหลดไฟล์ได้ทันที และกลับมาดาวน์โหลดซ้ำได้ตลอด'
+              : 'สิทธิ์ถูกบันทึกเข้าบัญชีแล้ว คุณสามารถเริ่มทำข้อสอบได้ทันที'
             : 'กรุณารอสักครู่แล้วรีเฟรชหน้านี้ หากยังไม่สำเร็จให้ติดต่อผู้ดูแลพร้อมเลขรายการชำระเงิน'}
         </p>
         <Link href={returnHref}>{returnLabel}</Link>

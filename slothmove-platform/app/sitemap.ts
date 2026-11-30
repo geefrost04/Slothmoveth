@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next';
 import { COURSES, isCourseOpen } from '@/courses/registry';
 import { absoluteUrl } from '@/lib/seo';
+import { PRODUCTS } from '@/lib/shop';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
@@ -18,6 +19,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'weekly',
       priority: 0.8,
     },
+    {
+      url: absoluteUrl('/shop'),
+      lastModified: now,
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    ...PRODUCTS.map((product) => ({
+      url: absoluteUrl(`/shop/${product.slug}`),
+      lastModified: now,
+      changeFrequency: 'monthly' as const,
+      priority: 0.7,
+    })),
     {
       url: absoluteUrl('/courses/police_admin/mock-test'),
       lastModified: now,

@@ -1,0 +1,29 @@
+-- ร้านค้า: products rows for items sold on /shop (see lib/shop.ts).
+-- Not applied yet. Run only after the owner OKs it and the file is in the private
+-- Storage bucket `shop-files` at the path set in lib/shop.ts (`file`).
+begin;
+
+-- Private bucket for shop files. Files are handed out only through
+-- app/api/shop/download/[slug] as 2-minute signed links.
+insert into storage.buckets (id, name, public)
+values ('shop-files', 'shop-files', false)
+on conflict (id) do update set public = false;
+
+insert into public.products (id, title, description, price, type, metadata, is_published)
+values (
+  'sheet_saraban_all_in_one',
+  'สรุประเบียบงานสารบรรณ ครบทุกฉบับ ในไฟล์เดียว',
+  'ชีท PDF ฉบับหลัก พ.ศ. 2526 รวมแก้ไข 2548 · 2560 · 2564',
+  9900, -- satang (99 THB); keep in step with priceThb in lib/shop.ts
+  'sheet',
+  '{"access_type":"paid","currency":"thb","shop_slug":"saraban-all-in-one"}'::jsonb,
+  false -- set true when the PDF is uploaded and lib/shop.ts status is 'on_sale'
+)
+on conflict (id) do update set
+  title = excluded.title,
+  description = excluded.description,
+  price = excluded.price,
+  type = excluded.type,
+  metadata = public.products.metadata || excluded.metadata;
+
+commit;
