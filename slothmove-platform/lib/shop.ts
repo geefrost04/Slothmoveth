@@ -61,7 +61,7 @@ export const PRODUCTS: ShopProduct[] = [
     productId: 'sheet_saraban_all_in_one',
     status: 'on_sale',
     category: 'กฎหมายและระเบียบ',
-    exams: ['kp', 'police', 'onwr', 'nesdc', 'pat'],
+    exams: ['kp', 'police', 'nesdc', 'pat'],
     title: 'สรุประเบียบงานสารบรรณ ครบทุกฉบับ ในไฟล์เดียว',
     shortTitle: 'สรุประเบียบสารบรรณ ครบทุกฉบับ',
     subtitle: 'ฉบับหลัก พ.ศ. 2526 รวมแก้ไข 2548 · 2560 · 2564',
