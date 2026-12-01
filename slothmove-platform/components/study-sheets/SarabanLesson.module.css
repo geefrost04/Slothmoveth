@@ -332,6 +332,8 @@
 .quick li::before { content: '✓'; position: absolute; left: 2px; color: var(--sl-maroon); font-weight: 800; }
 .quick > p { margin: 12px 0 0; color: var(--sl-muted); font-size: 13.5px; }
 .fold { margin-top: 8px; }
+.quick .fold { margin-top: 14px; }
+.quick .recallTiles { margin-top: 12px; }
 .fold > summary { display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border: 1px solid var(--sl-line); border-radius: 999px; color: var(--sl-maroon); font-size: 14px; font-weight: 700; cursor: pointer; list-style: none; }
 .fold > summary::-webkit-details-marker { display: none; }
 .fold > summary::after { content: '▾'; margin-left: 8px; }

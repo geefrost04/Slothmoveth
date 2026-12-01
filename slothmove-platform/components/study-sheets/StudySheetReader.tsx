@@ -14,6 +14,7 @@ import { localCourse, type LocalCourseMeta } from '@/lib/localCourses';
 import { CoffeeNudge } from '@/components/CoffeeNudge';
 import { OnThisPage } from './OnThisPage';
 import { Rich } from './RichText';
+import { thaiWrap } from '@/lib/thaiText';
 import styles from './StudySheetReader.module.css';
 import frame from './StudyReaderFrame.module.css';
 
@@ -39,7 +40,7 @@ function groupSections(sheet: Sheet, sections: StudySheetSection[]): Group[] {
 function displayTitle(title: string) {
   const main = title.replace(/^(ลักษณะ 54|ระเบียบสำนักนายกฯ) · /, '');
   const english = main.match(/^(.*?)\s*\(([A-Za-z][^)]*)\)\s*$/);
-  return english ? { main: english[1], english: english[2] } : { main, english: '' };
+  return english ? { main: thaiWrap(english[1]), english: english[2] } : { main: thaiWrap(main), english: '' };
 }
 
 function sectionNumber(group: Group, section: StudySheetSection) {

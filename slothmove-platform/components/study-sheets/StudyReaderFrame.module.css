@@ -31,7 +31,7 @@
 .navBack { display: inline-block; color: var(--muted); font-size: 13px; font-weight: 600; text-decoration: none; }
 .navBack:hover { color: var(--accent); }
 .navTitle { margin: 18px 0 8px; color: var(--ink); font-size: 14px; font-weight: 800; }
-.navProgress { height: 4px; margin: 0 0 6px; border-radius: 2px; background: #eadfe0; overflow: hidden; }
+.navProgress { height: 4px; margin: 0 0 6px; border-radius: 2px; background: color-mix(in srgb, var(--reader-fill, var(--accent)) 14%, #fff); overflow: hidden; }
 .navProgress span { display: block; height: 100%; background: var(--reader-fill, var(--accent)); }
 
 .tocGroup + .tocGroup { margin-top: 6px; }
@@ -114,9 +114,9 @@
 /* Chapter tracker: one segment per chapter of this part */
 .track { grid-column: 1 / -1; display: flex; gap: 4px; margin: 26px 0 0; padding: 0; list-style: none; }
 .track li { flex: 1; }
-.track a { display: block; height: 6px; border-radius: 3px; background: #eadfe0; transition: background .15s ease; }
-.track a:hover { background: #d4b9bd; }
-.track li.trackDone a { background: #cfa6ac; }
+.track a { display: block; height: 6px; border-radius: 3px; background: color-mix(in srgb, var(--reader-fill, var(--accent)) 14%, #fff); transition: background .15s ease; }
+.track a:hover { background: color-mix(in srgb, var(--reader-fill, var(--accent)) 35%, #fff); }
+.track li.trackDone a { background: color-mix(in srgb, var(--reader-fill, var(--accent)) 45%, #fff); }
 .track li.trackNow a { background: var(--reader-fill, var(--accent)); }
 
 /* Content */

@@ -8,9 +8,9 @@ const NBSP = ' ';
 
 // Compounds that read badly when split across lines. Longer entries first so they win over parts.
 const COMPOUNDS = [
-  'ผู้มีส่วนได้ส่วนเสีย', 'ราชกิจจานุเบกษา', 'สำนักนายกรัฐมนตรี', 'ผู้ว่าราชการจังหวัด', 'ยุทธศาสตร์ชาติ',
+  'ผู้มีส่วนได้ส่วนเสีย', 'เลขานุการ', 'สำนักงาน', 'กฎหมาย', 'วัตถุประสงค์', 'กระบวนการ', 'ราชกิจจานุเบกษา', 'สำนักนายกรัฐมนตรี', 'ผู้ว่าราชการจังหวัด', 'ยุทธศาสตร์ชาติ',
   'นายกรัฐมนตรี', 'พนักงานราชการ', 'ทรัพยากรน้ำ', 'ไม่น้อยกว่า', 'คณะกรรมการ', 'ลูกบาศก์เมตร', 'ไม่ต่ำกว่า',
-  'ออกใบอนุญาต', 'กฎกระทรวง', 'ข้าราชการ', 'ส่วนราชการ', 'มีส่วนร่วม', 'องค์ประชุม', 'ภาวะน้ำแล้ง', 'แผนแม่บท', 'ประเมินผล',
+  'ออกใบอนุญาต', 'กฎกระทรวง', 'อุตสาหกรรม', 'สาธารณภัย', 'ผลประโยชน์', 'อนุกรรมการ', 'บริหารจัดการ', 'ระยะคืนทุน', 'ระยะเวลา', 'ยุทธศาสตร์', 'เป้าประสงค์', 'ใบอนุญาต', 'สารสนเทศ', 'ความคิดเห็น', 'ระบบนิเวศ', 'ดำเนินการ', 'รับผิดชอบ', 'ท่องเที่ยว', 'กลั่นกรอง', 'ผู้ใช้น้ำ', 'ครัวเรือน', 'เห็นชอบ', 'หน่วยงาน', 'แผนงาน', 'โครงการ', 'สาธารณะ', 'จัดสรร', 'กำหนด', 'รายงาน', 'คืนทุน', 'คุ้มค่า', 'คู่สมรส', 'แม่น้ำ', 'ป่าต้นน้ำ', 'กลยุทธ์', 'เป้าหมาย', 'ผู้บังคับบัญชา', 'ยุติธรรม', 'ธรรมาภิบาล', 'ตัวบท', 'วรรคสอง', 'วรรคหนึ่ง', 'วรรคสาม', 'ห้ามทำลาย', 'น้ำประปา', 'ประชาชน', 'กรรมการ', 'ข้าราชการ', 'ส่วนราชการ', 'มีส่วนร่วม', 'องค์ประชุม', 'ภาวะน้ำแล้ง', 'แผนแม่บท', 'ประเมินผล',
   'ติดตามผล', 'งบประมาณ', 'ใบอนุญาต', 'น้ำบาดาล', 'วิสัยทัศน์', 'เลขาธิการ', 'วันทำการ', 'ตัวชี้วัด', 'รัฐมนตรี',
   'ผู้รักษาการ', 'สัญญาจ้าง', 'การสรรหา', 'การประชุม', 'ว่าด้วย', 'ข้อเขียน', 'ไม่เกิน', 'ภาครัฐ', 'ลุ่มน้ำ', 'น้ำท่วม', 'น้ำแล้ง', 'ล้านบาท', 'ล้านไร่', 'วันสอบ', 'สัมภาษณ์'
 ];
@@ -28,15 +28,32 @@ function glue(word: string) {
   return out;
 }
 
-const GLUED = COMPOUNDS.map((word) => [word, glue(word)] as const);
+const GLUED = [...new Set(COMPOUNDS)].sort((a, b) => b.length - a.length).map((word) => [word, glue(word)] as const);
 
+const ZWSP = '\u200B';
+const THAI = /[ก-๎]/;
+
+// A glued compound makes the browser's Thai dictionary mis-split its neighbours ("สำนักงา|น"), so each one is
+// fenced with zero-width spaces. Pure string matching (no Intl.Segmenter) so server and browser render the same text.
 export function thaiWrap(text: string): string {
   if (!text || !/[฀-๿\d]/.test(text)) return text;
-  let out = text.replace(/(\d)[ \t]+(?=[^\s·|/–—\-+=×÷<>(])/g, `$1${NBSP}`);
-  for (const [word, glued] of GLUED) {
-    if (out.includes(word)) out = out.split(word).join(glued);
+  const out = text.replace(/(\d)[ \t]+(?=[^\s·|/–—\-+=×÷<>(])/g, `$1${NBSP}`);
+  if (out.includes(WJ) || !GLUED.some(([word]) => out.includes(word))) return out;
+  let result = '';
+  let at = 0;
+  while (at < out.length) {
+    const hit = GLUED.find(([word]) => out.startsWith(word, at) && !COMBINING.test(out[at + word.length] ?? ''));
+    if (!hit) {
+      result += out[at];
+      at += 1;
+      continue;
+    }
+    if (at > 0 && THAI.test(out[at - 1]) && !/[เแโใไ]/.test(out[at - 1]) && !result.endsWith(ZWSP)) result += ZWSP;
+    result += hit[1];
+    at += hit[0].length;
+    if (at < out.length && THAI.test(out[at])) result += ZWSP;
   }
-  return out;
+  return result;
 }
 
 /** Applies thaiWrap to every string in a plain data object, skipping identifier-like keys. */

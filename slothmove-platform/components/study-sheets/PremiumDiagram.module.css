@@ -96,7 +96,7 @@
 .barTrack { display: grid; width: 100%; max-width: 54px; }
 .barUp, .barDown { display: flex; height: 80px; }
 .barUp { align-items: flex-end; border-bottom: 1px solid color-mix(in srgb, var(--sl-maroon) 30%, #fff); }
-.barDown { align-items: flex-start; }
+.barDown { align-items: flex-start; height: calc(80px * var(--neg, 1)); }
 .barUp span, .barDown span { display: block; width: 100%; height: var(--h); min-height: 3px; }
 .barPos { background: var(--lesson-fill, var(--sl-maroon)); border-radius: 6px 6px 0 0; }
 .barNeg { background: #d86a4f; border-radius: 0 0 6px 6px; }
@@ -117,4 +117,7 @@
 
 /* Phones: stack relation sources so long agency names never push the page sideways. */
 .relCol, .node { min-width: 0; overflow-wrap: anywhere; }
-@media (max-width: 560px) { .relSources { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 560px) {
+  .relSources { grid-template-columns: minmax(0, 1fr); }
+  .bars { grid-auto-columns: minmax(84px, 1fr); overflow-x: auto; padding-bottom: 6px; }
+}

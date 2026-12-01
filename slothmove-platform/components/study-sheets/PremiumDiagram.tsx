@@ -33,8 +33,8 @@ function Body({ diagram }: { diagram: Diagram }) {
               <div className={styles.treeLevel}>
                 <span className={styles.treeLabel}>{level.label}</span>
                 <div className={styles.treeBoxes}>
-                  {level.boxes.map((box) => (
-                    <div key={box.title} className={`${styles.treeBox} ${box.here ? styles.here : ''} ${box.dim ? styles.dim : ''}`}>
+                  {level.boxes.map((box, keyNo) => (
+                    <div key={keyNo} className={`${styles.treeBox} ${box.here ? styles.here : ''} ${box.dim ? styles.dim : ''}`}>
                       <Rich text={box.title} />
                       {box.sub ? <small><Rich text={box.sub} /></small> : null}
                     </div>
@@ -67,8 +67,8 @@ function Body({ diagram }: { diagram: Diagram }) {
       return (
         <div className={styles.relation}>
           <div className={styles.relSources} style={{ ['--cols' as string]: diagram.sources.length }}>
-            {diagram.sources.map((source) => (
-              <div key={source.title} className={styles.relCol}>
+            {diagram.sources.map((source, keyNo) => (
+              <div key={keyNo} className={styles.relCol}>
                 <div className={`${styles.node} ${source.dashed ? styles.dashed : ''}`}><Rich text={source.title} />{source.sub ? <small><Rich text={source.sub} /></small> : null}</div>
                 <span className={`${styles.edge} ${source.dashed ? styles.edgeDashed : ''}`}>↓ {source.edge}</span>
               </div>
@@ -95,8 +95,8 @@ function Body({ diagram }: { diagram: Diagram }) {
     case 'matrix':
       return (
         <div className={styles.matrix} style={{ ['--cols' as string]: diagram.cols ?? 2 }}>
-          {diagram.cells.map((cell) => (
-            <div key={cell.title} className={`${styles.cell} ${cell.tone ? styles[`cell_${cell.tone}`] : ''}`}>
+          {diagram.cells.map((cell, keyNo) => (
+            <div key={keyNo} className={`${styles.cell} ${cell.tone ? styles[`cell_${cell.tone}`] : ''}`}>
               <h5><Rich text={cell.title} /></h5>
               <ul>{cell.points.map((point) => <li key={point}><Rich text={point} /></li>)}</ul>
             </div>
@@ -120,13 +120,15 @@ function Body({ diagram }: { diagram: Diagram }) {
     case 'bars': {
       const max = Math.max(...diagram.items.map((item) => Math.abs(item.value)), 1);
       const hasNegative = diagram.items.some((item) => item.value < 0);
+      // Negative area is only as tall as the largest negative bar, so labels stay close to the bars.
+      const neg = Math.max(...diagram.items.map((item) => -item.value), 0) / max;
       return (
-        <div className={styles.bars}>
-          {diagram.items.map((item) => (
-            <div key={item.label} className={styles.bar}>
+        <div className={styles.bars} style={{ ['--neg' as string]: Math.max(neg, 0.06) }}>
+          {diagram.items.map((item, keyNo) => (
+            <div key={keyNo} className={styles.bar}>
               <div className={styles.barTrack}>
                 <div className={styles.barUp}>{item.value >= 0 ? <span className={styles.barPos} style={{ ['--h' as string]: `${(item.value / max) * 100}%` }} /> : null}</div>
-                {hasNegative ? <div className={styles.barDown}>{item.value < 0 ? <span className={styles.barNeg} style={{ ['--h' as string]: `${(-item.value / max) * 100}%` }} /> : null}</div> : null}
+                {hasNegative ? <div className={styles.barDown}>{item.value < 0 ? <span className={styles.barNeg} style={{ ['--h' as string]: `${(-item.value / max / Math.max(neg, 0.06)) * 100}%` }} /> : null}</div> : null}
               </div>
               <b>{item.value.toLocaleString('th-TH')}{diagram.unit ? ` ${diagram.unit}` : ''}</b>
               <span>{item.label}</span>

@@ -115,7 +115,7 @@ function Block({ block, index }: { block: LessonBlock; index: number }) {
               <li key={item.title}>
                 <span className={styles.stepNo}>{stepIndex + 1}</span>
                 <div>
-                  <strong>{item.title}</strong>
+                  <strong>{item.title.replace(new RegExp(`^${stepIndex + 1}[).]\\s*`), '')}</strong>
                   <p><Rich text={item.desc} /></p>
                 </div>
               </li>
@@ -249,6 +249,7 @@ export function LessonView({ lesson, inReader = false, reading = false }: { less
         </div>
       </section>}
 
+      {lesson.quick?.length ? null : (
       <section className={styles.recall} aria-label="จำให้ได้ก่อน">
         <div className={styles.recallHead}>
           <span>ก่อนเลื่อนลง</span>
@@ -263,12 +264,23 @@ export function LessonView({ lesson, inReader = false, reading = false }: { less
           ))}
         </div>
       </section>
+      )}
 
       {lesson.quick?.length ? (
         <section className={styles.quick} aria-label="อ่านแค่นี้ก่อน">
           <h2>อ่านแค่นี้ก่อน</h2>
           <ul>{lesson.quick.map((line) => <li key={line}><Rich text={line} /></li>)}</ul>
-          <p>จำได้แล้วค่อยเลื่อนลงไปเก็บรายละเอียด</p>
+          <details className={styles.fold} open={!inReader}>
+            <summary>ดูจุดสำคัญเพิ่ม {lesson.recall.length} ข้อ</summary>
+            <div className={styles.recallTiles}>
+              {lesson.recall.map((tile) => (
+                <div key={tile.label}>
+                  <span>{tile.label}</span>
+                  <strong><Rich text={tile.value} /></strong>
+                </div>
+              ))}
+            </div>
+          </details>
         </section>
       ) : null}
 
