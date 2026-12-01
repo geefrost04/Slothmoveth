@@ -289,6 +289,7 @@
 
 /* ===== Reading layout (กทท.): long-form, calm, no marker highlight ===== */
 :global(.reading-layout) .hl { background: none; padding: 0; color: var(--sl-ink, #1b2333); font-weight: 700; }
+:global(.reading-layout) .lesson > :global(#h-summary) { background: var(--accent-soft, #eef5fb); color: var(--sl-ink, #1b2333); border: 1px solid var(--sl-line); }
 :global(.reading-layout) .callout .hl, :global(.reading-layout) .table td .hl { color: inherit; }
 .reading { gap: 30px; font-size: 16.5px; }
 .reading .notebook { background: #fff; background-image: none; }
