@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+// NOTE: the 9 written topics now take chapter titles and summaries from components/study-sheets/onwrGuide/*.ts.
+// Re-running this would put the old titles back; edit the JSON titles directly instead.
 // Builds content/study-sheets/onwr-<topic>-summary.json for the 9 announcement topics (+ review sheet),
 // following components/study-sheets/onwrTopics.json so the reader's chapter list matches onwrLessonData.ts.
 import fs from 'node:fs';
@@ -44,7 +46,7 @@ for (const [topic, meta] of Object.entries(TOPICS)) {
     description: `${meta.sheetTitle} สำหรับสอบพนักงานราชการ สทนช. ตำแหน่งเจ้าหน้าที่วิเคราะห์นโยบายและแผน: ${meta.intro}`,
     brand: 'SlothMoveTH', content_format: 'lesson', version: 1, status: 'published',
     section_count: lessons.length, chapter_count: lessons.filter((l) => l.type === 'chapter').length,
-    intro_md: ['# วิธีใช้โน้ตนี้', '', `* หัวข้อสอบตามประกาศรับสมัคร สทนช. ลงวันที่ 22 ต.ค. 2569: ${meta.intro}`, '* อ่านกล่อง **"จำให้ได้ก่อน"** ก่อนทุกบท แล้วลองตอบ **แบบฝึกท้ายบท**'].join('\n'),
+    intro_md: ['# วิธีใช้โน้ตนี้', '', `* หัวข้อสอบตามประกาศรับสมัคร สทนช. ลงวันที่ 22 ต.ค. 2569: ${meta.intro}`, '* อ่าน **"เข้าใจก่อนจำ"** แล้วจำกล่อง **"ต้องจำ"** จากนั้นลองตอบ **"ปิดหน้าจอ แล้วตอบ"** ท้ายบท'].join('\n'),
     references_md: '## แหล่งอ้างอิง\n\n- ประกาศสำนักงานทรัพยากรน้ำแห่งชาติ เรื่อง รับสมัครบุคคลเพื่อเลือกสรรเป็นพนักงานราชการทั่วไป ลงวันที่ 22 ตุลาคม 2569',
     recommended_renderer: 'lesson', metadata: {}, updated_at: new Date().toISOString()
   };

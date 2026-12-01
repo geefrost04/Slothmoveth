@@ -340,6 +340,92 @@
 .fold > summary::after { content: '▾'; margin-left: 8px; }
 .fold[open] > summary::after { content: '▴'; }
 
+/* Beginner layout (lessons with goals, story and check) */
+.guide > section > h2 { margin: 0 0 14px; font-family: var(--font-display); font-size: clamp(21px, 2.6vw, 25px); line-height: 1.35; color: var(--sl-ink); }
+.goals { padding: 0 4px; }
+.goals ol, .mustKnow ol { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; counter-reset: g; }
+.goals li, .mustKnow li { display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 12px; align-items: start; counter-increment: g; font-size: 17px; line-height: 1.65; }
+.goals li::before, .mustKnow li::before { content: counter(g); display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; font-size: 14px; font-weight: 800; line-height: 1; }
+.goals li { color: var(--sl-ink); }
+.goals li::before { border: 2px solid var(--sl-maroon); color: var(--sl-maroon); }
+.story { padding: 0 4px; }
+.story p { max-width: 42em; margin: 0 0 14px; color: var(--sl-body); font-size: 17px; line-height: 1.9; }
+.story p:last-child { margin: 0; }
+.mustKnow { padding: clamp(20px, 3.4vw, 32px); border-radius: 18px; background: var(--lesson-fill, var(--sl-maroon)); color: var(--lesson-on-fill, #fff); }
+.guide > .mustKnow > h2, .guide .mustKnow li, .guide .mustKnow li * { color: inherit; }
+.guide .mustKnow :is(.hl, strong, mark) { background: none; color: inherit !important; font-weight: 800; }
+.mustKnow li::before { background: var(--lesson-on-fill, #fff); color: var(--lesson-fill, var(--sl-maroon)); }
+:global(.reading-layout) .guide > section.recallCheck { padding: clamp(20px, 3.4vw, 30px); border: 1px solid var(--sl-line); border-radius: 18px; background: #fff; }
+.guide .recallCheck > h2 { margin-bottom: 4px; }
+.recallCheck > p { margin: 0 0 12px; color: var(--sl-body); font-size: 15px; line-height: 1.7; }
+.recallCheck details { border-top: 1px solid var(--sl-line); }
+.recallCheck summary { display: grid; grid-template-columns: 28px minmax(0, 1fr) auto; gap: 10px; align-items: center; min-height: 56px; padding: 8px 0; color: var(--sl-ink); font-size: 17px; font-weight: 600; line-height: 1.55; cursor: pointer; list-style: none; }
+.recallCheck summary::-webkit-details-marker, .extra > summary::-webkit-details-marker { display: none; }
+.recallCheck summary b { color: var(--sl-maroon); }
+.recallCheck summary::after { content: 'ดูเฉลย'; color: var(--sl-maroon); font-size: 14px; font-weight: 700; white-space: nowrap; }
+.recallCheck details[open] summary::after { content: 'ซ่อน'; }
+.recallCheck details > p { margin: 0 0 16px; padding: 12px 16px; border-radius: 12px; background: #fff; color: var(--sl-ink); font-size: 16.5px; line-height: 1.75; }
+.extra { border: 1px solid var(--sl-line); border-radius: 14px; background: #fff; }
+.extra > summary { display: flex; justify-content: space-between; align-items: center; min-height: 54px; padding: 0 20px; color: var(--sl-muted); font-size: 16px; font-weight: 700; cursor: pointer; list-style: none; }
+.extra > summary::after { content: '▾'; }
+.extra[open] > summary::after { content: '▴'; }
+.extra .section { border: 0; }
+@media (max-width: 720px) {
+  .recallCheck details > p { margin-left: 0; }
+}
+
+.guide h2, .guide h3 { font-weight: 700 !important; }
+.guide .sectionHeader { grid-template-columns: minmax(0, 1fr); display: grid; }
+.guide .sectionIndex { display: none; }
+.guide figcaption > span:first-child { display: none; }
+.guide figcaption > :last-child { font-size: clamp(21px, 2.6vw, 25px); font-family: var(--font-display); font-weight: 700; }
+.guide .trapGrid { grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); }
+.guide .trapRight, .guide .trapWrong { font-size: 16px; line-height: 1.65; }
+.guide .trapWrong { text-decoration: none; }
+.guide .trapWrong * { text-decoration: none; }
+.guide .trapRight { font-weight: 500; }
+.guide ol[class*='timeline'] li { grid-template-columns: 92px minmax(0, 1fr); font-size: 16px; }
+.guide .trap:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.guide .steps { grid-template-columns: minmax(0, 1fr); }
+.guide .steps li { grid-template-columns: 36px minmax(0, 1fr); gap: 12px; }
+.guide .steps li p { font-size: 16px; }
+.guide .tableNote { font-size: 14.5px; }
+.guide div[class*='edgeDashed'], .guide span[class*='edgeDashed'] { color: var(--sl-body); }
+@media (max-width: 720px) {
+  .guide .table td:nth-child(2):last-child { display: block; padding-top: 0; font-size: 16px; }
+  .guide .table td:nth-child(2):last-child::before { display: none; }
+  .guide div[class*='PremiumDiagram_bars'] { grid-auto-columns: minmax(0, 1fr); overflow: visible; }
+  .guide div[class*='groups'] { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 720px) {
+  .guide .numberedTable tr { display: grid; grid-template-columns: 44px minmax(0, 1fr); align-items: start; }
+  .guide .numberedTable td { grid-column: 2; padding-left: 0; width: auto; }
+  .guide .numberedTable td:first-child { grid-column: 1; grid-row: 1 / span 5; padding: 4px 0 0 14px; color: var(--sl-maroon); }
+  .guide .compactTable { display: table; font-size: 14px; }
+  .guide .compactTable thead { display: table-header-group; }
+  .guide .compactTable tbody { display: table-row-group; }
+  .guide .compactTable tr { display: table-row; padding: 0; }
+  .guide .compactTable th, .guide .compactTable td, .guide .compactTable td:first-child { display: table-cell; width: auto; padding: 9px 5px; font-size: 13px; white-space: normal; overflow-wrap: normal; }
+  .guide .compactTable td { border-top: 1px solid var(--sl-line); }
+  .guide .compactTable td::before { display: none; }
+}
+@media print {
+  .guide .table { display: table; font-size: 13.5px; }
+  .guide .table thead { display: table-header-group; }
+  .guide .table tbody { display: table-row-group; }
+  .guide .table tr { display: table-row; break-inside: avoid; }
+  .guide .table th, .guide .table td, .guide .table td:first-child, .guide .table td:nth-child(2):last-child { display: table-cell; width: auto; padding: 7px 10px; font-size: 13.5px; }
+  .guide .table td, .guide .table td:first-child { border-top: 1px solid var(--sl-line); }
+  .guide .table td::before { display: none; }
+  .guide .mustKnow, .guide .trap, .guide .recallCheck details { break-inside: avoid; }
+  .guide .recallCheck details[open] summary::after, .guide .recallCheck summary::after, .guide .extra > summary::after { content: ''; }
+  .guide figure { break-inside: avoid; }
+  .guide .recallCheck summary { min-height: 34px; }
+  .guide .hero { background: #fff; border: 1px solid var(--sl-line); }
+  .guide .hero > div:last-child { min-height: 0; background: var(--lesson-fill, #0b5f86); color: var(--lesson-on-fill, #fff); }
+}
+
 /* Glued Thai compounds (word joiners) may still break rather than overflow a phone. */
 @media (max-width: 720px) {
   .lesson { overflow-wrap: anywhere; }

@@ -28,6 +28,14 @@ function SectionHeader({ index, eyebrow, title, intro, explain, fold }: { index:
   );
 }
 
+// How a table behaves on a phone (guide layout only): short cells keep the real table, a bare row number sits beside its text.
+function tableShape(block: { columns: string[]; rows: string[][] }) {
+  const size = (cell: string) => cell.replace(/[*\u200b\u2060\u0e31\u0e34-\u0e3a\u0e47-\u0e4e]/g, '').length;
+  if (block.columns.length >= 3 && block.rows.every((row) => row.every((cell) => size(cell) <= 11) && row.reduce((sum, cell) => sum + size(cell), 0) <= 32)) return styles.compactTable;
+  if (block.rows.every((row) => size(row[0]) <= 3 || size(row[0]) <= 4 && /\d/.test(row[0]))) return styles.numberedTable;
+  return '';
+}
+
 function Block({ block, index }: { block: LessonBlock; index: number }) {
   switch (block.type) {
     case 'code':
@@ -88,7 +96,7 @@ function Block({ block, index }: { block: LessonBlock; index: number }) {
         <section className={styles.section}>
           <SectionHeader index={index} eyebrow={block.eyebrow} title={block.title} intro={block.intro} explain={block.explain} fold={block.fold} />
           <div className={styles.tableWrap}>
-            <table className={styles.table}>
+            <table className={`${styles.table} ${tableShape(block)}`}>
               <thead>
                 <tr>{block.columns.map((column, columnIndex) => <th key={`${columnIndex}-${column}`}>{column}</th>)}</tr>
               </thead>
@@ -96,7 +104,7 @@ function Block({ block, index }: { block: LessonBlock; index: number }) {
                 {block.rows.map((row, rowIndex) => (
                   <tr key={rowIndex}>
                     {row.map((cell, cellIndex) => (
-                      <td key={cellIndex} data-label={block.columns[cellIndex]}><Rich text={cell} /></td>
+                      <td key={cellIndex} data-label={block.columns[cellIndex]}><span><Rich text={cell} /></span></td>
                     ))}
                   </tr>
                 ))}
@@ -227,10 +235,95 @@ export function SarabanLessonView({ slug, inReader = false }: { slug: string; in
   return lesson ? <LessonView lesson={lesson} inReader={inReader} /> : null;
 }
 
+// Beginner layout: what you must answer → why it exists → what to memorise → details → recall → quiz → optional reading.
+function GuideView({ lesson, inReader, reading }: { lesson: SarabanLesson; inReader: boolean; reading: boolean }) {
+  const { goals = [], story = [], check = [], quick = [] } = lesson;
+  const core = lesson.blocks.filter((block) => block.level !== 'extra');
+  const extra = lesson.blocks.filter((block) => block.level === 'extra');
+  return (
+    <div className={`${shared.seriesLesson} ${styles.lesson} ${styles.guide} ${reading ? styles.reading : ''}`}>
+      {inReader ? null : <section className={`${shared.lessonHero} ${styles.hero}`}>
+        <div>
+          <span className={shared.lessonKicker}>{lesson.kicker}</span>
+          <h2>{lesson.heroTitle}</h2>
+          <p><Rich text={lesson.lead} /></p>
+        </div>
+        <div className={shared.lessonFormulaCard} aria-label="สูตรจำ">
+          <span>{lesson.formula.label}</span>
+          <strong>{lesson.formula.value}</strong>
+          <small>{lesson.formula.note}</small>
+        </div>
+      </section>}
+
+      <section className={styles.goals} aria-label="เป้าหมายบทนี้">
+        <h2>อ่านจบแล้ว ต้องตอบ {goals.length} ข้อนี้ได้</h2>
+        <ol>{goals.map((goal) => <li key={goal}><span><Rich text={goal} /></span></li>)}</ol>
+      </section>
+
+      <section className={styles.story} id="h-story">
+        <h2>เข้าใจก่อนจำ</h2>
+        {story.map((para) => <p key={para}><Rich text={para} /></p>)}
+      </section>
+
+      <section className={styles.mustKnow} id="h-quick">
+        <h2>ต้องจำ {quick.length} ข้อ</h2>
+        <ol>{quick.map((line) => <li key={line}><span><Rich text={line} /></span></li>)}</ol>
+      </section>
+
+      {core.map((block, index) => (
+        <div id={`h-${index + 1}`} className={styles.anchor} key={`${block.type}-${index}`}><Block block={block} index={index + 1} /></div>
+      ))}
+
+      {lesson.traps.length ? (
+        <section className={styles.section} id="h-traps">
+          <SectionHeader index={core.length + 1} title="จุดที่สับสนง่าย" />
+          <div className={styles.trapGrid}>
+            {lesson.traps.map((trap) => (
+              <div className={styles.trap} key={trap.wrong}>
+                <p className={styles.trapWrong}><span>✕</span><span><Rich text={trap.wrong} /></span></p>
+                <p className={styles.trapRight}><span>✓</span><span><Rich text={trap.right} /></span></p>
+              </div>
+            ))}
+          </div>
+        </section>
+      ) : null}
+
+      <section className={styles.recallCheck} id="h-summary">
+        <h2>ปิดหน้าจอ แล้วตอบ</h2>
+        <p>นึกคำตอบในใจก่อน แล้วแตะเพื่อดูเฉลย ข้อไหนตอบไม่ได้ ให้กลับไปอ่านข้อนั้น</p>
+        {check.map((item, index) => (
+          <details key={item.q} open={!inReader}>
+            <summary><b>{index + 1}</b><span><Rich text={item.q} /></span></summary>
+            <p><Rich text={item.a} /></p>
+          </details>
+        ))}
+      </section>
+
+      {lesson.quiz.length ? (
+        <section className={styles.section} id="h-quiz">
+          <SectionHeader index={core.length + 2} title="ลองทำข้อสอบ" intro="กดเลือกคำตอบเพื่อดูเฉลยทันที" />
+          <div className={styles.quizGrid}>
+            {lesson.quiz.map((item, index) => <QuizCard item={item} number={index + 1} key={item.q} />)}
+          </div>
+        </section>
+      ) : null}
+
+      {extra.length ? (
+        <details className={styles.extra} open={!inReader}>
+          <summary>อ่านเสริม เมื่อจำส่วนบนได้แล้ว</summary>
+          <div>{extra.map((block, index) => <Block block={block} index={index + 1} key={`${block.type}-${index}`} />)}</div>
+        </details>
+      ) : null}
+    </div>
+  );
+}
+
 // Note-style lesson for any subject (saraban, computer).
 // inReader: the page header already shows the title and key formula, so the lesson skips its own hero.
 // reading: calmer long-form layout (no marker highlight, larger type, explanation paragraphs) used by กทท.
 export function LessonView({ lesson, inReader = false, reading = false }: { lesson: SarabanLesson; inReader?: boolean; reading?: boolean }) {
+  if (lesson.goals && lesson.story && lesson.check) return <GuideView lesson={lesson} inReader={inReader} reading={reading} />;
+
   let sectionIndex = 0;
   const blocks = lesson.quick?.length && inReader ? lesson.blocks.map((block) => ({ ...block, fold: true })) : lesson.blocks;
 

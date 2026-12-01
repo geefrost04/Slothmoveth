@@ -18,6 +18,16 @@ import { LESSONS as DEEP_MONITORING } from './onwr/monitoring';
 import { LESSONS as DEEP_PROJECT } from './onwr/project';
 import { LESSONS as DEEP_MEETING } from './onwr/meeting';
 import { LESSONS as DEEP_WATERACT } from './onwr/wateract';
+import { ORG_1 } from './onwrGuide/org1';
+import { GUIDES as G_ORG } from './onwrGuide/org';
+import { GUIDES as G_ADMIN } from './onwrGuide/admin';
+import { GUIDES as G_RULES } from './onwrGuide/rules';
+import { GUIDES as G_POLICY } from './onwrGuide/policy';
+import { GUIDES as G_MASTERPLAN } from './onwrGuide/masterplan';
+import { GUIDES as G_MONITORING } from './onwrGuide/monitoring';
+import { GUIDES as G_PROJECT } from './onwrGuide/project';
+import { GUIDES as G_MEETING } from './onwrGuide/meeting';
+import { GUIDES as G_WATERACT } from './onwrGuide/wateract';
 import TOPICS from './onwrTopics.json';
 import { thaiWrapDeep } from '@/lib/thaiText';
 
@@ -47,6 +57,20 @@ const REVIEW_TITLES: Record<string, string> = {
   planning: 'ทบทวนนโยบาย แผน และการประเมินผล'
 };
 
+// Beginner rewrites, by the slug of the chapter they replace.
+const GUIDES: Record<string, Partial<NoteLesson>> = {
+  'onwr-org-1': ORG_1,
+  ...G_ORG,
+  ...G_ADMIN,
+  ...G_RULES,
+  ...G_POLICY,
+  ...G_MASTERPLAN,
+  ...G_MONITORING,
+  ...G_PROJECT,
+  ...G_MEETING,
+  ...G_WATERACT
+};
+
 function buildTopic(refs: string[][]): NoteLesson[] {
   let chapter = 0;
   return refs.map(([source, slug], index) => {
@@ -58,9 +82,10 @@ function buildTopic(refs: string[][]): NoteLesson[] {
     chapter += 1;
     return {
       ...lesson,
+      ...GUIDES[lesson.slug],
       slug: `lesson-${String(chapter).padStart(2, '0')}`,
       chapterNo: chapter,
-      kicker: lesson.kicker?.replace(/^บทที่ \d+/, `บทที่ ${chapter}`) ?? lesson.kicker
+      kicker: (GUIDES[lesson.slug]?.kicker ?? lesson.kicker)?.replace(/^บทที่ \d+/, `บทที่ ${chapter}`) ?? lesson.kicker
     };
   });
 }

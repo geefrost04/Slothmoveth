@@ -12,7 +12,7 @@
     "status": "published",
     "section_count": 4,
     "chapter_count": 4,
-    "intro_md": "# วิธีใช้โน้ตนี้\n\n* หัวข้อสอบตามประกาศรับสมัคร สทนช. ลงวันที่ 22 ต.ค. 2569: ความรู้เกี่ยวกับการติดตามและการประเมินผลงานโครงการ\n* อ่านกล่อง **\"จำให้ได้ก่อน\"** ก่อนทุกบท แล้วลองตอบ **แบบฝึกท้ายบท**",
+    "intro_md": "# วิธีใช้โน้ตนี้\n\n* หัวข้อสอบตามประกาศรับสมัคร สทนช. ลงวันที่ 22 ต.ค. 2569: ความรู้เกี่ยวกับการติดตามและการประเมินผลงานโครงการ\n* อ่าน **\"เข้าใจก่อนจำ\"** แล้วจำกล่อง **\"ต้องจำ\"** จากนั้นลองตอบ **\"ปิดหน้าจอ แล้วตอบ\"** ท้ายบท",
     "references_md": "## แหล่งอ้างอิง\n\n- ประกาศสำนักงานทรัพยากรน้ำแห่งชาติ เรื่อง รับสมัครบุคคลเพื่อเลือกสรรเป็นพนักงานราชการทั่วไป ลงวันที่ 22 ตุลาคม 2569",
     "recommended_renderer": "lesson",
     "metadata": {},
@@ -25,10 +25,10 @@
       "section_type": "chapter",
       "chapter_no": 1,
       "slug": "lesson-01",
-      "title": "ติดตาม ประเมินผล และห่วงโซ่ผลลัพธ์",
+      "title": "ติดตามกับประเมินผล",
       "sort_order": 1,
       "visual_placeholders": [],
-      "content_md": "# ติดตาม ประเมินผล และห่วงโซ่ผลลัพธ์\n\n**ติดตาม = ต่อเนื่อง เทียบแผน · ประเมิน = เป็นช่วง ตัดสินคุณค่า** · Input → Activities → **Output** → **Outcome** → Impact · Ex-ante / **Formative** / **Summative** / Ex-post · ซุป = **Stake** · คำ formative/summative = **Scriven** · ม.45 **คณะผู้ประเมินอิสระ** · impact evaluation ต้องมี **counterfactual**"
+      "content_md": "# ติดตามกับประเมินผล\n\n**ติดตาม**เทียบแผนต่อเนื่อง **ประเมิน**ตัดสินคุณค่าเป็นช่วง ห่วงโซ่คือ **Input Activities Output Outcome Impact** และต้องเก็บ**ค่าฐาน**ก่อนเริ่ม"
     },
     {
       "id": "onwr-monitoring-summary-lesson-02",
@@ -36,10 +36,10 @@
       "section_type": "chapter",
       "chapter_no": 2,
       "slug": "lesson-02",
-      "title": "CIPP, Kirkpatrick และรูปแบบการประเมิน",
+      "title": "รูปแบบการประเมิน",
       "sort_order": 2,
       "visual_placeholders": [],
-      "content_md": "# CIPP, Kirkpatrick และรูปแบบการประเมิน\n\nTyler **ยึดวัตถุประสงค์** · Scriven **goal-free + formative/summative** · **Stufflebeam CIPP**: C วางแผน · I โครงสร้าง · P ดำเนินการ · P ทบทวน · Provus **ช่องว่าง S − P** · Stake **countenance/responsive** · Patton **ใช้ประโยชน์** · **Kirkpatrick 1 พอใจ 2 รู้ 3 ทำ 4 องค์กร** · Phillips **ROI ระดับ 5**"
+      "content_md": "# รูปแบบการประเมิน\n\nTyler **วัตถุประสงค์** Scriven **ผลจริง** Stufflebeam **CIPP** Provus **ช่องว่าง** Kirkpatrick **พอใจ รู้ ใช้ องค์กร** และ ROI ต้องลบต้นทุนก่อนหาร"
     },
     {
       "id": "onwr-monitoring-summary-lesson-03",
@@ -47,10 +47,10 @@
       "section_type": "chapter",
       "chapter_no": 3,
       "slug": "lesson-03",
-      "title": "เกณฑ์ OECD DAC และประเมินผลกระทบ",
+      "title": "เกณฑ์ OECD DAC และผลกระทบ",
       "sort_order": 3,
       "visual_placeholders": [],
-      "content_md": "# เกณฑ์ OECD DAC และประเมินผลกระทบ\n\nOECD DAC **6 เกณฑ์** (2019 เพิ่ม **Coherence**) · Relevance ทำถูกเรื่อง · Coherence เข้ากันได้ · **Effectiveness ได้ตามเป้า · Efficiency คุ้มค่าทันเวลา** · Impact ความแตกต่าง · Sustainability อยู่ต่อ · 3E เพิ่ม **Economy** · counterfactual · **DiD = Δกลุ่มได้รับ − Δกลุ่มเปรียบเทียบ** · parallel trends · triangulation"
+      "content_md": "# เกณฑ์ OECD DAC และผลกระทบ\n\nDAC **6 เกณฑ์** (2019 เพิ่ม **Coherence**) ได้ตามเป้าคือ **Effectiveness** คุ้มและทันคือ **Efficiency** และ DiD = **เปลี่ยนของกลุ่มได้รับ − เปลี่ยนของกลุ่มเปรียบเทียบ**"
     },
     {
       "id": "onwr-monitoring-summary-lesson-04",
@@ -58,10 +58,10 @@
       "section_type": "chapter",
       "chapter_no": 4,
       "slug": "lesson-04",
-      "title": "ตัวชี้วัด ระบบติดตาม และการคำนวณ",
+      "title": "ตัวชี้วัดและการคำนวณ",
       "sort_order": 4,
       "visual_placeholders": [],
-      "content_md": "# ตัวชี้วัด ระบบติดตาม และการคำนวณ\n\n**(จริง − ฐาน) ÷ (เป้า − ฐาน)** ใช้ได้ทั้งยิ่งมากและยิ่งน้อยยิ่งดี · เบิกจ่าย = **กระบวนการ** · คะแนนถ่วง = Σ น้ำหนัก × คะแนน · **SPI = EV/PV · CPI = EV/AC · EAC = BAC/CPI** · ต่ำกว่า 1 = แย่กว่าแผน · Focus Group พบหน้า · Delphi ไม่พบหน้า · **eMENSCR ของ สศช.**"
+      "content_md": "# ตัวชี้วัดและการคำนวณ\n\nมีค่าฐานใช้ **(จริง − ฐาน) ÷ (เป้า − ฐาน)** · **SPI = EV ÷ PV** · **CPI = EV ÷ AC** · **EAC = BAC ÷ CPI** · Delphi ไม่พบหน้า · eMENSCR ของ **สศช.**"
     }
   ],
   "assets": []

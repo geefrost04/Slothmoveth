@@ -17,7 +17,7 @@ export type LessonBlock =
   | { type: 'diagram'; title: string; badge?: string; foot?: string; diagram: Diagram };
 
 // Optional explanation paragraphs shown under a block's heading (used by the reading layout, e.g. กทท.).
-export type LessonBlockWithBody = LessonBlock & { explain?: string[]; fold?: boolean };
+export type LessonBlockWithBody = LessonBlock & { explain?: string[]; fold?: boolean; level?: 'extra' };
 
 // "Premium" visual explanations (rendered by PremiumDiagram.tsx). Tones: main = filled accent, warm = amber, soft = tinted.
 export type DiagramTone = 'main' | 'warm' | 'soft';
@@ -39,6 +39,10 @@ export type SarabanLesson = {
   kicker: string;
   heroTitle: string;
   lead: string;
+  /** Beginner layout (set all three): what you can answer afterwards, the plain-language story, self-check questions. */
+  goals?: string[];
+  story?: string[];
+  check?: { q: string; a: string }[];
   /** "อ่านแค่นี้ก่อน": the core of the chapter in 6-9 lines. When set, long explanations fold away in the web reader. */
   quick?: string[];
   formula: { label: string; value: string; note: string };
@@ -769,6 +773,16 @@ export function sarabanLessonOutline(slug: string) {
 }
 
 export function lessonOutline(lesson: SarabanLesson) {
+  if (lesson.goals) {
+    return [
+      { id: 'h-story', title: 'เข้าใจก่อนจำ' },
+      { id: 'h-quick', title: 'ต้องจำ' },
+      ...lesson.blocks.filter((block) => block.level !== 'extra').map((block, index) => ({ id: `h-${index + 1}`, title: block.title })),
+      ...(lesson.traps.length ? [{ id: 'h-traps', title: 'จุดที่สับสนง่าย' }] : []),
+      { id: 'h-summary', title: 'ปิดหน้าจอ แล้วตอบ' },
+      ...(lesson.quiz.length ? [{ id: 'h-quiz', title: 'ลองทำข้อสอบ' }] : [])
+    ];
+  }
   const items = lesson.blocks
     .filter((block) => block.type !== 'callout' && block.type !== 'diagram')
     .map((block, index) => ({ id: `h-${index + 1}`, title: block.title }));
