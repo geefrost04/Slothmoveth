@@ -1,0 +1,447 @@
+{
+  "examSet": {
+    "id": "kp-english-set-05",
+    "title": "ภาษาอังกฤษ ชุดที่ 5",
+    "description": "ภาษาอังกฤษ 25 ข้อ พร้อมเฉลยละเอียด สำหรับสอบ ก.พ. ภาค ก ระดับปริญญาตรี สัดส่วนข้อโดยประมาณ ก.พ. ไม่ได้ประกาศจำนวนข้อรายส่วน",
+    "accessType": "free",
+    "durationMinutes": 30,
+    "totalQuestions": 25,
+    "catalogOrder": 5
+  },
+  "qualityNotes": {
+    "generatedBy": "hand-written original",
+    "answerDistribution": [
+      7,
+      6,
+      6,
+      6
+    ]
+  },
+  "questions": [
+    {
+      "position": 1,
+      "category": "Conversation",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "Read the conversation at an ID card counter:\nOfficer: Next, please. Good morning, sir. What can I do for you?\nMr. Cole: Good morning. (1) ___\nOfficer: I'm sorry to hear that. Do you know where you lost it?\nMr. Cole: (2) ___ I had it on the way home last night, but it was gone after I paid the driver.\nOfficer: All right. (3) ___\nMr. Cole: Yes, I've brought my house registration book. Is that enough?\nOfficer: Yes, it is. Please fill in this form and sign at the bottom.\nMr. Cole: (4) ___\nOfficer: Here you are. Please give it back when you have finished writing.\nMr. Cole: Thank you. (5) ___\nOfficer: About twenty minutes. There are only two people ahead of you.\nMr. Cole: That's fine. I'll sit over there until you call me.\n\nChoose the best answer for blank (1).",
+      "choices": [
+        "I need a new ID card because mine has expired.",
+        "I want to change the address on my ID card.",
+        "I need a new ID card because mine is missing.",
+        "I'm here to collect the ID card you found for me."
+      ],
+      "correctChoiceIndex": 2,
+      "explanation": "คุณโคลบอกว่าต้องการทำบัตรใหม่เพราะบัตรหาย\nเจ้าหน้าที่แสดงความเสียใจแล้วถามว่า where you **lost** it (ทำหายที่ไหน)\nhas expired = หมดอายุ จึงไม่ต้องถามที่หาย · change the address = เปลี่ยนที่อยู่ บัตรยังอยู่ · you found = เจอแล้ว จึงไม่ต้องทำใหม่",
+      "tip": "อ่านคำถามของอีกฝ่ายในบรรทัดถัดไป",
+      "sourceRef": ""
+    },
+    {
+      "position": 2,
+      "category": "Conversation",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Read the conversation at an ID card counter:\nOfficer: Next, please. Good morning, sir. What can I do for you?\nMr. Cole: Good morning. (1) ___\nOfficer: I'm sorry to hear that. Do you know where you lost it?\nMr. Cole: (2) ___ I had it on the way home last night, but it was gone after I paid the driver.\nOfficer: All right. (3) ___\nMr. Cole: Yes, I've brought my house registration book. Is that enough?\nOfficer: Yes, it is. Please fill in this form and sign at the bottom.\nMr. Cole: (4) ___\nOfficer: Here you are. Please give it back when you have finished writing.\nMr. Cole: Thank you. (5) ___\nOfficer: About twenty minutes. There are only two people ahead of you.\nMr. Cole: That's fine. I'll sit over there until you call me.\n\nChoose the best answer for blank (2).",
+      "choices": [
+        "I think I left it in a taxi.",
+        "I think I left it at my office.",
+        "I have never had an ID card.",
+        "I'm sure it is in my pocket."
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "คุณโคลคิดว่าลืมไว้ในแท็กซี่\nประโยคถัดไปบอกว่ายังมีอยู่ระหว่างทางกลับบ้าน และหายไปหลัง**จ่ายเงินคนขับ** จึงเป็นแท็กซี่\nat my office ผิด เพราะหลังออกจากที่ทำงานยังมีบัตรอยู่ · never had ขัดกับ I had it · in my pocket แปลว่าไม่หาย ขัดกับ it was gone",
+      "tip": "ช่องที่มีประโยคตามหลัง ต้องเข้ากับประโยคนั้น",
+      "sourceRef": ""
+    },
+    {
+      "position": 3,
+      "category": "Conversation",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Read the conversation at an ID card counter:\nOfficer: Next, please. Good morning, sir. What can I do for you?\nMr. Cole: Good morning. (1) ___\nOfficer: I'm sorry to hear that. Do you know where you lost it?\nMr. Cole: (2) ___ I had it on the way home last night, but it was gone after I paid the driver.\nOfficer: All right. (3) ___\nMr. Cole: Yes, I've brought my house registration book. Is that enough?\nOfficer: Yes, it is. Please fill in this form and sign at the bottom.\nMr. Cole: (4) ___\nOfficer: Here you are. Please give it back when you have finished writing.\nMr. Cole: Thank you. (5) ___\nOfficer: About twenty minutes. There are only two people ahead of you.\nMr. Cole: That's fine. I'll sit over there until you call me.\n\nChoose the best answer for blank (3).",
+      "choices": [
+        "Which other documents have you brought?",
+        "Have you reported the loss to the police?",
+        "Would you like to come back tomorrow?",
+        "Do you have any other documents with you?"
+      ],
+      "correctChoiceIndex": 3,
+      "explanation": "เจ้าหน้าที่ถามว่ามีเอกสารอื่นติดตัวมาไหม\nคำตอบขึ้นต้น **Yes** และพูดถึงทะเบียนบ้าน จึงเป็นคำถาม Yes/No เรื่อง**เอกสาร**\nWhich ต้องตอบชื่อเอกสาร ไม่ขึ้นต้น Yes · reported to the police และ come back tomorrow เป็น Yes/No แต่คำตอบพูดถึงเอกสารที่นำมา",
+      "tip": "Yes/No → คำถามขึ้นต้นด้วยกริยาช่วย",
+      "sourceRef": ""
+    },
+    {
+      "position": 4,
+      "category": "Conversation",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "Read the conversation at an ID card counter:\nOfficer: Next, please. Good morning, sir. What can I do for you?\nMr. Cole: Good morning. (1) ___\nOfficer: I'm sorry to hear that. Do you know where you lost it?\nMr. Cole: (2) ___ I had it on the way home last night, but it was gone after I paid the driver.\nOfficer: All right. (3) ___\nMr. Cole: Yes, I've brought my house registration book. Is that enough?\nOfficer: Yes, it is. Please fill in this form and sign at the bottom.\nMr. Cole: (4) ___\nOfficer: Here you are. Please give it back when you have finished writing.\nMr. Cole: Thank you. (5) ___\nOfficer: About twenty minutes. There are only two people ahead of you.\nMr. Cole: That's fine. I'll sit over there until you call me.\n\nChoose the best answer for blank (4).",
+      "choices": [
+        "May I take this form home?",
+        "May I borrow a pen, please?",
+        "May I have a cup of water?",
+        "May I sit here for a while?"
+      ],
+      "correctChoiceIndex": 1,
+      "explanation": "คุณโคลขอยืมปากกา\nเจ้าหน้าที่ยื่นให้และขอ**คืน**เมื่อ finished **writing** (เขียนเสร็จ) จึงเป็นปากกา\ntake this form home ขัดกับการเขียนที่นี่และคืน · a cup of water ไม่เกี่ยวกับการเขียน · sit here ไม่ใช่ของที่ยื่นให้",
+      "tip": "borrow = ยืม ต้องคืน",
+      "sourceRef": ""
+    },
+    {
+      "position": 5,
+      "category": "Conversation",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "Read the conversation at an ID card counter:\nOfficer: Next, please. Good morning, sir. What can I do for you?\nMr. Cole: Good morning. (1) ___\nOfficer: I'm sorry to hear that. Do you know where you lost it?\nMr. Cole: (2) ___ I had it on the way home last night, but it was gone after I paid the driver.\nOfficer: All right. (3) ___\nMr. Cole: Yes, I've brought my house registration book. Is that enough?\nOfficer: Yes, it is. Please fill in this form and sign at the bottom.\nMr. Cole: (4) ___\nOfficer: Here you are. Please give it back when you have finished writing.\nMr. Cole: Thank you. (5) ___\nOfficer: About twenty minutes. There are only two people ahead of you.\nMr. Cole: That's fine. I'll sit over there until you call me.\n\nChoose the best answer for blank (5).",
+      "choices": [
+        "How far is the waiting area?",
+        "How long will I have to wait?",
+        "How many people are waiting?",
+        "How often do I need to renew it?"
+      ],
+      "correctChoiceIndex": 1,
+      "explanation": "คุณโคลถามว่าต้องรอนานเท่าไร\nคำตอบเป็น**ระยะเวลา** About twenty minutes จึงถามด้วย How long\nHow far ถามระยะทางไปที่นั่งรอ ไม่เข้ากับเหตุผลเรื่องคิว · How many ต้องตอบจำนวนคนก่อน ไม่ใช่นาที · How often ถามความถี่",
+      "tip": "How long → ระยะเวลา · How often → ความถี่",
+      "sourceRef": ""
+    },
+    {
+      "position": 6,
+      "category": "Vocabulary",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "The flight was delayed because thick fog reduced ___ at the airport.",
+      "choices": [
+        "popularity",
+        "electricity",
+        "visibility",
+        "responsibility"
+      ],
+      "correctChoiceIndex": 2,
+      "explanation": "เที่ยวบินล่าช้าเพราะหมอกหนาทำให้มองเห็นได้น้อยลง\nหมอกหนาทำให้มองไม่ชัด จึงตอบ **visibility** (ทัศนวิสัย การมองเห็น)\npopularity = ความนิยม · electricity = ไฟฟ้า · responsibility = ความรับผิดชอบ หมอกไม่ได้ลดสิ่งเหล่านี้",
+      "tip": "vis = มองเห็น (visible, vision)",
+      "sourceRef": ""
+    },
+    {
+      "position": 7,
+      "category": "Vocabulary",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "The hotel plans to ___ a survey of its guests next month.",
+      "choices": [
+        "conduct",
+        "commit",
+        "tell",
+        "pay"
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "โรงแรมวางแผนทำแบบสำรวจแขกเดือนหน้า\nคำที่ใช้คู่กันคือ **conduct a survey** (ทำการสำรวจ)\ncommit คู่กับ a crime (ก่ออาชญากรรม) · tell คู่กับ a story, the truth · pay คู่กับ a bill, attention",
+      "tip": "conduct a survey / an interview / research",
+      "sourceRef": ""
+    },
+    {
+      "position": 8,
+      "category": "Vocabulary",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "\"The library has moved to a temporary building.\"\nThe word \"temporary\" is closest in meaning to ___.",
+      "choices": [
+        "owned by the government",
+        "made of wood",
+        "built a long time ago",
+        "used for a short time"
+      ],
+      "correctChoiceIndex": 3,
+      "explanation": "ห้องสมุดย้ายไปอยู่อาคารชั่วคราว\n**temporary** = ชั่วคราว คือใช้เพียง**ช่วงสั้น ๆ**\nowned by the government = เป็นของรัฐ · made of wood = ทำด้วยไม้ · built a long time ago = สร้างนานแล้ว ทั้งหมดไม่ใช่ความหมายของคำนี้",
+      "tip": "temporary ↔ permanent (ถาวร)",
+      "sourceRef": ""
+    },
+    {
+      "position": 9,
+      "category": "Vocabulary",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "At first the villagers were unfriendly to the visitors, but later they became ___.",
+      "choices": [
+        "aggressive",
+        "unkind",
+        "suspicious",
+        "welcoming"
+      ],
+      "correctChoiceIndex": 3,
+      "explanation": "ตอนแรกชาวบ้านไม่เป็นมิตรกับผู้มาเยือน แต่ต่อมากลายเป็นต้อนรับดี\nbut later บอก**การเปลี่ยนเป็นตรงข้าม** กับ unfriendly (ไม่เป็นมิตร) จึงตอบ **welcoming** (ต้อนรับ)\naggressive = ก้าวร้าว · unkind = ไม่ใจดี · suspicious = ระแวง ทั้งสามคำยังเป็นด้านลบเหมือนเดิม",
+      "tip": "at first … but later → เปลี่ยนขั้วความหมาย",
+      "sourceRef": ""
+    },
+    {
+      "position": 10,
+      "category": "Vocabulary",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "\"Preheat the oven before you mix the flour.\"\nThe word \"preheat\" means ___.",
+      "choices": [
+        "heat once again",
+        "heat too much",
+        "heat in advance",
+        "stop heating"
+      ],
+      "correctChoiceIndex": 2,
+      "explanation": "อุ่นเตาอบไว้ก่อนที่จะผสมแป้ง\npre- = **ก่อน** preheat จึงแปลว่า ทำให้ร้อนล่วงหน้า\nheat once again ต้องเป็น reheat (re- = อีกครั้ง) · heat too much ต้องเป็น overheat (over- = เกิน) · stop heating ไม่ใช่ความหมายของ pre-",
+      "tip": "pre- ก่อน · re- อีกครั้ง · over- เกิน",
+      "sourceRef": ""
+    },
+    {
+      "position": 11,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "You ought to ___ your supervisor before you change the schedule.",
+      "choices": [
+        "informing",
+        "inform",
+        "informed",
+        "informs"
+      ],
+      "correctChoiceIndex": 1,
+      "explanation": "คุณควรแจ้งหัวหน้าก่อนเปลี่ยนตารางงาน\nought to เป็นกริยาช่วย (ควรจะ) ตามด้วย **V1 ไม่ผัน** จึงตอบ **inform**\ninforming = V-ing · informed = V2/V3 · informs เติม s ทั้งสามรูปใช้หลัง ought to ไม่ได้",
+      "tip": "ought to / should / must + V1",
+      "sourceRef": ""
+    },
+    {
+      "position": 12,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "The color of these old curtains ___ changed over the years.",
+      "choices": [
+        "has",
+        "have",
+        "are",
+        "having"
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "สีของผ้าม่านเก่าเหล่านี้เปลี่ยนไปตามเวลาหลายปี\nตัด of these old curtains ออก ประธานแท้คือ **The color** เป็น**เอกพจน์** จึงตอบ **has**\nhave และ are เป็นพหูพจน์ ลวงด้วยคำว่า curtains · having ไม่ใช่กริยาแท้",
+      "tip": "ตัดกลุ่ม of … ออก แล้วผันตามประธานแท้",
+      "sourceRef": ""
+    },
+    {
+      "position": 13,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "___ his long experience, Paul did not get the job.",
+      "choices": [
+        "Although",
+        "Because",
+        "However",
+        "Despite"
+      ],
+      "correctChoiceIndex": 3,
+      "explanation": "แม้มีประสบการณ์มานาน พอลก็ไม่ได้งานนั้น\nหลังช่องเป็น**กลุ่มนาม** his long experience และสองส่วนขัดกัน จึงใช้ **Despite** (แม้ว่า + นาม)\nAlthough ต้องตามด้วยประโยคที่มีประธานและกริยา · Because ก็ต้องตามด้วยประโยค · However เป็นคำเชื่อมความ ตามด้วยนามแบบนี้ไม่ได้",
+      "tip": "despite + นาม · although + ประโยค",
+      "sourceRef": ""
+    },
+    {
+      "position": 14,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Let's stay inside until the storm ___.",
+      "choices": [
+        "passes",
+        "will pass",
+        "passed",
+        "would pass"
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "อยู่ข้างในกันก่อนจนกว่าพายุจะผ่านไป\nหลัง until ที่พูดถึงอนาคต ใช้ **Present Simple** และ the storm เป็นเอกพจน์ จึงตอบ **passes**\nwill pass ไม่ใช้หลังคำบอกเวลาแบบนี้ แม้เป็นอนาคต · passed เป็นอดีต แต่การชวนเป็นเรื่องข้างหน้า · would pass ไม่เข้ากับคำชวน",
+      "tip": "when / until / as soon as + present แทนอนาคต",
+      "sourceRef": ""
+    },
+    {
+      "position": 15,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "hard",
+      "prompt": "The more you practice, the ___ you will feel during the interview.",
+      "choices": [
+        "most confident",
+        "more confident",
+        "confidence",
+        "as confident"
+      ],
+      "correctChoiceIndex": 1,
+      "explanation": "ยิ่งฝึกมาก คุณก็จะยิ่งรู้สึกมั่นใจตอนสัมภาษณ์\nโครงสร้าง **The + ขั้นกว่า …, the + ขั้นกว่า** (ยิ่ง … ยิ่ง …) จึงตอบ **more confident**\nmost confident เป็นขั้นสุด · confidence เป็นนาม ไม่ใช่ขั้นกว่า · as confident ต้องคู่กับ as",
+      "tip": "The more …, the more … = ยิ่ง … ยิ่ง …",
+      "sourceRef": ""
+    },
+    {
+      "position": 16,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "Read the notice:\n“NOTICE TO RESIDENTS OF GREENFIELD TOWER\nThe water supply in the building will be turned off on Wednesday, 9 September, from 9:00 a.m. to 3:00 p.m. while workers clean the rooftop tanks. Please store enough water for your needs before that time. The swimming pool and the laundry room will also be closed. The pool will reopen the next morning, but the laundry room will reopen as soon as the work is finished. When the supply returns, the water may look slightly brown. This is harmless. Let the tap run for about five minutes until the water becomes clear. If you have any questions, please contact the building office on extension 110.\nBuilding Manager”\n\nWhat is the notice mainly about?",
+      "choices": [
+        "A higher price for water in the building",
+        "New rules for using the swimming pool",
+        "A short break in the water supply",
+        "The opening of a new laundry room"
+      ],
+      "correctChoiceIndex": 2,
+      "explanation": "ถามใจความสำคัญของประกาศ (ข้อมูลสมมติ)\nประโยคแรกบอกว่า The **water supply** … will be **turned off** (น้ำจะหยุดจ่าย) ช่วงเวลาหนึ่ง\nราคาน้ำไม่มีในประกาศ · สระแค่ปิดชั่วคราว ไม่มีกฎใหม่ · ห้องซักผ้าเป็นของเดิมที่ปิดแล้วเปิดใหม่",
+      "tip": "ประกาศ → ดูประโยคแรกหลังหัวเรื่อง",
+      "sourceRef": ""
+    },
+    {
+      "position": 17,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "Read the notice:\n“NOTICE TO RESIDENTS OF GREENFIELD TOWER\nThe water supply in the building will be turned off on Wednesday, 9 September, from 9:00 a.m. to 3:00 p.m. while workers clean the rooftop tanks. Please store enough water for your needs before that time. The swimming pool and the laundry room will also be closed. The pool will reopen the next morning, but the laundry room will reopen as soon as the work is finished. When the supply returns, the water may look slightly brown. This is harmless. Let the tap run for about five minutes until the water becomes clear. If you have any questions, please contact the building office on extension 110.\nBuilding Manager”\n\nWhy will the water be turned off?",
+      "choices": [
+        "A water pipe in the tower has broken.",
+        "The swimming pool will be repaired.",
+        "The water has turned brown.",
+        "The tanks on the roof will be cleaned."
+      ],
+      "correctChoiceIndex": 3,
+      "explanation": "ถามเหตุผลที่ปิดน้ำ\nประกาศบอก while workers **clean the rooftop tanks** (ระหว่างคนงานล้างถังน้ำบนดาดฟ้า)\nท่อแตกไม่มีในประกาศ · สระแค่ปิด ไม่ได้ซ่อม · น้ำสีน้ำตาลเป็นสิ่งที่อาจเกิดหลังน้ำมา ไม่ใช่สาเหตุ",
+      "tip": "while = ระหว่างที่",
+      "sourceRef": ""
+    },
+    {
+      "position": 18,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Read the notice:\n“NOTICE TO RESIDENTS OF GREENFIELD TOWER\nThe water supply in the building will be turned off on Wednesday, 9 September, from 9:00 a.m. to 3:00 p.m. while workers clean the rooftop tanks. Please store enough water for your needs before that time. The swimming pool and the laundry room will also be closed. The pool will reopen the next morning, but the laundry room will reopen as soon as the work is finished. When the supply returns, the water may look slightly brown. This is harmless. Let the tap run for about five minutes until the water becomes clear. If you have any questions, please contact the building office on extension 110.\nBuilding Manager”\n\nWhat are residents advised to do before 9:00 a.m. on Wednesday?",
+      "choices": [
+        "Keep some water for use",
+        "Let the tap run for five minutes",
+        "Wash their clothes at home",
+        "Call the building office"
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "ถามว่าผู้อยู่อาศัยควรทำอะไรก่อนเก้าโมงวันพุธ\nPlease **store enough water** = กรุณาเก็บน้ำไว้ให้พอใช้\nเปิดน้ำทิ้งห้านาทีทำหลังน้ำมาแล้ว · ซักผ้าที่บ้านไม่มีในประกาศ · โทรหาสำนักงานเฉพาะเมื่อมีคำถาม",
+      "tip": "before / after → ดูลำดับเวลาให้ถูก",
+      "sourceRef": ""
+    },
+    {
+      "position": 19,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Read the notice:\n“NOTICE TO RESIDENTS OF GREENFIELD TOWER\nThe water supply in the building will be turned off on Wednesday, 9 September, from 9:00 a.m. to 3:00 p.m. while workers clean the rooftop tanks. Please store enough water for your needs before that time. The swimming pool and the laundry room will also be closed. The pool will reopen the next morning, but the laundry room will reopen as soon as the work is finished. When the supply returns, the water may look slightly brown. This is harmless. Let the tap run for about five minutes until the water becomes clear. If you have any questions, please contact the building office on extension 110.\nBuilding Manager”\n\nWhat does \"This\" in \"This is harmless\" refer to?",
+      "choices": [
+        "The cleaning of the rooftop tanks",
+        "The slightly brown color of the water",
+        "The closing of the laundry room",
+        "The sound of the running tap"
+      ],
+      "correctChoiceIndex": 1,
+      "explanation": "This is harmless = สิ่งนี้ไม่เป็นอันตราย\nประโยคก่อนหน้าบอกว่า the water may look **slightly brown** (น้ำอาจมีสีน้ำตาลเล็กน้อย)\nการล้างถังและการปิดห้องซักผ้าอยู่ไกลกว่าและไม่ใช่สิ่งที่คนกังวลเรื่องอันตราย · เสียงก๊อกน้ำไม่มีในประกาศ",
+      "tip": "This ต้นประโยค → แทนเรื่องในประโยคก่อนหน้า",
+      "sourceRef": ""
+    },
+    {
+      "position": 20,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Read the notice:\n“NOTICE TO RESIDENTS OF GREENFIELD TOWER\nThe water supply in the building will be turned off on Wednesday, 9 September, from 9:00 a.m. to 3:00 p.m. while workers clean the rooftop tanks. Please store enough water for your needs before that time. The swimming pool and the laundry room will also be closed. The pool will reopen the next morning, but the laundry room will reopen as soon as the work is finished. When the supply returns, the water may look slightly brown. This is harmless. Let the tap run for about five minutes until the water becomes clear. If you have any questions, please contact the building office on extension 110.\nBuilding Manager”\n\nWhen will residents be able to use the laundry room again?",
+      "choices": [
+        "On Tuesday evening",
+        "On Wednesday at 9:00 a.m.",
+        "On Wednesday after the work ends",
+        "On Thursday morning with the pool"
+      ],
+      "correctChoiceIndex": 2,
+      "explanation": "ถามว่าใช้ห้องซักผ้าได้อีกเมื่อไร\nthe laundry room will reopen **as soon as the work is finished** = เปิดทันทีที่งานเสร็จ ซึ่งงานทำ**วันพุธ**\nTuesday อยู่ก่อนวันปิด · Wednesday 9:00 a.m. คือเวลาเริ่มปิดน้ำ · Thursday morning คือเวลาที่สระเปิด ไม่ใช่ห้องซักผ้า",
+      "tip": "as soon as = ทันทีที่ · แยกให้ออกว่าสิ่งใดเปิดเมื่อไร",
+      "sourceRef": ""
+    },
+    {
+      "position": 21,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "Read the article:\n“In the town of Penridge, residents no longer have to buy a drill just to hang one picture. They can borrow one from the Tool Library, a shop that lends tools in the same way that a public library lends books. Members pay a small yearly fee and may keep each item for up to seven days.\nThe library was started by Oscar Bell, a retired carpenter. While helping his neighbors move house, he saw that almost every garage contained the same tools, and that most of them were covered in dust. He felt that this was a waste of money and metal. He asked people to donate what they did not need, and within two months he had collected over four hundred items.\nToday the library has 1,200 members. Volunteers check every tool when it comes back, and they run a safety class each Saturday. New members cannot borrow power tools until they have attended it. Late returns are rare, because members know that someone else is waiting.\nNot everything has gone smoothly. Storage space is scarce, and the library has had to turn down large items such as lawn mowers. Even so, two nearby towns have sent visitors to Penridge, hoping to open similar libraries of their own.”\n\nWhat is the article mainly about?",
+      "choices": [
+        "A shop that sells old tools at low prices",
+        "A school that trains new carpenters",
+        "A place where people can borrow tools",
+        "A public library with a large book collection"
+      ],
+      "correctChoiceIndex": 2,
+      "explanation": "ถามใจความสำคัญของบทความ (ข้อมูลสมมติ)\nทั้งเรื่องเล่าเกี่ยวกับ Tool Library ที่ให้**ยืมเครื่องมือ** (lends tools)\nที่นี่ให้ยืม ไม่ได้ขาย · มีแค่คลาสความปลอดภัย ไม่ใช่โรงเรียนช่างไม้ · ห้องสมุดหนังสือใช้เปรียบเทียบเท่านั้น",
+      "tip": "main idea → ดูว่าทุกย่อหน้าพูดเรื่องอะไรร่วมกัน",
+      "sourceRef": ""
+    },
+    {
+      "position": 22,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Read the article:\n“In the town of Penridge, residents no longer have to buy a drill just to hang one picture. They can borrow one from the Tool Library, a shop that lends tools in the same way that a public library lends books. Members pay a small yearly fee and may keep each item for up to seven days.\nThe library was started by Oscar Bell, a retired carpenter. While helping his neighbors move house, he saw that almost every garage contained the same tools, and that most of them were covered in dust. He felt that this was a waste of money and metal. He asked people to donate what they did not need, and within two months he had collected over four hundred items.\nToday the library has 1,200 members. Volunteers check every tool when it comes back, and they run a safety class each Saturday. New members cannot borrow power tools until they have attended it. Late returns are rare, because members know that someone else is waiting.\nNot everything has gone smoothly. Storage space is scarce, and the library has had to turn down large items such as lawn mowers. Even so, two nearby towns have sent visitors to Penridge, hoping to open similar libraries of their own.”\n\nWhat gave Mr. Bell the idea for the library?",
+      "choices": [
+        "Losing all his own tools in a move",
+        "Seeing unused tools in many garages",
+        "Visiting a tool library in another town",
+        "Being unable to afford a new drill"
+      ],
+      "correctChoiceIndex": 1,
+      "explanation": "ถามว่าอะไรทำให้คุณเบลล์เกิดความคิดนี้\nเขาเห็นว่าเกือบทุกโรงรถมีเครื่องมือเหมือนกัน และ**ฝุ่นเกาะ** (covered in dust) คือไม่ได้ใช้\nไม่มีเรื่องเครื่องมือหาย · เมืองอื่นต่างหากที่มาดูงานที่ Penridge · ไม่มีเรื่องเขาซื้อสว่านไม่ไหว",
+      "tip": "covered in dust = ฝุ่นเกาะ → ไม่ได้ใช้",
+      "sourceRef": ""
+    },
+    {
+      "position": 23,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Read the article:\n“In the town of Penridge, residents no longer have to buy a drill just to hang one picture. They can borrow one from the Tool Library, a shop that lends tools in the same way that a public library lends books. Members pay a small yearly fee and may keep each item for up to seven days.\nThe library was started by Oscar Bell, a retired carpenter. While helping his neighbors move house, he saw that almost every garage contained the same tools, and that most of them were covered in dust. He felt that this was a waste of money and metal. He asked people to donate what they did not need, and within two months he had collected over four hundred items.\nToday the library has 1,200 members. Volunteers check every tool when it comes back, and they run a safety class each Saturday. New members cannot borrow power tools until they have attended it. Late returns are rare, because members know that someone else is waiting.\nNot everything has gone smoothly. Storage space is scarce, and the library has had to turn down large items such as lawn mowers. Even so, two nearby towns have sent visitors to Penridge, hoping to open similar libraries of their own.”\n\nThe word \"it\" in \"until they have attended it\" refers to ___.",
+      "choices": [
+        "the safety class",
+        "the Tool Library",
+        "the power tool",
+        "the yearly fee"
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "New members cannot borrow power tools until they have attended it = สมาชิกใหม่ยืมเครื่องมือไฟฟ้าไม่ได้จนกว่าจะได้เข้าร่วม it\nattend = เข้าร่วม และประโยคก่อนหน้ามี **a safety class** (คลาสความปลอดภัย)\nTool Library เป็นร้าน ไม่ใช่สิ่งที่ attend ก่อนยืม · power tool เป็นของที่จะยืม · yearly fee เป็นค่าธรรมเนียมที่ต้องจ่าย",
+      "tip": "ดูกริยาหน้า it ว่าใช้กับนามใดได้",
+      "sourceRef": ""
+    },
+    {
+      "position": 24,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Read the article:\n“In the town of Penridge, residents no longer have to buy a drill just to hang one picture. They can borrow one from the Tool Library, a shop that lends tools in the same way that a public library lends books. Members pay a small yearly fee and may keep each item for up to seven days.\nThe library was started by Oscar Bell, a retired carpenter. While helping his neighbors move house, he saw that almost every garage contained the same tools, and that most of them were covered in dust. He felt that this was a waste of money and metal. He asked people to donate what they did not need, and within two months he had collected over four hundred items.\nToday the library has 1,200 members. Volunteers check every tool when it comes back, and they run a safety class each Saturday. New members cannot borrow power tools until they have attended it. Late returns are rare, because members know that someone else is waiting.\nNot everything has gone smoothly. Storage space is scarce, and the library has had to turn down large items such as lawn mowers. Even so, two nearby towns have sent visitors to Penridge, hoping to open similar libraries of their own.”\n\nThe word \"donate\" in paragraph 2 is closest in meaning to ___.",
+      "choices": [
+        "repair",
+        "borrow",
+        "sell",
+        "give"
+      ],
+      "correctChoiceIndex": 3,
+      "explanation": "He asked people to donate what they did not need = เขาขอให้คน donate สิ่งที่ไม่ต้องการใช้\nผลคือเขารวบรวมของได้กว่าสี่ร้อยชิ้นมาไว้ให้ยืม **donate** (บริจาค) จึงตรงกับ **give** (ให้)\nrepair = ซ่อม · borrow = ยืม เจ้าของไม่ต้องยืมของตัวเอง · sell = ขาย ไม่ใช่ความหมายของ donate",
+      "tip": "donate = บริจาค = give",
+      "sourceRef": ""
+    },
+    {
+      "position": 25,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "hard",
+      "prompt": "Read the article:\n“In the town of Penridge, residents no longer have to buy a drill just to hang one picture. They can borrow one from the Tool Library, a shop that lends tools in the same way that a public library lends books. Members pay a small yearly fee and may keep each item for up to seven days.\nThe library was started by Oscar Bell, a retired carpenter. While helping his neighbors move house, he saw that almost every garage contained the same tools, and that most of them were covered in dust. He felt that this was a waste of money and metal. He asked people to donate what they did not need, and within two months he had collected over four hundred items.\nToday the library has 1,200 members. Volunteers check every tool when it comes back, and they run a safety class each Saturday. New members cannot borrow power tools until they have attended it. Late returns are rare, because members know that someone else is waiting.\nNot everything has gone smoothly. Storage space is scarce, and the library has had to turn down large items such as lawn mowers. Even so, two nearby towns have sent visitors to Penridge, hoping to open similar libraries of their own.”\n\nWhat can be inferred from the article?",
+      "choices": [
+        "Other towns may soon lend tools in this way.",
+        "The library makes money by selling lawn mowers.",
+        "Most members bring the tools back late.",
+        "New members may borrow any tool on the first day."
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "ถามสิ่งที่สรุปได้จากบทความ\nเมืองใกล้เคียงสองเมืองส่งคนมาดู **hoping to open similar libraries** จึงอาจมีที่อื่นทำตาม\nเครื่องตัดหญ้าถูกปฏิเสธ ไม่ได้ขาย · Late returns are rare = คืนช้ามีน้อย · สมาชิกใหม่ยืมเครื่องมือไฟฟ้าไม่ได้จนกว่าจะเข้าคลาส",
+      "tip": "may (อาจ) ปลอดภัยกว่า must เมื่อเรื่องยังไม่เกิด",
+      "sourceRef": ""
+    }
+  ]
+}

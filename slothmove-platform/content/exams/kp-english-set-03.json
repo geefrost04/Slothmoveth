@@ -1,0 +1,447 @@
+{
+  "examSet": {
+    "id": "kp-english-set-03",
+    "title": "ภาษาอังกฤษ ชุดที่ 3",
+    "description": "ภาษาอังกฤษ 25 ข้อ พร้อมเฉลยละเอียด สำหรับสอบ ก.พ. ภาค ก ระดับปริญญาตรี สัดส่วนข้อโดยประมาณ ก.พ. ไม่ได้ประกาศจำนวนข้อรายส่วน",
+    "accessType": "free",
+    "durationMinutes": 30,
+    "totalQuestions": 25,
+    "catalogOrder": 3
+  },
+  "qualityNotes": {
+    "generatedBy": "hand-written original",
+    "answerDistribution": [
+      6,
+      7,
+      6,
+      6
+    ]
+  },
+  "questions": [
+    {
+      "position": 1,
+      "category": "Conversation",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "Read the telephone conversation:\nReceptionist: Good morning, Maple Lane Dental Clinic. How may I help you?\nDaniel: Good morning. (1) ___\nReceptionist: Certainly. Have you been here before?\nDaniel: (2) ___\nReceptionist: Then I'll need to open a new file for you. May I have your full name, please?\nDaniel: Daniel Perrin.\nReceptionist: (3) ___\nDaniel: P-E-R-R-I-N.\nReceptionist: Thank you, Mr. Perrin. Dr. Okafor is free on Thursday at 10 a.m. or Friday at 3 p.m.\nDaniel: (4) ___ I work every morning this week.\nReceptionist: Friday at 3 it is. (5) ___\nDaniel: Sure. It's 555-0142.\nReceptionist: Thank you. We'll send you a text message the day before. See you on Friday.\n\nChoose the best answer for blank (1).",
+      "choices": [
+        "I'd like to make an appointment to see a dentist.",
+        "I'm calling to cancel my appointment with Dr. Okafor.",
+        "I'd like to ask about the bill for my last visit.",
+        "I'm returning your call about my job application."
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "ดาเนียลโทรมาที่คลินิกทันตกรรมแล้วบอกธุระ (อยากนัดพบหมอฟัน)\nท้ายบทสนทนาพนักงานเสนอเวลาว่างของหมอและสรุปวันศุกร์ จึงเป็นการ**ขอนัด**\ncancel = ยกเลิกนัด แต่เรื่องจบที่ได้นัดใหม่ · bill for my last visit ขัดกับที่ต้องเปิดแฟ้มคนไข้ใหม่ · job application ไม่เข้ากับการนัดหมอ",
+      "tip": "บอกธุระ → I'd like to …",
+      "sourceRef": ""
+    },
+    {
+      "position": 2,
+      "category": "Conversation",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Read the telephone conversation:\nReceptionist: Good morning, Maple Lane Dental Clinic. How may I help you?\nDaniel: Good morning. (1) ___\nReceptionist: Certainly. Have you been here before?\nDaniel: (2) ___\nReceptionist: Then I'll need to open a new file for you. May I have your full name, please?\nDaniel: Daniel Perrin.\nReceptionist: (3) ___\nDaniel: P-E-R-R-I-N.\nReceptionist: Thank you, Mr. Perrin. Dr. Okafor is free on Thursday at 10 a.m. or Friday at 3 p.m.\nDaniel: (4) ___ I work every morning this week.\nReceptionist: Friday at 3 it is. (5) ___\nDaniel: Sure. It's 555-0142.\nReceptionist: Thank you. We'll send you a text message the day before. See you on Friday.\n\nChoose the best answer for blank (2).",
+      "choices": [
+        "Yes, I was here two months ago.",
+        "Yes, you already have my file.",
+        "No, this will be my first visit.",
+        "No, I come here every six months."
+      ],
+      "correctChoiceIndex": 2,
+      "explanation": "ถามว่าเคยมาที่นี่ไหม ตอบว่า ไม่เคย นี่จะเป็นครั้งแรก\nบรรทัดถัดไปพนักงานต้อง**เปิดแฟ้มใหม่** แสดงว่าเป็นคนไข้ใหม่\nสองคำตอบที่ขึ้นต้น Yes แปลว่าเคยมา จึงไม่ต้องเปิดแฟ้มใหม่ · No, I come here every six months ขัดกันเอง (ไม่เคยมา แต่มาทุกหกเดือน)",
+      "tip": "อ่านบรรทัดถัดไปก่อนเลือก Yes หรือ No",
+      "sourceRef": ""
+    },
+    {
+      "position": 3,
+      "category": "Conversation",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "Read the telephone conversation:\nReceptionist: Good morning, Maple Lane Dental Clinic. How may I help you?\nDaniel: Good morning. (1) ___\nReceptionist: Certainly. Have you been here before?\nDaniel: (2) ___\nReceptionist: Then I'll need to open a new file for you. May I have your full name, please?\nDaniel: Daniel Perrin.\nReceptionist: (3) ___\nDaniel: P-E-R-R-I-N.\nReceptionist: Thank you, Mr. Perrin. Dr. Okafor is free on Thursday at 10 a.m. or Friday at 3 p.m.\nDaniel: (4) ___ I work every morning this week.\nReceptionist: Friday at 3 it is. (5) ___\nDaniel: Sure. It's 555-0142.\nReceptionist: Thank you. We'll send you a text message the day before. See you on Friday.\n\nChoose the best answer for blank (3).",
+      "choices": [
+        "Could you tell me your date of birth, please?",
+        "Could you spell your last name, please?",
+        "May I ask where you work, please?",
+        "Who told you about our clinic?"
+      ],
+      "correctChoiceIndex": 1,
+      "explanation": "พนักงานขอให้ช่วยสะกดนามสกุล\nคำตอบคือ P-E-R-R-I-N เป็นการ**สะกดทีละตัวอักษร**\ndate of birth ต้องตอบวันเกิด · where you work ต้องตอบสถานที่ทำงาน · Who told you ต้องตอบชื่อคนแนะนำ",
+      "tip": "ตอบเป็นตัวอักษร → คำถามคือ spell",
+      "sourceRef": ""
+    },
+    {
+      "position": 4,
+      "category": "Conversation",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Read the telephone conversation:\nReceptionist: Good morning, Maple Lane Dental Clinic. How may I help you?\nDaniel: Good morning. (1) ___\nReceptionist: Certainly. Have you been here before?\nDaniel: (2) ___\nReceptionist: Then I'll need to open a new file for you. May I have your full name, please?\nDaniel: Daniel Perrin.\nReceptionist: (3) ___\nDaniel: P-E-R-R-I-N.\nReceptionist: Thank you, Mr. Perrin. Dr. Okafor is free on Thursday at 10 a.m. or Friday at 3 p.m.\nDaniel: (4) ___ I work every morning this week.\nReceptionist: Friday at 3 it is. (5) ___\nDaniel: Sure. It's 555-0142.\nReceptionist: Thank you. We'll send you a text message the day before. See you on Friday.\n\nChoose the best answer for blank (4).",
+      "choices": [
+        "Thursday at ten suits me fine.",
+        "Either day is fine with me.",
+        "I'm afraid neither day is possible.",
+        "Friday would be better for me."
+      ],
+      "correctChoiceIndex": 3,
+      "explanation": "ดาเนียลบอกว่าวันศุกร์สะดวกกว่า เพราะสัปดาห์นี้ทำงานทุกเช้า\nเวลาวันพฤหัสคือ 10 โมงเช้าซึ่งต้องทำงาน และพนักงานสรุปว่า **Friday at 3**\nThursday at ten ตรงกับช่วงที่ทำงาน · Either day แปลว่าได้ทั้งสองวัน ขัดกับที่ไม่ว่างตอนเช้า · neither day แปลว่าไม่ได้ทั้งสองวัน แต่ยังนัดวันศุกร์ได้",
+      "tip": "either = อันไหนก็ได้ · neither = ไม่ได้ทั้งคู่",
+      "sourceRef": ""
+    },
+    {
+      "position": 5,
+      "category": "Conversation",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "Read the telephone conversation:\nReceptionist: Good morning, Maple Lane Dental Clinic. How may I help you?\nDaniel: Good morning. (1) ___\nReceptionist: Certainly. Have you been here before?\nDaniel: (2) ___\nReceptionist: Then I'll need to open a new file for you. May I have your full name, please?\nDaniel: Daniel Perrin.\nReceptionist: (3) ___\nDaniel: P-E-R-R-I-N.\nReceptionist: Thank you, Mr. Perrin. Dr. Okafor is free on Thursday at 10 a.m. or Friday at 3 p.m.\nDaniel: (4) ___ I work every morning this week.\nReceptionist: Friday at 3 it is. (5) ___\nDaniel: Sure. It's 555-0142.\nReceptionist: Thank you. We'll send you a text message the day before. See you on Friday.\n\nChoose the best answer for blank (5).",
+      "choices": [
+        "Could I have your home address, please?",
+        "How would you like to pay for the visit?",
+        "Could I have your phone number, please?",
+        "When is the best day for you to come?"
+      ],
+      "correctChoiceIndex": 2,
+      "explanation": "พนักงานขอเบอร์โทรศัพท์\nคำตอบ It's 555-0142 เป็น**เบอร์โทร** และบรรทัดถัดไปบอกว่าจะส่งข้อความไปหา\nhome address ต้องตอบที่อยู่ · How would you like to pay ต้องตอบวิธีจ่าย · When ต้องตอบวัน และวันตกลงกันแล้ว",
+      "tip": "ดูรูปแบบคำตอบแล้วย้อนหาคำถาม",
+      "sourceRef": ""
+    },
+    {
+      "position": 6,
+      "category": "Vocabulary",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "This room is too small for forty people, so we need a more ___ one.",
+      "choices": [
+        "narrow",
+        "spacious",
+        "crowded",
+        "distant"
+      ],
+      "correctChoiceIndex": 1,
+      "explanation": "ห้องนี้เล็กเกินไปสำหรับ 40 คน เราจึงต้องการห้องที่กว้างขวางกว่า\ntoo small บอกว่าต้องการห้องที่ใหญ่กว่า จึงตอบ **spacious** (กว้างขวาง)\nnarrow = แคบ · crowded = แออัด ทั้งสองคำไม่แก้ปัญหา · distant = ไกล ไม่เกี่ยวกับขนาด",
+      "tip": "space (ที่ว่าง) → spacious (กว้างขวาง)",
+      "sourceRef": ""
+    },
+    {
+      "position": 7,
+      "category": "Vocabulary",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "Anyone can ___ a mistake, so please check the form twice.",
+      "choices": [
+        "do",
+        "say",
+        "set",
+        "make"
+      ],
+      "correctChoiceIndex": 3,
+      "explanation": "ใครก็ทำผิดได้ ดังนั้นกรุณาตรวจแบบฟอร์มสองครั้ง\nคำที่ใช้คู่กันคือ **make a mistake** (ทำผิดพลาด)\ndo ใช้กับ do homework, do research · say ใช้กับคำพูด · set ใช้กับ set a date ไม่ใช้กับ a mistake",
+      "tip": "make a mistake = ทำผิดพลาด",
+      "sourceRef": ""
+    },
+    {
+      "position": 8,
+      "category": "Vocabulary",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "\"The match was suspended until the heavy rain stopped.\"\nThe word \"suspended\" is closest in meaning to ___.",
+      "choices": [
+        "stopped for a time",
+        "watched by many people",
+        "won very easily",
+        "moved to another city"
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "การแข่งขันถูกพักไว้จนกว่าฝนหนักจะหยุด\nuntil the heavy rain stopped บอกว่าหยุดไว้แค่ช่วงหนึ่ง **suspended** จึงแปลว่า ระงับชั่วคราว\nwatched by many people = มีคนดูมาก · won very easily = ชนะง่าย · moved to another city = ย้ายไปเมืองอื่น ทั้งหมดไม่เข้ากับการรอจนฝนหยุด",
+      "tip": "suspend = หยุดไว้ชั่วคราว",
+      "sourceRef": ""
+    },
+    {
+      "position": 9,
+      "category": "Vocabulary",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "hard",
+      "prompt": "Unlike last week's meeting, which went on for hours, today's meeting was ___.",
+      "choices": [
+        "lengthy",
+        "tiring",
+        "brief",
+        "noisy"
+      ],
+      "correctChoiceIndex": 2,
+      "explanation": "การประชุมวันนี้สั้น ไม่เหมือนสัปดาห์ก่อนที่ยาวหลายชั่วโมง\nUnlike บอก**ความตรงข้าม** went on for hours (ยาวหลายชั่วโมง) ตรงข้ามกับ **brief** (สั้น)\nlengthy = ยืดยาว และ tiring = น่าเหนื่อย ไปทางเดียวกับยาวหลายชั่วโมง · noisy = เสียงดัง ไม่เกี่ยวกับเวลา",
+      "tip": "Unlike / but / however → หาคำตรงข้าม",
+      "sourceRef": ""
+    },
+    {
+      "position": 10,
+      "category": "Vocabulary",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Nobody could read the doctor's note because his handwriting was ___.",
+      "choices": [
+        "legible",
+        "illegible",
+        "legal",
+        "illegal"
+      ],
+      "correctChoiceIndex": 1,
+      "explanation": "ไม่มีใครอ่านโน้ตของหมอได้ เพราะลายมืออ่านไม่ออก\nlegible = อ่านออก เติม il- แปลว่า ไม่ จึงได้ **illegible** (อ่านไม่ออก)\nlegible ความหมายกลับกัน · legal = ถูกกฎหมาย · illegal = ผิดกฎหมาย เป็นคำหน้าตาคล้ายแต่คนละรากศัพท์",
+      "tip": "il- หน้า l = ไม่ (illegible, illegal)",
+      "sourceRef": ""
+    },
+    {
+      "position": 11,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "hard",
+      "prompt": "The engineer ___ the minister praised in his speech designed this dam.",
+      "choices": [
+        "whose",
+        "which",
+        "where",
+        "whom"
+      ],
+      "correctChoiceIndex": 3,
+      "explanation": "วิศวกรที่รัฐมนตรีชมในคำกล่าวเป็นคนออกแบบเขื่อนนี้\nหลังช่องมีประธาน the minister และกริยา praised แต่**ขาดกรรม** (ชมใคร = วิศวกร) จึงใช้ **whom**\nwhose ต้องแสดงความเป็นเจ้าของ แต่ the minister มี the นำอยู่แล้ว · which ใช้กับสิ่งของ · where ใช้กับสถานที่และอนุประโยคต้องครบ",
+      "tip": "คน + ประโยคขาดกรรม → whom (ประธานข้างหลังเป็นนามก็ได้)",
+      "sourceRef": ""
+    },
+    {
+      "position": 12,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "The manager suggested ___ the meeting until Monday.",
+      "choices": [
+        "postponing",
+        "to postpone",
+        "postponed",
+        "to postponing"
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "ผู้จัดการเสนอให้เลื่อนประชุมไปวันจันทร์\nsuggest ตามด้วย **V-ing** เมื่อพูดถึงการกระทำที่เสนอ จึงตอบ **postponing**\nto postpone ไม่ใช้ตามหลัง suggest · postponed เป็นกริยาอีกตัวต่อจากกริยาแท้ไม่ได้ · to postponing ผิดรูป",
+      "tip": "suggest + V-ing",
+      "sourceRef": ""
+    },
+    {
+      "position": 13,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "This route is much ___ than the one we took yesterday.",
+      "choices": [
+        "shortest",
+        "more shorter",
+        "as short",
+        "shorter"
+      ],
+      "correctChoiceIndex": 3,
+      "explanation": "เส้นทางนี้สั้นกว่าเส้นที่เราใช้เมื่อวานมาก\nมี **than** จึงใช้ขั้นกว่า shorter ส่วน much ใช้เน้นขั้นกว่าได้\nshortest เป็นขั้นสุด ไม่คู่กับ than · more shorter ซ้อนขั้นกว่าสองชั้น · as short ต้องคู่กับ as",
+      "tip": "เห็น than → ขั้นกว่าชั้นเดียว",
+      "sourceRef": ""
+    },
+    {
+      "position": 14,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "We got to the cinema late. When we sat down, the film ___, so we missed the first scene.",
+      "choices": [
+        "has already begun",
+        "had already begun",
+        "already begins",
+        "will already begin"
+      ],
+      "correctChoiceIndex": 1,
+      "explanation": "เราไปถึงโรงหนังสาย ตอนที่เรานั่งลง หนังเริ่มไปแล้ว เราจึงพลาดฉากแรก\nsat down เป็นอดีต หนังเริ่ม**ก่อนอดีต**อีกที จึงใช้ had + V3 ตอบ **had already begun**\nhas already begun โยงกับปัจจุบัน · already begins เป็นปัจจุบัน · will already begin เป็นอนาคต ทั้งหมดไม่เข้ากับ sat down",
+      "tip": "เกิดก่อนอดีต → had + V3",
+      "sourceRef": ""
+    },
+    {
+      "position": 15,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "The proposal is both practical ___ affordable.",
+      "choices": [
+        "or",
+        "nor",
+        "and",
+        "but"
+      ],
+      "correctChoiceIndex": 2,
+      "explanation": "ข้อเสนอนี้ทั้งทำได้จริงและราคาพอจ่ายไหว\nboth จับคู่กับ **and** (ทั้ง … และ …)\nor คู่กับ either · nor คู่กับ neither · but ใช้ในคู่ not only … but also",
+      "tip": "both … and …",
+      "sourceRef": ""
+    },
+    {
+      "position": 16,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Read the email:\n“From: Priya Nolan, Events Office\nTo: All volunteers\nSubject: River Clean-up Day\nDear volunteers,\nThank you for signing up for the River Clean-up Day on Saturday, 14 June. We have decided to start at 7:00 a.m. instead of 8:30 a.m. because the weather will be very hot later in the day. Please meet at the Boat House on Elm Road. Gloves and rubbish bags will be provided, but you should bring your own hat and water bottle. They are not sold at the site. If heavy rain falls that morning, the event will be held one week later. To cancel your place, please reply to this email by 10 June.\nKind regards,\nPriya Nolan”\n\nWhat is the main purpose of the email?",
+      "choices": [
+        "To give volunteers details of an event",
+        "To thank volunteers after an event has ended",
+        "To announce that an event has been canceled",
+        "To invite the public to take a boat trip"
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "ถามจุดประสงค์ของอีเมล (ข้อมูลสมมติ)\nเนื้อหาแจ้งวัน เวลา ที่นัดพบ และของที่ต้องเตรียม จึงเป็นการ**แจ้งรายละเอียดกิจกรรม**\nafter an event has ended ผิด เพราะงานยังไม่เริ่ม · canceled ผิด มีแค่แผนเลื่อนถ้าฝนตก · boat trip ผิด Boat House เป็นแค่จุดนัดพบ",
+      "tip": "purpose → ดูว่าทั้งฉบับทำอะไร",
+      "sourceRef": ""
+    },
+    {
+      "position": 17,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "Read the email:\n“From: Priya Nolan, Events Office\nTo: All volunteers\nSubject: River Clean-up Day\nDear volunteers,\nThank you for signing up for the River Clean-up Day on Saturday, 14 June. We have decided to start at 7:00 a.m. instead of 8:30 a.m. because the weather will be very hot later in the day. Please meet at the Boat House on Elm Road. Gloves and rubbish bags will be provided, but you should bring your own hat and water bottle. They are not sold at the site. If heavy rain falls that morning, the event will be held one week later. To cancel your place, please reply to this email by 10 June.\nKind regards,\nPriya Nolan”\n\nWhy will the event start earlier than planned?",
+      "choices": [
+        "To finish before the heavy rain comes",
+        "To let volunteers leave for work",
+        "To avoid the heat later in the day",
+        "To clean a longer part of the river"
+      ],
+      "correctChoiceIndex": 2,
+      "explanation": "ถามเหตุผลที่เริ่มเร็วขึ้น\nอีเมลบอก because the weather will be **very hot later in the day** (ช่วงสายจะร้อนมาก)\nฝนกล่าวถึงเรื่องการเลื่อนวัน ไม่ใช่เวลาเริ่ม · การไปทำงานและความยาวของแม่น้ำไม่มีในอีเมล",
+      "tip": "Why → หา because",
+      "sourceRef": ""
+    },
+    {
+      "position": 18,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Read the email:\n“From: Priya Nolan, Events Office\nTo: All volunteers\nSubject: River Clean-up Day\nDear volunteers,\nThank you for signing up for the River Clean-up Day on Saturday, 14 June. We have decided to start at 7:00 a.m. instead of 8:30 a.m. because the weather will be very hot later in the day. Please meet at the Boat House on Elm Road. Gloves and rubbish bags will be provided, but you should bring your own hat and water bottle. They are not sold at the site. If heavy rain falls that morning, the event will be held one week later. To cancel your place, please reply to this email by 10 June.\nKind regards,\nPriya Nolan”\n\nWhat does the word \"They\" refer to?",
+      "choices": [
+        "Gloves and rubbish bags",
+        "The volunteers",
+        "Places at the event",
+        "Hats and water bottles"
+      ],
+      "correctChoiceIndex": 3,
+      "explanation": "ถามว่า They แทนอะไรใน They are not sold at the site (ไม่มีขายที่งาน)\nประโยคก่อนหน้าบอกให้เตรียม **hat and water bottle** มาเอง เพราะที่งานไม่มีขาย\nGloves and rubbish bags มีแจกให้ จึงไม่ต้องห่วงเรื่องซื้อ · volunteers เป็นคน ขายไม่ได้ · Places พูดถึงทีหลังในเรื่องการยกเลิก",
+      "tip": "they → แทนกลับแล้วอ่านว่าสมเหตุผลไหม",
+      "sourceRef": ""
+    },
+    {
+      "position": 19,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Read the email:\n“From: Priya Nolan, Events Office\nTo: All volunteers\nSubject: River Clean-up Day\nDear volunteers,\nThank you for signing up for the River Clean-up Day on Saturday, 14 June. We have decided to start at 7:00 a.m. instead of 8:30 a.m. because the weather will be very hot later in the day. Please meet at the Boat House on Elm Road. Gloves and rubbish bags will be provided, but you should bring your own hat and water bottle. They are not sold at the site. If heavy rain falls that morning, the event will be held one week later. To cancel your place, please reply to this email by 10 June.\nKind regards,\nPriya Nolan”\n\nWhat will happen if it rains heavily that morning?",
+      "choices": [
+        "The event will begin at 8:30 a.m.",
+        "The event will take place on 21 June.",
+        "The event will move to the Boat House.",
+        "The event will be held on 10 June."
+      ],
+      "correctChoiceIndex": 1,
+      "explanation": "ถามว่าถ้าเช้านั้นฝนตกหนักจะเกิดอะไร\nจัด **one week later** นับจาก 14 มิถุนายนอีก 7 วัน = **21 มิถุนายน**\n8:30 คือเวลาเริ่มเดิมก่อนเปลี่ยน · Boat House คือจุดนัดพบอยู่แล้ว · 10 June คือวันสุดท้ายที่แจ้งยกเลิก",
+      "tip": "one week later → บวก 7 วัน",
+      "sourceRef": ""
+    },
+    {
+      "position": 20,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Read the email:\n“From: Priya Nolan, Events Office\nTo: All volunteers\nSubject: River Clean-up Day\nDear volunteers,\nThank you for signing up for the River Clean-up Day on Saturday, 14 June. We have decided to start at 7:00 a.m. instead of 8:30 a.m. because the weather will be very hot later in the day. Please meet at the Boat House on Elm Road. Gloves and rubbish bags will be provided, but you should bring your own hat and water bottle. They are not sold at the site. If heavy rain falls that morning, the event will be held one week later. To cancel your place, please reply to this email by 10 June.\nKind regards,\nPriya Nolan”\n\nWhich statement is NOT true?",
+      "choices": [
+        "Volunteers must bring their own gloves.",
+        "The event is planned for a Saturday.",
+        "The meeting place is on Elm Road.",
+        "Priya Nolan wrote the email."
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "ถามข้อที่ไม่จริง\nอีเมลบอก Gloves … **will be provided** (มีถุงมือให้) ข้อที่ว่าต้องเอามาเองจึงไม่จริง\nSaturday ตรงกับ Saturday, 14 June · Elm Road ตรงกับที่นัดพบ · Priya Nolan ตรงกับ From และชื่อลงท้าย ทั้งสามข้อจริง",
+      "tip": "NOT true → ตรวจทีละข้อกับเรื่อง",
+      "sourceRef": ""
+    },
+    {
+      "position": 21,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Read the article:\n“Two years ago, the staff at Corvale Town Hall noticed that few people talked to one another at lunch. Most of them ate alone at their desks while looking at a screen. Marta Quinn, who manages the office, decided to try a simple idea. She turned an unused storage room into a small dining room and asked everyone who ate there to leave their phones in a basket by the door.\nNobody was forced to join. In the first week only six people came, and some of them admitted that they felt uneasy without their phones. However, the number grew steadily. By the end of the year, more than half of the ninety workers were eating there at least three times a week.\nThe results surprised Ms. Quinn. Workers from different departments began to know each other, so problems that once needed several emails were often settled in a short conversation. Sick leave did not change, but most users of the room said that they returned to work feeling refreshed.\nThe idea has one weakness. Staff who answer public calls must keep their phones nearby, so they cannot take part on busy days. Ms. Quinn now plans to let them take turns, so that each of them can enjoy at least one quiet lunch a week.”\n\nWhat is the best title for the article?",
+      "choices": [
+        "A Phone-Free Lunch Brings Workers Together",
+        "Why Every Office Should Ban Phones All Day",
+        "How Corvale Town Hall Reduced Its Sick Leave",
+        "A New Dining Room for Corvale's Visitors"
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "ถามชื่อเรื่องที่ดีที่สุด (ข้อมูลสมมติ)\nทั้งเรื่องเล่าห้องกินข้าวที่**ไม่ใช้โทรศัพท์** และผลคือคนต่างแผนกรู้จักกัน\nBan Phones All Day กว้างเกิน เรื่องพูดแค่มื้อเที่ยงและไม่บังคับ · Sick Leave เรื่องบอกว่าไม่เปลี่ยน · Visitors ผิด ห้องนี้เป็นของพนักงาน",
+      "tip": "title → ต้องคลุมทุกย่อหน้า ไม่กว้างเกิน",
+      "sourceRef": ""
+    },
+    {
+      "position": 22,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "Read the article:\n“Two years ago, the staff at Corvale Town Hall noticed that few people talked to one another at lunch. Most of them ate alone at their desks while looking at a screen. Marta Quinn, who manages the office, decided to try a simple idea. She turned an unused storage room into a small dining room and asked everyone who ate there to leave their phones in a basket by the door.\nNobody was forced to join. In the first week only six people came, and some of them admitted that they felt uneasy without their phones. However, the number grew steadily. By the end of the year, more than half of the ninety workers were eating there at least three times a week.\nThe results surprised Ms. Quinn. Workers from different departments began to know each other, so problems that once needed several emails were often settled in a short conversation. Sick leave did not change, but most users of the room said that they returned to work feeling refreshed.\nThe idea has one weakness. Staff who answer public calls must keep their phones nearby, so they cannot take part on busy days. Ms. Quinn now plans to let them take turns, so that each of them can enjoy at least one quiet lunch a week.”\n\nHow many people used the dining room in the first week?",
+      "choices": [
+        "Three",
+        "Forty-five",
+        "Six",
+        "Ninety"
+      ],
+      "correctChoiceIndex": 2,
+      "explanation": "ถามจำนวนคนที่มาสัปดาห์แรก\nย่อหน้าสองบอก In the first week **only six people** came\nThree คือจำนวนครั้งต่อสัปดาห์ตอนปลายปี · Forty-five คือครึ่งหนึ่งของ 90 ซึ่งพูดถึงตอนปลายปี · Ninety คือพนักงานทั้งหมด",
+      "tip": "ตัวเลข → อ่านคำที่อยู่ติดกับมัน",
+      "sourceRef": ""
+    },
+    {
+      "position": 23,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Read the article:\n“Two years ago, the staff at Corvale Town Hall noticed that few people talked to one another at lunch. Most of them ate alone at their desks while looking at a screen. Marta Quinn, who manages the office, decided to try a simple idea. She turned an unused storage room into a small dining room and asked everyone who ate there to leave their phones in a basket by the door.\nNobody was forced to join. In the first week only six people came, and some of them admitted that they felt uneasy without their phones. However, the number grew steadily. By the end of the year, more than half of the ninety workers were eating there at least three times a week.\nThe results surprised Ms. Quinn. Workers from different departments began to know each other, so problems that once needed several emails were often settled in a short conversation. Sick leave did not change, but most users of the room said that they returned to work feeling refreshed.\nThe idea has one weakness. Staff who answer public calls must keep their phones nearby, so they cannot take part on busy days. Ms. Quinn now plans to let them take turns, so that each of them can enjoy at least one quiet lunch a week.”\n\nIn the last paragraph, \"them\" in \"let them take turns\" refers to ___.",
+      "choices": [
+        "workers who felt uneasy at first",
+        "all the workers at the town hall",
+        "people who visit on busy days",
+        "staff who answer public calls"
+      ],
+      "correctChoiceIndex": 3,
+      "explanation": "ถามว่า them ใน let them take turns (ให้ผลัดกัน) แทนใคร\nประโยคก่อนหน้าพูดถึง **Staff who answer public calls** ที่ไปร่วมไม่ได้ในวันงานยุ่ง\nคนที่อึดอัดตอนแรกอยู่ย่อหน้าสอง · all the workers ผิด เพราะปัญหานี้มีเฉพาะคนรับสาย · people who visit ไม่มีในเรื่อง",
+      "tip": "them → ย้อนหานามพหูพจน์ที่ใกล้และเข้าความ",
+      "sourceRef": ""
+    },
+    {
+      "position": 24,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Read the article:\n“Two years ago, the staff at Corvale Town Hall noticed that few people talked to one another at lunch. Most of them ate alone at their desks while looking at a screen. Marta Quinn, who manages the office, decided to try a simple idea. She turned an unused storage room into a small dining room and asked everyone who ate there to leave their phones in a basket by the door.\nNobody was forced to join. In the first week only six people came, and some of them admitted that they felt uneasy without their phones. However, the number grew steadily. By the end of the year, more than half of the ninety workers were eating there at least three times a week.\nThe results surprised Ms. Quinn. Workers from different departments began to know each other, so problems that once needed several emails were often settled in a short conversation. Sick leave did not change, but most users of the room said that they returned to work feeling refreshed.\nThe idea has one weakness. Staff who answer public calls must keep their phones nearby, so they cannot take part on busy days. Ms. Quinn now plans to let them take turns, so that each of them can enjoy at least one quiet lunch a week.”\n\nThe word \"settled\" in paragraph 3 is closest in meaning to ___.",
+      "choices": [
+        "hidden",
+        "solved",
+        "repeated",
+        "caused"
+      ],
+      "correctChoiceIndex": 1,
+      "explanation": "problems … were often settled in a short conversation = ปัญหามักถูกจัดการจบด้วยการคุยสั้น ๆ\nเดิมต้องเขียนอีเมลหลายฉบับ ตอนนี้คุยแป๊บเดียวก็จบ **settled** จึงแปลว่า **solved** (แก้ไขได้แล้ว)\nhidden = ถูกซ่อน · repeated = ทำซ้ำ · caused = ถูกก่อขึ้น ทั้งหมดไม่ใช่ผลดีที่ย่อหน้านี้เล่า",
+      "tip": "แทนคำตัวเลือกลงไปแล้วอ่านทั้งประโยค",
+      "sourceRef": ""
+    },
+    {
+      "position": 25,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "hard",
+      "prompt": "Read the article:\n“Two years ago, the staff at Corvale Town Hall noticed that few people talked to one another at lunch. Most of them ate alone at their desks while looking at a screen. Marta Quinn, who manages the office, decided to try a simple idea. She turned an unused storage room into a small dining room and asked everyone who ate there to leave their phones in a basket by the door.\nNobody was forced to join. In the first week only six people came, and some of them admitted that they felt uneasy without their phones. However, the number grew steadily. By the end of the year, more than half of the ninety workers were eating there at least three times a week.\nThe results surprised Ms. Quinn. Workers from different departments began to know each other, so problems that once needed several emails were often settled in a short conversation. Sick leave did not change, but most users of the room said that they returned to work feeling refreshed.\nThe idea has one weakness. Staff who answer public calls must keep their phones nearby, so they cannot take part on busy days. Ms. Quinn now plans to let them take turns, so that each of them can enjoy at least one quiet lunch a week.”\n\nWhat can be inferred from the article?",
+      "choices": [
+        "The room was first built for eating lunch.",
+        "Talking face to face saved workers some time.",
+        "Most workers stopped using the room within a year.",
+        "Every worker is able to join on any day."
+      ],
+      "correctChoiceIndex": 1,
+      "explanation": "ถามสิ่งที่สรุปได้จากเรื่อง\nปัญหาที่เคยใช้อีเมลหลายฉบับจบได้ใน short conversation แปลว่าคุยต่อหน้า**ประหยัดเวลา**\nห้องนี้เดิมเป็น storage room (ห้องเก็บของ) · ปลายปีมีคนใช้เกินครึ่ง ไม่ได้เลิกใช้ · คนรับสายมาไม่ได้ในวันงานยุ่ง",
+      "tip": "infer → สรุปจากหลักฐาน ไม่เดาเกินเรื่อง",
+      "sourceRef": ""
+    }
+  ]
+}

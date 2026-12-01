@@ -23,7 +23,7 @@
       "category": "Grammar",
       "topic": "ภาษาอังกฤษ",
       "difficulty": "easy",
-      "prompt": "Mr. Somchai usually ___ to work by bus.",
+      "prompt": "Mr. Somchai usually ___ to work by bus these days.",
       "choices": [
         "went",
         "is going",
@@ -142,7 +142,7 @@
       "category": "Grammar",
       "topic": "ภาษาอังกฤษ",
       "difficulty": "hard",
-      "prompt": "If she had left home earlier, she ___ the train.",
+      "prompt": "If she had left home earlier yesterday, she ___ the 7 a.m. train.",
       "choices": [
         "would not have missed",
         "will not miss",
@@ -281,9 +281,9 @@
       "prompt": "A: Could you tell me where the Personnel Division is?\nB: ___",
       "choices": [
         "It's on the third floor, next to the lift.",
-        "It opens at 8:30.",
+        "It opens at 8:30 and closes at 4:30 every day.",
         "Yes, I could.",
-        "I'm a personnel officer."
+        "I'm a personnel officer in that division."
       ],
       "correctChoiceIndex": 0,
       "explanation": "ถามทาง**ว่าอยู่ที่ไหน** ต้องตอบสถานที่ **It's on the third floor, next to the lift.** · Yes, I could ตอบแค่ว่าบอกได้ แต่ไม่ให้ข้อมูล จึงไม่สุภาพและไม่ตอบคำถาม",
@@ -297,7 +297,7 @@
       "difficulty": "easy",
       "prompt": "A: Thank you so much for your help with the report.\nB: ___",
       "choices": [
-        "I'm sorry.",
+        "I'm sorry about that.",
         "You're welcome.",
         "Never mind.",
         "Same to you."
@@ -314,9 +314,9 @@
       "difficulty": "easy",
       "prompt": "A: I passed the civil service exam!\nB: ___",
       "choices": [
-        "Never mind.",
+        "Never mind. You can try again next year.",
         "Congratulations! You worked very hard.",
-        "I'm sorry to hear that.",
+        "I'm sorry to hear that. Take care.",
         "Get well soon."
       ],
       "correctChoiceIndex": 1,
@@ -331,9 +331,9 @@
       "difficulty": "medium",
       "prompt": "A: What does your new colleague look like?\nB: ___",
       "choices": [
-        "She works in Finance.",
+        "She works in the Finance Division.",
         "She is tall and has short hair.",
-        "She likes reading.",
+        "She likes reading short stories.",
         "She is fine, thanks."
       ],
       "correctChoiceIndex": 1,
@@ -348,10 +348,10 @@
       "difficulty": "medium",
       "prompt": "A: Excuse me, is this seat taken?\nB: ___",
       "choices": [
-        "Excuse me, too.",
+        "Excuse me, too. Nice to meet you.",
         "Yes, please take it.",
         "No, it's free. Please sit down.",
-        "I took a seat."
+        "I took a seat at the front."
       ],
       "correctChoiceIndex": 2,
       "explanation": "is this seat taken = มีคนนั่งหรือยัง ถ้าว่างต้องตอบ **No, it's free.** · Yes, please take it ขัดกันเอง เพราะ Yes แปลว่ามีคนจองแล้ว",
@@ -383,8 +383,8 @@
       "prompt": "Read the notice:\n“NOTICE TO ALL VISITORS\nThe Civil Registration Office will be closed on Friday, 12 December, for system maintenance. Online services will not be available from 8:00 p.m. on Thursday until 6:00 a.m. on Saturday. Visitors who need to renew an ID card urgently may go to the branch office at City Hall, which will open as usual. We apologize for any inconvenience.”\n\nWhat can a visitor who needs an ID card urgently do?",
       "choices": [
         "Go to the branch office at City Hall",
-        "Call the office on Thursday night",
-        "Use the online service on Friday",
+        "Call the office late on Thursday night",
+        "Use the online service on Friday morning",
         "Wait until next month"
       ],
       "correctChoiceIndex": 0,
@@ -400,7 +400,7 @@
       "prompt": "Read the email:\n“To: All staff\nFrom: Human Resources Section\nSubject: English training course\nDear colleagues,\nA free English communication course for staff will start on 5 January. Classes are held every Tuesday and Thursday from 4:00 to 5:30 p.m. in Training Room 2 for eight weeks. The course is limited to 25 participants, so please register with Ms. Suda by 20 December. Priority will be given to staff who often deal with foreign visitors. Participants who attend at least 80 percent of the classes will receive a certificate.\nBest regards,\nHR Section”\n\nWhich staff will be given priority?",
       "choices": [
         "Those who already speak good English",
-        "Those who register first",
+        "Those who register with Ms. Suda before the others",
         "Those who often deal with foreign visitors",
         "Those who work in HR"
       ],

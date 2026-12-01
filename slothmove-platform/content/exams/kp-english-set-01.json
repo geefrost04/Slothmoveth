@@ -144,7 +144,7 @@
       "difficulty": "medium",
       "prompt": "If it rains tomorrow, the outdoor ceremony ___ moved to the hall.",
       "choices": [
-        "is being",
+        "was",
         "would have been",
         "would be",
         "will be"
@@ -230,12 +230,12 @@
       "prompt": "Ms. Napa is ___ for answering questions from the public.",
       "choices": [
         "responsible",
-        "available",
+        "familiar",
         "possible",
         "comfortable"
       ],
       "correctChoiceIndex": 0,
-      "explanation": "be responsible for = **รับผิดชอบ**งานใด ตรงกับหน้าที่ตอบคำถามประชาชน · available = ว่างหรือพร้อมให้ใช้ ใช้กับ for ได้ แต่ความหมายไม่ใช่หน้าที่",
+      "explanation": "be responsible for = **รับผิดชอบ**งานใด ตรงกับหน้าที่ตอบคำถามประชาชน · familiar = คุ้นเคย ใช้กับ with ไม่ใช้กับ for",
       "tip": "be responsible for + V-ing/นาม",
       "sourceRef": ""
     },
@@ -280,9 +280,9 @@
       "difficulty": "easy",
       "prompt": "A: How long does it take to get a new passport?\nB: ___",
       "choices": [
-        "Twice a year.",
+        "About twice a year, I think.",
         "About five working days.",
-        "At the main office.",
+        "At the main office downtown.",
         "It costs 1,000 baht."
       ],
       "correctChoiceIndex": 1,
@@ -297,10 +297,10 @@
       "difficulty": "easy",
       "prompt": "A: I'm sorry I'm late. The traffic was terrible.\nB: ___",
       "choices": [
-        "You're welcome.",
-        "Congratulations!",
+        "You're welcome. It was my pleasure.",
+        "Congratulations! You did a wonderful job.",
         "That's all right. We've just started.",
-        "Yes, please."
+        "Yes, please. I'd like some coffee."
       ],
       "correctChoiceIndex": 2,
       "explanation": "A **ขอโทษ** คำตอบที่เหมาะคือให้อภัย **That's all right. We've just started.** · You're welcome ใช้ตอบคำขอบคุณ · Congratulations ใช้แสดงความยินดี",
@@ -314,10 +314,10 @@
       "difficulty": "medium",
       "prompt": "A: May I speak to Mr. Prasit, please?\nB: ___",
       "choices": [
-        "I'm fine, thank you.",
+        "I'm fine, thank you. How are you doing this morning?",
         "I'm afraid he's in a meeting. Can I take a message?",
-        "He is speaking well.",
-        "Yes, you may speak English."
+        "He is speaking very well. I really like his English.",
+        "Yes, you may speak English. I can understand you."
       ],
       "correctChoiceIndex": 1,
       "explanation": "บทสนทนาทางโทรศัพท์ขอสายบุคคล คำตอบที่สุภาพเมื่อเขาไม่ว่างคือ **I'm afraid he's in a meeting. Can I take a message?** · I'm fine ใช้ตอบ How are you",
@@ -332,9 +332,9 @@
       "prompt": "A: I have a terrible headache today.\nB: ___",
       "choices": [
         "You should take a rest.",
-        "It's my pleasure.",
-        "Help yourself.",
-        "Congratulations!"
+        "It's my pleasure, anytime.",
+        "Help yourself, please.",
+        "Congratulations to you!"
       ],
       "correctChoiceIndex": 0,
       "explanation": "A บอกว่า**ไม่สบาย** คำตอบที่เหมาะคือให้คำแนะนำ **You should take a rest.** · Help yourself ใช้เชิญให้หยิบอาหารเอง",
@@ -348,9 +348,9 @@
       "difficulty": "medium",
       "prompt": "A: Shall we have lunch together after the meeting?\nB: ___",
       "choices": [
-        "No, I don't meet.",
+        "No, I don't meet people at lunch.",
         "Good idea. Let's go to the canteen.",
-        "I had lunch with you.",
+        "I had lunch with you at the canteen.",
         "Yes, I shall."
       ],
       "correctChoiceIndex": 1,
@@ -365,10 +365,10 @@
       "difficulty": "easy",
       "prompt": "Read the notice:\n“NOTICE TO ALL VISITORS\nThe Civil Registration Office will be closed on Friday, 12 December, for system maintenance. Online services will not be available from 8:00 p.m. on Thursday until 6:00 a.m. on Saturday. Visitors who need to renew an ID card urgently may go to the branch office at City Hall, which will open as usual. We apologize for any inconvenience.”\n\nWhat is the main purpose of this notice?",
       "choices": [
-        "To invite people to City Hall",
+        "To invite people to visit the branch at City Hall",
         "To advertise a new ID card",
         "To inform visitors that the office will be closed",
-        "To explain how to repair a computer system"
+        "To explain how staff should repair the computer system"
       ],
       "correctChoiceIndex": 2,
       "explanation": "ประกาศแจ้งว่าสำนักงานจะ**ปิด**วันศุกร์เพื่อปรับปรุงระบบ จึงตอบ **To inform visitors that the office will be closed** · City Hall เป็นแค่ทางเลือกสำหรับคนที่รีบ ไม่ใช่จุดประสงค์หลัก",
@@ -416,10 +416,10 @@
       "difficulty": "easy",
       "prompt": "Read the memo:\n“MEMO\nTo: Heads of all divisions\nFrom: Director of Administration\nSubject: Saving electricity in the office\nOur electricity bill rose by 15 percent last year. From next month, air conditioners must be set at 25°C or higher and switched off during the lunch break from 12:00 to 1:00 p.m. The last person to leave each room must turn off all lights and computers. Each division head is responsible for reminding staff of these rules. Divisions that reduce their electricity use the most will be recognized at the end of the year.”\n\nWhat is the memo mainly about?",
       "choices": [
-        "An award ceremony",
-        "A new air conditioner",
+        "An award ceremony for division heads",
+        "New air conditioners for every division",
         "Rules to save electricity in the office",
-        "The lunch break schedule"
+        "A change in the lunch break schedule"
       ],
       "correctChoiceIndex": 2,
       "explanation": "บันทึกทั้งฉบับพูดถึงมาตรการ**ประหยัดไฟฟ้า** ตรงกับหัวเรื่อง Subject จึงตอบ **Rules to save electricity in the office** · lunch break เป็นแค่รายละเอียดหนึ่ง",

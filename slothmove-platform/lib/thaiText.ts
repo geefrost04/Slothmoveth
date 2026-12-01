@@ -36,6 +36,11 @@ const THAI = /[ก-๎]/;
 // A glued compound makes the browser's Thai dictionary mis-split its neighbours ("สำนักงา|น"), so each one is
 // fenced with zero-width spaces. Pure string matching (no Intl.Segmenter) so server and browser render the same text.
 export function thaiWrap(text: string): string {
+  // "V-ing", "V-s" and endings such as "-ing" stay in one piece.
+  return wrapThai(text)?.replace(/(^|[^A-Za-z0-9])(V?)-(?=(?:ing|ed|s|es|er|est|ly)(?![A-Za-z]))/g, `$1$2-${WJ}`);
+}
+
+function wrapThai(text: string): string {
   if (!text || !/[฀-๿\d]/.test(text)) return text;
   const out = text.replace(/(\d)[ \t]+(?=[^\s·|/–—\-+=×÷<>(])/g, `$1${NBSP}`);
   if (out.includes(WJ) || !GLUED.some(([word]) => out.includes(word))) return out;

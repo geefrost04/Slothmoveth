@@ -14,6 +14,10 @@ export type LessonBlock =
   | { type: 'compare'; eyebrow?: string; title: string; intro?: string; left: { title: string; points: string[] }; right: { title: string; points: string[] }; verdict?: string }
   | { type: 'letter'; eyebrow?: string; title: string; intro?: string; noCrest?: boolean; lines: { pin: string; label: string; sample: string; rule: string; align?: 'left' | 'center' | 'right' | 'indent' }[] }
   | { type: 'callout'; tone: 'tip' | 'warn' | 'law'; title: string; body: string }
+  // English practice: a two-person dialogue with blanks, a document or article with questions, and one-sentence drills.
+  | { type: 'dialogue'; title: string; intro?: string; situation: string; lines: { who: string; text: string; th: string }[]; blanks: { choices: string[]; answer: number; why: string }[] }
+  | { type: 'passage'; title: string; intro?: string; kind: string; head?: { label: string; text: string }[]; lines: { en: string; th: string; newPara?: boolean }[]; sign?: string; questions: { q: string; th: string; choices: string[]; answer: number; why: string; skill: string }[] }
+  | { type: 'drill'; title: string; intro?: string; items: { tag: string; q: string; th: string; choices: string[]; answer: number; why: string }[] }
   | { type: 'diagram'; title: string; badge?: string; foot?: string; diagram: Diagram };
 
 // Optional explanation paragraphs shown under a block's heading (used by the reading layout, e.g. กทท.).

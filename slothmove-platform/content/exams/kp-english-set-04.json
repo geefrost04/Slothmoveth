@@ -1,0 +1,447 @@
+{
+  "examSet": {
+    "id": "kp-english-set-04",
+    "title": "ภาษาอังกฤษ ชุดที่ 4",
+    "description": "ภาษาอังกฤษ 25 ข้อ พร้อมเฉลยละเอียด สำหรับสอบ ก.พ. ภาค ก ระดับปริญญาตรี สัดส่วนข้อโดยประมาณ ก.พ. ไม่ได้ประกาศจำนวนข้อรายส่วน",
+    "accessType": "free",
+    "durationMinutes": 30,
+    "totalQuestions": 25,
+    "catalogOrder": 4
+  },
+  "qualityNotes": {
+    "generatedBy": "hand-written original",
+    "answerDistribution": [
+      6,
+      6,
+      7,
+      6
+    ]
+  },
+  "questions": [
+    {
+      "position": 1,
+      "category": "Conversation",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "Read the conversation at a hotel:\nClerk: Good evening. Welcome to the Fern Cove Hotel.\nGuest: Good evening. (1) ___ The name is Lena Fischer.\nClerk: Let me check. Yes, Ms. Fischer, (2) ___\nGuest: Actually, I'm leaving a day earlier, so I only need it for two nights now.\nClerk: No problem. I'll change that for you. (3) ___\nGuest: Here it is. My photo is on this page.\nClerk: Thank you. Your room is 614, on the sixth floor. The lift is on your left.\nGuest: (4) ___\nClerk: From 6:30 until 10:00 every morning.\nGuest: Great. One more thing. (5) ___\nClerk: Of course. What time would you like us to phone your room?\nGuest: At six, please. I have an early train to catch.\n\nChoose the best answer for blank (1).",
+      "choices": [
+        "I'd like to check out of my room, please.",
+        "I have a reservation from tonight.",
+        "I left my bag in my room.",
+        "I'm here to apply for a job."
+      ],
+      "correctChoiceIndex": 1,
+      "explanation": "แขกบอกว่าจองห้องไว้ตั้งแต่คืนนี้\nหลังจากนั้นบอกชื่อ และพนักงานตรวจแล้วพบการจอง จึงเป็นการ**เช็กอิน**\ncheck out = ออกจากโรงแรม แต่ต่อมาเพิ่งได้เลขห้อง · left my bag in my room ขัด เพราะยังไม่มีห้อง · apply for a job ไม่เข้ากับการจองห้อง",
+      "tip": "I have a reservation = จองไว้แล้ว",
+      "sourceRef": ""
+    },
+    {
+      "position": 2,
+      "category": "Conversation",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "hard",
+      "prompt": "Read the conversation at a hotel:\nClerk: Good evening. Welcome to the Fern Cove Hotel.\nGuest: Good evening. (1) ___ The name is Lena Fischer.\nClerk: Let me check. Yes, Ms. Fischer, (2) ___\nGuest: Actually, I'm leaving a day earlier, so I only need it for two nights now.\nClerk: No problem. I'll change that for you. (3) ___\nGuest: Here it is. My photo is on this page.\nClerk: Thank you. Your room is 614, on the sixth floor. The lift is on your left.\nGuest: (4) ___\nClerk: From 6:30 until 10:00 every morning.\nGuest: Great. One more thing. (5) ___\nClerk: Of course. What time would you like us to phone your room?\nGuest: At six, please. I have an early train to catch.\n\nChoose the best answer for blank (2).",
+      "choices": [
+        "you booked a single room for two nights.",
+        "you booked a single room for one night.",
+        "we cannot find a booking in your name.",
+        "you booked a single room for three nights."
+      ],
+      "correctChoiceIndex": 3,
+      "explanation": "พนักงานบอกว่าจองห้องเดี่ยวไว้สามคืน\nแขกบอกว่ากลับ**เร็วขึ้นหนึ่งวัน** เหลือสองคืน ของเดิมจึงเป็น 2 + 1 = **สามคืน**\ntwo nights ผิด เพราะถ้าจองสองคืนก็ไม่ต้องเปลี่ยน · one night ผิด เพราะกลับเร็วขึ้นแล้วจะเหลือสองคืนไม่ได้ · cannot find ขัดกับคำว่า Yes",
+      "tip": "Actually = ที่จริงแล้ว มักตามด้วยการแก้ข้อมูล",
+      "sourceRef": ""
+    },
+    {
+      "position": 3,
+      "category": "Conversation",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "Read the conversation at a hotel:\nClerk: Good evening. Welcome to the Fern Cove Hotel.\nGuest: Good evening. (1) ___ The name is Lena Fischer.\nClerk: Let me check. Yes, Ms. Fischer, (2) ___\nGuest: Actually, I'm leaving a day earlier, so I only need it for two nights now.\nClerk: No problem. I'll change that for you. (3) ___\nGuest: Here it is. My photo is on this page.\nClerk: Thank you. Your room is 614, on the sixth floor. The lift is on your left.\nGuest: (4) ___\nClerk: From 6:30 until 10:00 every morning.\nGuest: Great. One more thing. (5) ___\nClerk: Of course. What time would you like us to phone your room?\nGuest: At six, please. I have an early train to catch.\n\nChoose the best answer for blank (3).",
+      "choices": [
+        "May I see your passport, please?",
+        "May I have your phone number, please?",
+        "Would you like some help with your bag?",
+        "How would you like to pay for the room?"
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "พนักงานขอดูหนังสือเดินทาง\nแขกยื่นให้และบอกว่า My **photo** is on this page (รูปอยู่หน้านี้) จึงเป็นเล่มที่มีหน้าและรูป\nphone number ไม่มีหน้าและรูป · help with your bag ต้องตอบรับหรือปฏิเสธ · How would you like to pay ต้องตอบวิธีจ่าย",
+      "tip": "Here it is = นี่ค่ะ ใช้ตอนยื่นของ",
+      "sourceRef": ""
+    },
+    {
+      "position": 4,
+      "category": "Conversation",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Read the conversation at a hotel:\nClerk: Good evening. Welcome to the Fern Cove Hotel.\nGuest: Good evening. (1) ___ The name is Lena Fischer.\nClerk: Let me check. Yes, Ms. Fischer, (2) ___\nGuest: Actually, I'm leaving a day earlier, so I only need it for two nights now.\nClerk: No problem. I'll change that for you. (3) ___\nGuest: Here it is. My photo is on this page.\nClerk: Thank you. Your room is 614, on the sixth floor. The lift is on your left.\nGuest: (4) ___\nClerk: From 6:30 until 10:00 every morning.\nGuest: Great. One more thing. (5) ___\nClerk: Of course. What time would you like us to phone your room?\nGuest: At six, please. I have an early train to catch.\n\nChoose the best answer for blank (4).",
+      "choices": [
+        "Where do you serve breakfast?",
+        "How much does breakfast cost?",
+        "What time do you serve breakfast?",
+        "Is breakfast included in the price?"
+      ],
+      "correctChoiceIndex": 2,
+      "explanation": "แขกถามว่าอาหารเช้าเสิร์ฟกี่โมง\nคำตอบเป็น**ช่วงเวลา** From 6:30 until 10:00 จึงต้องถาม What time\nWhere ต้องตอบสถานที่ · How much ต้องตอบราคา · Is … included ต้องตอบ Yes หรือ No",
+      "tip": "ตอบเป็นเวลา → What time / When",
+      "sourceRef": ""
+    },
+    {
+      "position": 5,
+      "category": "Conversation",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "Read the conversation at a hotel:\nClerk: Good evening. Welcome to the Fern Cove Hotel.\nGuest: Good evening. (1) ___ The name is Lena Fischer.\nClerk: Let me check. Yes, Ms. Fischer, (2) ___\nGuest: Actually, I'm leaving a day earlier, so I only need it for two nights now.\nClerk: No problem. I'll change that for you. (3) ___\nGuest: Here it is. My photo is on this page.\nClerk: Thank you. Your room is 614, on the sixth floor. The lift is on your left.\nGuest: (4) ___\nClerk: From 6:30 until 10:00 every morning.\nGuest: Great. One more thing. (5) ___\nClerk: Of course. What time would you like us to phone your room?\nGuest: At six, please. I have an early train to catch.\n\nChoose the best answer for blank (5).",
+      "choices": [
+        "Could you give me a wake-up call tomorrow?",
+        "Could you get me a taxi right now?",
+        "Could I have an extra pillow tonight?",
+        "Could I change to a larger room?"
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "แขกขอให้โทรปลุกพรุ่งนี้\nพนักงานถามว่าจะให้**โทรเข้าห้องกี่โมง** และแขกตอบว่าหกโมง\na taxi right now ต้องการเดี๋ยวนี้ ไม่ต้องถามเวลาโทร · extra pillow และ a larger room ไม่เกี่ยวกับการโทรเข้าห้อง",
+      "tip": "wake-up call = โทรปลุก",
+      "sourceRef": ""
+    },
+    {
+      "position": 6,
+      "category": "Vocabulary",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "The rivers are dry and the crops are dying because of a long ___.",
+      "choices": [
+        "flood",
+        "storm",
+        "blizzard",
+        "drought"
+      ],
+      "correctChoiceIndex": 3,
+      "explanation": "แม่น้ำแห้งและพืชผลกำลังตายเพราะภัยแล้งยาวนาน\nrivers are dry (แม่น้ำแห้ง) ชี้ไปที่ **drought** (ภัยแล้ง)\nflood = น้ำท่วม และ storm = พายุ ทำให้น้ำมาก · blizzard = พายุหิมะ ไม่ทำให้แม่น้ำแห้ง",
+      "tip": "drought = ภัยแล้ง · flood = น้ำท่วม",
+      "sourceRef": ""
+    },
+    {
+      "position": 7,
+      "category": "Vocabulary",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "It is hard to ___ a promise when you have too much work.",
+      "choices": [
+        "stay",
+        "keep",
+        "do",
+        "pay"
+      ],
+      "correctChoiceIndex": 1,
+      "explanation": "เป็นเรื่องยากที่จะรักษาสัญญาเมื่อมีงานมากเกินไป\nคำที่ใช้คู่กันคือ **keep a promise** (รักษาสัญญา)\nstay = อยู่ ไม่มีกรรมแบบนี้ · do ใช้กับ do homework · pay ใช้กับ pay a bill, pay attention",
+      "tip": "keep a promise = รักษาสัญญา",
+      "sourceRef": ""
+    },
+    {
+      "position": 8,
+      "category": "Vocabulary",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "\"Drivers must comply with the rules of the car park.\"\nThe phrase \"comply with\" is closest in meaning to ___.",
+      "choices": [
+        "discuss",
+        "break",
+        "follow",
+        "write"
+      ],
+      "correctChoiceIndex": 2,
+      "explanation": "ผู้ขับรถต้องปฏิบัติตามกฎของลานจอดรถ\ncomply with = ปฏิบัติตาม ตรงกับ **follow** (ทำตาม)\nbreak = ฝ่าฝืน ความหมายตรงข้าม · discuss = อภิปราย · write = เขียน ไม่ใช่หน้าที่ของคนขับรถ",
+      "tip": "comply with = obey = follow",
+      "sourceRef": ""
+    },
+    {
+      "position": 9,
+      "category": "Vocabulary",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "The first plan was too complicated, but the new one is ___.",
+      "choices": [
+        "confusing",
+        "straightforward",
+        "costly",
+        "difficult"
+      ],
+      "correctChoiceIndex": 1,
+      "explanation": "แผนแรกซับซ้อนเกินไป แต่แผนใหม่เข้าใจง่าย\nbut บอก**ความตรงข้าม** กับ complicated (ซับซ้อน) จึงตอบ **straightforward** (ง่าย ตรงไปตรงมา)\nconfusing = ชวนสับสน และ difficult = ยาก ไปทางเดียวกับซับซ้อน · costly = แพง ไม่ใช่คำตรงข้าม (ลงท้าย -ly แต่เป็นคุณศัพท์)",
+      "tip": "but → หาคำตรงข้ามของคำก่อนหน้า",
+      "sourceRef": ""
+    },
+    {
+      "position": 10,
+      "category": "Vocabulary",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Ms. Holt hired eight new ___ last year, and she pays them every Friday.",
+      "choices": [
+        "employees",
+        "employers",
+        "employment",
+        "employ"
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "ปีที่แล้วคุณโฮลต์จ้างลูกจ้างใหม่แปดคน และจ่ายค่าจ้างทุกวันศุกร์\nคนที่**ถูกจ้าง**ลงท้าย -ee จึงตอบ **employees**\nemployers ลงท้าย -er = ผู้จ้าง แต่ผู้จ้างคือคุณโฮลต์ · employment = การจ้างงาน ไม่ใช่คน · employ เป็นกริยา ตามหลัง eight new ไม่ได้",
+      "tip": "-er = ผู้ทำ · -ee = ผู้ถูกกระทำหรือผู้รับ",
+      "sourceRef": ""
+    },
+    {
+      "position": 11,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "hard",
+      "prompt": "The sound was so poor that I could not hear ___ the speaker said.",
+      "choices": [
+        "that",
+        "who",
+        "what",
+        "whose"
+      ],
+      "correctChoiceIndex": 2,
+      "explanation": "เสียงแย่จนฉันไม่ได้ยินสิ่งที่ผู้พูดพูด\nหน้าช่องไม่มีนามให้ขยาย และ said **ขาดกรรม** จึงใช้ **what** (= the thing that สิ่งที่)\nthat นำอนุประโยคที่ครบแล้ว แต่ the speaker said ยังขาดกรรม · who ใช้กับคน แต่สิ่งที่พูดไม่ใช่คน · whose ต้องบอกเจ้าของและตามด้วยนามเปล่า",
+      "tip": "ไม่มีนามข้างหน้า + ประโยคขาดกรรม → what",
+      "sourceRef": ""
+    },
+    {
+      "position": 12,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "The winners will ___ by a team of three judges tomorrow.",
+      "choices": [
+        "choose",
+        "be choosing",
+        "chosen",
+        "be chosen"
+      ],
+      "correctChoiceIndex": 3,
+      "explanation": "ผู้ชนะจะถูกคัดเลือกโดยกรรมการสามคนพรุ่งนี้\nby a team of three judges บอกผู้ทำ ผู้ชนะเป็นฝ่ายถูกเลือก จึงใช้ passive หลัง will เป็น **be + V3**\nchoose และ be choosing เป็น active และยังขาดกรรม (เลือกใคร) · chosen เป็น V3 ใช้หลัง will ทันทีไม่ได้ ต้องมี be",
+      "tip": "will / can / must + be + V3",
+      "sourceRef": ""
+    },
+    {
+      "position": 13,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "The bridge carries cars ___ the river to the other side of town.",
+      "choices": [
+        "between",
+        "during",
+        "across",
+        "among"
+      ],
+      "correctChoiceIndex": 2,
+      "explanation": "สะพานนี้พารถข้ามแม่น้ำไปอีกฝั่งของเมือง\nเคลื่อนที่**จากฝั่งหนึ่งไปอีกฝั่ง**ใช้ **across**\nbetween = ระหว่างสองสิ่ง แต่มี the river สิ่งเดียว · during = ในช่วงเวลา · among = ท่ามกลางหลายสิ่ง",
+      "tip": "across the river = ข้ามแม่น้ำ",
+      "sourceRef": ""
+    },
+    {
+      "position": 14,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "If the supplier ___ late again, we will look for a new one.",
+      "choices": [
+        "delivers",
+        "will deliver",
+        "delivered",
+        "would deliver"
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "ถ้าผู้ขายส่งของช้าอีก เราจะหาเจ้าใหม่\nเรื่องที่เป็นไปได้ในอนาคต ใช้ If + **Present Simple**, will + V1 และ the supplier เป็นเอกพจน์ จึงตอบ **delivers**\nwill deliver ไม่ใช้หลัง if ที่เป็นเงื่อนไขธรรมดา · delivered และ would deliver ไม่เข้าคู่กับ will look",
+      "tip": "If + V1, will + V1",
+      "sourceRef": ""
+    },
+    {
+      "position": 15,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Please lift the glass boxes ___ so that nothing breaks.",
+      "choices": [
+        "careful",
+        "carefully",
+        "care",
+        "caring"
+      ],
+      "correctChoiceIndex": 1,
+      "explanation": "กรุณายกกล่องแก้วอย่างระมัดระวังเพื่อไม่ให้อะไรแตก\nต้องการคำขยายกริยา lift (ยกอย่างไร) จึงใช้กริยาวิเศษณ์ **carefully**\ncareful เป็นคุณศัพท์ ขยายกริยา lift ไม่ได้ · care เป็นนามหรือกริยา วางตรงนี้ไม่ได้ · caring เป็นคุณศัพท์ แปลว่าเอาใจใส่ ไม่บอกวิธียก",
+      "tip": "ขยายกริยา → กริยาวิเศษณ์ (แต่ -ly ไม่ใช่กริยาวิเศษณ์ทุกคำ)",
+      "sourceRef": ""
+    },
+    {
+      "position": 16,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "Read the letter:\n“24 March\nDear Mr. Abbott,\nThank you for your letter of 18 March about the desk lamp you ordered from our shop. We are very sorry that it arrived with a cracked base. We have checked our records, and it seems that the parcel was not packed properly at our warehouse.\nWe sent you a new lamp yesterday, and it should reach you within four working days. There is no need to return the damaged one. To make up for the trouble, we have enclosed a voucher for 20 percent off your next order. It can be used at any of our branches until 31 December.\nYours sincerely,\nHelen Drew\nCustomer Service Manager, Lumen House”\n\nWhy did Ms. Drew write this letter?",
+      "choices": [
+        "To complain about a broken lamp",
+        "To advertise a new type of lamp",
+        "To ask a customer for a payment",
+        "To reply to a customer's complaint"
+      ],
+      "correctChoiceIndex": 3,
+      "explanation": "ถามเหตุผลที่คุณดรูว์เขียนจดหมาย (ข้อมูลสมมติ)\nจดหมายขอบคุณที่เขียนมา ขอโทษ และส่งโคมใหม่ให้ จึงเป็นการ**ตอบเรื่องร้องเรียน**\nTo complain เป็นสิ่งที่ลูกค้าทำ ไม่ใช่คุณดรูว์ · advertise ผิด ไม่ได้ขายโคมรุ่นใหม่ · ask for a payment ไม่มีการทวงเงิน",
+      "tip": "ดูว่าใครเขียนถึงใคร แล้วค่อยเลือกจุดประสงค์",
+      "sourceRef": ""
+    },
+    {
+      "position": 17,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Read the letter:\n“24 March\nDear Mr. Abbott,\nThank you for your letter of 18 March about the desk lamp you ordered from our shop. We are very sorry that it arrived with a cracked base. We have checked our records, and it seems that the parcel was not packed properly at our warehouse.\nWe sent you a new lamp yesterday, and it should reach you within four working days. There is no need to return the damaged one. To make up for the trouble, we have enclosed a voucher for 20 percent off your next order. It can be used at any of our branches until 31 December.\nYours sincerely,\nHelen Drew\nCustomer Service Manager, Lumen House”\n\nWhat probably caused the damage to the lamp?",
+      "choices": [
+        "Careless use by Mr. Abbott",
+        "Poor packing at the warehouse",
+        "An accident with the delivery van",
+        "A fault in the design of the base"
+      ],
+      "correctChoiceIndex": 1,
+      "explanation": "ถามสาเหตุที่โคมเสียหาย\nจดหมายบอก the parcel was **not packed properly at our warehouse** (ห่อไม่ดีที่คลังสินค้า)\nการใช้ของลูกค้า อุบัติเหตุรถส่งของ และการออกแบบฐาน ไม่มีในจดหมาย",
+      "tip": "cause → หา because, so, it seems that",
+      "sourceRef": ""
+    },
+    {
+      "position": 18,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Read the letter:\n“24 March\nDear Mr. Abbott,\nThank you for your letter of 18 March about the desk lamp you ordered from our shop. We are very sorry that it arrived with a cracked base. We have checked our records, and it seems that the parcel was not packed properly at our warehouse.\nWe sent you a new lamp yesterday, and it should reach you within four working days. There is no need to return the damaged one. To make up for the trouble, we have enclosed a voucher for 20 percent off your next order. It can be used at any of our branches until 31 December.\nYours sincerely,\nHelen Drew\nCustomer Service Manager, Lumen House”\n\nWhat does \"It\" in the last sentence refer to?",
+      "choices": [
+        "The new lamp",
+        "The damaged lamp",
+        "The voucher",
+        "The parcel"
+      ],
+      "correctChoiceIndex": 2,
+      "explanation": "It can be used at any of our branches = ใช้ได้ที่ทุกสาขา\nประโยคก่อนหน้าพูดถึง **a voucher** (คูปองส่วนลด) ซึ่งใช้ที่สาขาและมีวันหมดอายุได้\nnew lamp, damaged lamp และ parcel ไม่ใช่ของที่ใช้ได้ที่สาขาจนถึง 31 ธันวาคม",
+      "tip": "it → แทนนามกลับแล้วอ่านทั้งประโยค",
+      "sourceRef": ""
+    },
+    {
+      "position": 19,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Read the letter:\n“24 March\nDear Mr. Abbott,\nThank you for your letter of 18 March about the desk lamp you ordered from our shop. We are very sorry that it arrived with a cracked base. We have checked our records, and it seems that the parcel was not packed properly at our warehouse.\nWe sent you a new lamp yesterday, and it should reach you within four working days. There is no need to return the damaged one. To make up for the trouble, we have enclosed a voucher for 20 percent off your next order. It can be used at any of our branches until 31 December.\nYours sincerely,\nHelen Drew\nCustomer Service Manager, Lumen House”\n\nOn what date was the new lamp sent?",
+      "choices": [
+        "23 March",
+        "18 March",
+        "24 March",
+        "31 December"
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "ถามวันที่ส่งโคมใหม่\nจดหมายลงวันที่ 24 มีนาคม และบอกว่าส่ง **yesterday** (เมื่อวาน) จึงเป็น **23 มีนาคม**\n18 March คือวันที่ในจดหมายของลูกค้า · 24 March คือวันเขียนจดหมายนี้ · 31 December คือวันสุดท้ายที่ใช้คูปองได้",
+      "tip": "yesterday → เทียบกับวันที่บนหัวจดหมาย",
+      "sourceRef": ""
+    },
+    {
+      "position": 20,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Read the letter:\n“24 March\nDear Mr. Abbott,\nThank you for your letter of 18 March about the desk lamp you ordered from our shop. We are very sorry that it arrived with a cracked base. We have checked our records, and it seems that the parcel was not packed properly at our warehouse.\nWe sent you a new lamp yesterday, and it should reach you within four working days. There is no need to return the damaged one. To make up for the trouble, we have enclosed a voucher for 20 percent off your next order. It can be used at any of our branches until 31 December.\nYours sincerely,\nHelen Drew\nCustomer Service Manager, Lumen House”\n\nWhat is true about the damaged lamp?",
+      "choices": [
+        "Mr. Abbott must exchange it at a branch.",
+        "Mr. Abbott has four days to return it.",
+        "Mr. Abbott will have to pay for it again.",
+        "Mr. Abbott does not have to send it back."
+      ],
+      "correctChoiceIndex": 3,
+      "explanation": "ถามข้อที่จริงเกี่ยวกับโคมที่เสียหาย\nThere is **no need to return** the damaged one = ไม่ต้องส่งคืน\nexchange at a branch ผิด สาขากล่าวถึงเรื่องคูปอง · four days คือเวลาที่ของใหม่จะถึง · pay again ไม่มีในจดหมาย",
+      "tip": "no need to = ไม่จำเป็นต้อง",
+      "sourceRef": ""
+    },
+    {
+      "position": 21,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Read the news item:\n“LAKE ORIN, Monday. A clinic on a boat began serving villages around Lake Orin this week. The boat, called the Heron, carries one doctor, two nurses and a dentist. It will stop at eleven villages every month, staying one day at each of them.\nUntil now, most villagers had to travel three hours by road to the nearest hospital in Tarn City. Many of them put off going until their illness became serious. 'People wait because the trip costs more than a day's pay,' said Dr. Ivo Lang, who leads the medical team. 'If we come to them, we can find problems early.'\nBasic care on the boat is free. Patients who need surgery will be sent to the hospital, and the project will pay for their transport. The Heron was once a ferry. It was bought and repaired with money given by a local fishing company, while the provincial government will pay the staff.\nNot every village will benefit at once. The water near three northern villages is too shallow for the boat, so nurses will visit them by motorcycle twice a month until a smaller boat is ready next year.”\n\nWhat is the news item mainly about?",
+      "choices": [
+        "A boat that brings medical care to villages",
+        "A new hospital that is opening in Tarn City",
+        "A ferry service for patients in Tarn City",
+        "A plan to train local villagers as nurses"
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "ถามใจความสำคัญของข่าว (ข้อมูลสมมติ)\nทั้งข่าวเล่าเรื่อง **A clinic on a boat** ที่ไปรักษาตามหมู่บ้านรอบทะเลสาบ\nโรงพยาบาลใน Tarn City มีอยู่แล้ว ไม่ได้เปิดใหม่ · เรือเคยเป็นเรือข้ามฟาก แต่ตอนนี้เป็นคลินิก · ไม่มีการฝึกชาวบ้านเป็นพยาบาล",
+      "tip": "ข่าว → ประโยคแรกมักสรุปทั้งเรื่อง แล้วตรวจกับย่อหน้าอื่น",
+      "sourceRef": ""
+    },
+    {
+      "position": 22,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "Read the news item:\n“LAKE ORIN, Monday. A clinic on a boat began serving villages around Lake Orin this week. The boat, called the Heron, carries one doctor, two nurses and a dentist. It will stop at eleven villages every month, staying one day at each of them.\nUntil now, most villagers had to travel three hours by road to the nearest hospital in Tarn City. Many of them put off going until their illness became serious. 'People wait because the trip costs more than a day's pay,' said Dr. Ivo Lang, who leads the medical team. 'If we come to them, we can find problems early.'\nBasic care on the boat is free. Patients who need surgery will be sent to the hospital, and the project will pay for their transport. The Heron was once a ferry. It was bought and repaired with money given by a local fishing company, while the provincial government will pay the staff.\nNot every village will benefit at once. The water near three northern villages is too shallow for the boat, so nurses will visit them by motorcycle twice a month until a smaller boat is ready next year.”\n\nWho paid for buying and repairing the Heron?",
+      "choices": [
+        "The provincial government",
+        "A local fishing company",
+        "The hospital in Tarn City",
+        "The people in the villages"
+      ],
+      "correctChoiceIndex": 1,
+      "explanation": "ถามว่าใครออกเงินซื้อและซ่อมเรือ\nข่าวบอก bought and repaired with money given by **a local fishing company**\nprovincial government จ่ายค่าจ้างบุคลากร · โรงพยาบาลรับผู้ป่วยผ่าตัดเท่านั้น · ชาวบ้านไม่ต้องจ่ายค่ารักษาพื้นฐาน",
+      "tip": "Who paid → หา money / given by",
+      "sourceRef": ""
+    },
+    {
+      "position": 23,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Read the news item:\n“LAKE ORIN, Monday. A clinic on a boat began serving villages around Lake Orin this week. The boat, called the Heron, carries one doctor, two nurses and a dentist. It will stop at eleven villages every month, staying one day at each of them.\nUntil now, most villagers had to travel three hours by road to the nearest hospital in Tarn City. Many of them put off going until their illness became serious. 'People wait because the trip costs more than a day's pay,' said Dr. Ivo Lang, who leads the medical team. 'If we come to them, we can find problems early.'\nBasic care on the boat is free. Patients who need surgery will be sent to the hospital, and the project will pay for their transport. The Heron was once a ferry. It was bought and repaired with money given by a local fishing company, while the provincial government will pay the staff.\nNot every village will benefit at once. The water near three northern villages is too shallow for the boat, so nurses will visit them by motorcycle twice a month until a smaller boat is ready next year.”\n\nThe word \"them\" in \"nurses will visit them\" refers to ___.",
+      "choices": [
+        "the eleven villages on the route",
+        "the doctor and the dentist",
+        "the three northern villages",
+        "the patients in Tarn City"
+      ],
+      "correctChoiceIndex": 2,
+      "explanation": "nurses will visit them by motorcycle = พยาบาลจะขี่มอเตอร์ไซค์ไปหา them\nต้นประโยคเดียวกันพูดถึง **three northern villages** ที่น้ำตื้นเกินไปสำหรับเรือ\nสิบเอ็ดหมู่บ้านเรือจอดได้ · หมอและทันตแพทย์อยู่บนเรือ · ผู้ป่วยใน Tarn City ไม่ได้อยู่ในย่อหน้านี้",
+      "tip": "them → อ่านต้นประโยคเดียวกันก่อน",
+      "sourceRef": ""
+    },
+    {
+      "position": 24,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Read the news item:\n“LAKE ORIN, Monday. A clinic on a boat began serving villages around Lake Orin this week. The boat, called the Heron, carries one doctor, two nurses and a dentist. It will stop at eleven villages every month, staying one day at each of them.\nUntil now, most villagers had to travel three hours by road to the nearest hospital in Tarn City. Many of them put off going until their illness became serious. 'People wait because the trip costs more than a day's pay,' said Dr. Ivo Lang, who leads the medical team. 'If we come to them, we can find problems early.'\nBasic care on the boat is free. Patients who need surgery will be sent to the hospital, and the project will pay for their transport. The Heron was once a ferry. It was bought and repaired with money given by a local fishing company, while the provincial government will pay the staff.\nNot every village will benefit at once. The water near three northern villages is too shallow for the boat, so nurses will visit them by motorcycle twice a month until a smaller boat is ready next year.”\n\nThe phrase \"put off\" in paragraph 2 is closest in meaning to ___.",
+      "choices": [
+        "enjoyed",
+        "planned",
+        "finished",
+        "delayed"
+      ],
+      "correctChoiceIndex": 3,
+      "explanation": "Many of them put off going until their illness became serious = หลายคนผัดการไปจนป่วยหนัก\nประโยคถัดไปบอกว่า People **wait** (คนรอ) จึงตรงกับ **delayed** (เลื่อน ผัดไว้)\nenjoyed = สนุก ไม่เข้ากับป่วย · planned = วางแผน และ finished = ทำเสร็จ ไม่ตรงกับการรอจนป่วยหนัก",
+      "tip": "put off = delay = เลื่อนออกไป",
+      "sourceRef": ""
+    },
+    {
+      "position": 25,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "hard",
+      "prompt": "Read the news item:\n“LAKE ORIN, Monday. A clinic on a boat began serving villages around Lake Orin this week. The boat, called the Heron, carries one doctor, two nurses and a dentist. It will stop at eleven villages every month, staying one day at each of them.\nUntil now, most villagers had to travel three hours by road to the nearest hospital in Tarn City. Many of them put off going until their illness became serious. 'People wait because the trip costs more than a day's pay,' said Dr. Ivo Lang, who leads the medical team. 'If we come to them, we can find problems early.'\nBasic care on the boat is free. Patients who need surgery will be sent to the hospital, and the project will pay for their transport. The Heron was once a ferry. It was bought and repaired with money given by a local fishing company, while the provincial government will pay the staff.\nNot every village will benefit at once. The water near three northern villages is too shallow for the boat, so nurses will visit them by motorcycle twice a month until a smaller boat is ready next year.”\n\nWhich statement is NOT true?",
+      "choices": [
+        "The Heron was used as a ferry in the past.",
+        "The boat spends one day at each village it visits.",
+        "Surgery patients must pay for the trip to hospital.",
+        "Some villages will be visited by motorcycle."
+      ],
+      "correctChoiceIndex": 2,
+      "explanation": "ถามข้อที่ไม่จริง\nข่าวบอกว่า the **project will pay** for their transport ผู้ป่วยผ่าตัดจึงไม่ต้องจ่ายค่าเดินทาง\nonce a ferry = เคยเป็นเรือข้ามฟาก จริง · staying one day at each จริง · หมู่บ้านทางเหนือมีพยาบาลไปด้วยมอเตอร์ไซค์ จริง",
+      "tip": "NOT true → ตัดข้อที่มีหลักฐานออกก่อน",
+      "sourceRef": ""
+    }
+  ]
+}

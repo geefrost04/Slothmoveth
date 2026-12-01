@@ -1,0 +1,447 @@
+{
+  "examSet": {
+    "id": "kp-english-set-06",
+    "title": "ภาษาอังกฤษ ชุดที่ 6",
+    "description": "ภาษาอังกฤษ 25 ข้อ พร้อมเฉลยละเอียด สำหรับสอบ ก.พ. ภาค ก ระดับปริญญาตรี สัดส่วนข้อโดยประมาณ ก.พ. ไม่ได้ประกาศจำนวนข้อรายส่วน",
+    "accessType": "free",
+    "durationMinutes": 30,
+    "totalQuestions": 25,
+    "catalogOrder": 6
+  },
+  "qualityNotes": {
+    "generatedBy": "hand-written original",
+    "answerDistribution": [
+      6,
+      6,
+      6,
+      7
+    ]
+  },
+  "questions": [
+    {
+      "position": 1,
+      "category": "Conversation",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Read the conversation at a job interview:\nInterviewer: Good afternoon, Ms. Rivera. Please have a seat.\nMs. Rivera: Thank you.\nInterviewer: I see that you are working at Brightwater Books. (1) ___\nMs. Rivera: For nearly four years. I joined soon after I graduated.\nInterviewer: And what do you do there?\nMs. Rivera: (2) ___ I also train new staff twice a year.\nInterviewer: That experience would be useful to us. (3) ___\nMs. Rivera: Because I'd like to work for a larger company where I can learn more.\nInterviewer: I understand. This position sometimes requires work on Saturdays. (4) ___\nMs. Rivera: Not at all. I already work on some weekends, and I'm used to it.\nInterviewer: Good. Now, do you have any questions for me?\nMs. Rivera: Yes. If I get the job, (5) ___\nInterviewer: On the first of next month.\nMs. Rivera: Thank you. That suits me well.\n\nChoose the best answer for blank (1).",
+      "choices": [
+        "When did you begin to work there?",
+        "How often do you work there?",
+        "Why did you choose to work there?",
+        "How long have you worked there?"
+      ],
+      "correctChoiceIndex": 3,
+      "explanation": "ถามว่าทำงานที่นั่นมานานเท่าไร\nคำตอบ **For nearly four years** เป็นระยะเวลา และยังทำอยู่ จึงใช้ How long + have + V3\nWhen ต้องตอบจุดเวลา เช่น four years ago · How often ต้องตอบความถี่ · Why ต้องตอบเหตุผล",
+      "tip": "For + ช่วงเวลา → How long",
+      "sourceRef": ""
+    },
+    {
+      "position": 2,
+      "category": "Conversation",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "Read the conversation at a job interview:\nInterviewer: Good afternoon, Ms. Rivera. Please have a seat.\nMs. Rivera: Thank you.\nInterviewer: I see that you are working at Brightwater Books. (1) ___\nMs. Rivera: For nearly four years. I joined soon after I graduated.\nInterviewer: And what do you do there?\nMs. Rivera: (2) ___ I also train new staff twice a year.\nInterviewer: That experience would be useful to us. (3) ___\nMs. Rivera: Because I'd like to work for a larger company where I can learn more.\nInterviewer: I understand. This position sometimes requires work on Saturdays. (4) ___\nMs. Rivera: Not at all. I already work on some weekends, and I'm used to it.\nInterviewer: Good. Now, do you have any questions for me?\nMs. Rivera: Yes. If I get the job, (5) ___\nInterviewer: On the first of next month.\nMs. Rivera: Thank you. That suits me well.\n\nChoose the best answer for blank (2).",
+      "choices": [
+        "I'm doing very well there, thank you.",
+        "I answer customers' emails and phone calls.",
+        "I was a student of business then.",
+        "I usually go there by train."
+      ],
+      "correctChoiceIndex": 1,
+      "explanation": "ถามว่าทำหน้าที่อะไรที่นั่น ตอบว่าตอบอีเมลและโทรศัพท์ของลูกค้า\nWhat do you do = ถาม**หน้าที่งาน** และประโยคต่อไป I **also** train บอกว่าช่องต้องเป็นหน้าที่อย่างหนึ่ง\ndoing very well ตอบ How are you doing · was a student then เป็นอดีต ไม่ใช่งานปัจจุบัน · by train ตอบ How do you get there",
+      "tip": "What do you do? = ทำงานอะไร",
+      "sourceRef": ""
+    },
+    {
+      "position": 3,
+      "category": "Conversation",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "Read the conversation at a job interview:\nInterviewer: Good afternoon, Ms. Rivera. Please have a seat.\nMs. Rivera: Thank you.\nInterviewer: I see that you are working at Brightwater Books. (1) ___\nMs. Rivera: For nearly four years. I joined soon after I graduated.\nInterviewer: And what do you do there?\nMs. Rivera: (2) ___ I also train new staff twice a year.\nInterviewer: That experience would be useful to us. (3) ___\nMs. Rivera: Because I'd like to work for a larger company where I can learn more.\nInterviewer: I understand. This position sometimes requires work on Saturdays. (4) ___\nMs. Rivera: Not at all. I already work on some weekends, and I'm used to it.\nInterviewer: Good. Now, do you have any questions for me?\nMs. Rivera: Yes. If I get the job, (5) ___\nInterviewer: On the first of next month.\nMs. Rivera: Thank you. That suits me well.\n\nChoose the best answer for blank (3).",
+      "choices": [
+        "When could you leave your present job?",
+        "Why did you decide to study business?",
+        "Why do you want to leave your present job?",
+        "What do you enjoy about your present job?"
+      ],
+      "correctChoiceIndex": 2,
+      "explanation": "ถามว่าทำไมอยากออกจากงานปัจจุบัน\nคำตอบขึ้นต้น **Because** และพูดถึงการอยากไปบริษัทที่ใหญ่กว่า จึงถามเหตุผลที่จะออก\nWhen ต้องตอบเวลา · Why … study business ต้องตอบเรื่องการเรียน · What do you enjoy ต้องตอบสิ่งที่ชอบ ไม่ใช่เหตุผลที่อยากย้าย",
+      "tip": "Because → Why แล้วดูเนื้อเรื่องต่อ",
+      "sourceRef": ""
+    },
+    {
+      "position": 4,
+      "category": "Conversation",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "hard",
+      "prompt": "Read the conversation at a job interview:\nInterviewer: Good afternoon, Ms. Rivera. Please have a seat.\nMs. Rivera: Thank you.\nInterviewer: I see that you are working at Brightwater Books. (1) ___\nMs. Rivera: For nearly four years. I joined soon after I graduated.\nInterviewer: And what do you do there?\nMs. Rivera: (2) ___ I also train new staff twice a year.\nInterviewer: That experience would be useful to us. (3) ___\nMs. Rivera: Because I'd like to work for a larger company where I can learn more.\nInterviewer: I understand. This position sometimes requires work on Saturdays. (4) ___\nMs. Rivera: Not at all. I already work on some weekends, and I'm used to it.\nInterviewer: Good. Now, do you have any questions for me?\nMs. Rivera: Yes. If I get the job, (5) ___\nInterviewer: On the first of next month.\nMs. Rivera: Thank you. That suits me well.\n\nChoose the best answer for blank (4).",
+      "choices": [
+        "Would that be a problem for you?",
+        "Would that be all right with you?",
+        "Could you manage to do that?",
+        "Would you be happy to do that?"
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "ถามว่าการทำงานวันเสาร์จะเป็นปัญหาไหม ตอบ Not at all (ไม่เลย)\nหลังจากนั้นบอกว่าทำวันหยุดอยู่แล้วและชิน แปลว่าทำได้ คำถามจึงต้องทำให้ **Not at all = ไม่เป็นปัญหา**\nall right with you, manage to do และ happy to do ถ้าตอบ Not at all จะแปลว่าไม่โอเค ทำไม่ไหว หรือไม่ยินดี ขัดกับ I'm used to it",
+      "tip": "problem / mind → Not at all แปลว่าทำได้",
+      "sourceRef": ""
+    },
+    {
+      "position": 5,
+      "category": "Conversation",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "Read the conversation at a job interview:\nInterviewer: Good afternoon, Ms. Rivera. Please have a seat.\nMs. Rivera: Thank you.\nInterviewer: I see that you are working at Brightwater Books. (1) ___\nMs. Rivera: For nearly four years. I joined soon after I graduated.\nInterviewer: And what do you do there?\nMs. Rivera: (2) ___ I also train new staff twice a year.\nInterviewer: That experience would be useful to us. (3) ___\nMs. Rivera: Because I'd like to work for a larger company where I can learn more.\nInterviewer: I understand. This position sometimes requires work on Saturdays. (4) ___\nMs. Rivera: Not at all. I already work on some weekends, and I'm used to it.\nInterviewer: Good. Now, do you have any questions for me?\nMs. Rivera: Yes. If I get the job, (5) ___\nInterviewer: On the first of next month.\nMs. Rivera: Thank you. That suits me well.\n\nChoose the best answer for blank (5).",
+      "choices": [
+        "where would I work?",
+        "when would I finish?",
+        "when would I start?",
+        "how would I be paid?"
+      ],
+      "correctChoiceIndex": 2,
+      "explanation": "ถามว่าถ้าได้งานจะเริ่มเมื่อไร\nคำตอบ On the first of next month เป็น**วันที่** และผู้สมัครบอกว่าสะดวก จึงถามวันเริ่มงาน\nwhere ต้องตอบสถานที่ · when would I finish ผิด เพราะยังไม่เริ่มงาน จะจบวันที่ 1 เดือนหน้าไม่เข้าเรื่อง · how ต้องตอบวิธีจ่าย",
+      "tip": "ตอบเป็นวันที่ → When",
+      "sourceRef": ""
+    },
+    {
+      "position": 6,
+      "category": "Vocabulary",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "After days of heavy rain, a ___ buried part of the mountain road under mud and rocks.",
+      "choices": [
+        "landslide",
+        "wildfire",
+        "heat wave",
+        "drought"
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "หลังฝนตกหนักหลายวัน ดินถล่มทับถนนบนเขาบางส่วนด้วยโคลนและหิน\nmud and rocks (โคลนและหิน) ทับถนน จึงตอบ **landslide** (ดินถล่ม)\nwildfire = ไฟป่า · heat wave = คลื่นความร้อน · drought = ภัยแล้ง ทั้งหมดไม่ทำให้โคลนทับถนน",
+      "tip": "land + slide (ไถล) = ดินถล่ม",
+      "sourceRef": ""
+    },
+    {
+      "position": 7,
+      "category": "Vocabulary",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "The new parking fees will ___ into effect on 1 June.",
+      "choices": [
+        "make",
+        "give",
+        "hold",
+        "come"
+      ],
+      "correctChoiceIndex": 3,
+      "explanation": "ค่าจอดรถใหม่จะมีผลบังคับใช้วันที่ 1 มิถุนายน\nสำนวน **come into effect** = เริ่มมีผลบังคับใช้\nmake, give และ hold ไม่ใช้กับ into effect",
+      "tip": "come into effect = มีผลบังคับใช้",
+      "sourceRef": ""
+    },
+    {
+      "position": 8,
+      "category": "Vocabulary",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "\"You must sign the form to confirm your booking.\"\nThe word \"confirm\" is closest in meaning to ___.",
+      "choices": [
+        "call off",
+        "make certain",
+        "put back",
+        "pay for"
+      ],
+      "correctChoiceIndex": 1,
+      "explanation": "คุณต้องลงชื่อในแบบฟอร์มเพื่อยืนยันการจอง\n**confirm** = ยืนยัน คือทำให้แน่นอน ตรงกับ **make certain**\ncall off = ยกเลิก ตรงข้ามกัน · put back = เลื่อนออกไป · pay for = จ่ายเงิน การลงชื่อไม่ใช่การจ่าย",
+      "tip": "confirm = ยืนยัน · call off = ยกเลิก",
+      "sourceRef": ""
+    },
+    {
+      "position": 9,
+      "category": "Vocabulary",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "The workshop is optional for managers, but it is ___ for new staff.",
+      "choices": [
+        "voluntary",
+        "compulsory",
+        "unnecessary",
+        "useless"
+      ],
+      "correctChoiceIndex": 1,
+      "explanation": "การอบรมนี้ผู้จัดการเลือกเข้าหรือไม่ก็ได้ แต่บังคับสำหรับพนักงานใหม่\nbut บอก**ความตรงข้าม** กับ optional (เลือกได้) จึงตอบ **compulsory** (บังคับ)\nvoluntary = สมัครใจ ความหมายเดียวกับ optional · unnecessary = ไม่จำเป็น · useless = ไร้ประโยชน์ ไม่ใช่คำตรงข้ามของเลือกได้",
+      "tip": "optional ↔ compulsory",
+      "sourceRef": ""
+    },
+    {
+      "position": 10,
+      "category": "Vocabulary",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "The old map was ___ because most of the streets had been renamed.",
+      "choices": [
+        "useful",
+        "careless",
+        "careful",
+        "useless"
+      ],
+      "correctChoiceIndex": 3,
+      "explanation": "แผนที่เก่าใช้ประโยชน์ไม่ได้ เพราะถนนส่วนใหญ่เปลี่ยนชื่อแล้ว\n-less = **ไม่มี** use + less = **useless** (ไร้ประโยชน์)\nuseful ลงท้าย -ful = มีประโยชน์ ตรงข้ามกัน · careless = สะเพร่า และ careful = ระวัง ใช้กับคนหรือการกระทำ ไม่ใช่เหตุจากชื่อถนน",
+      "tip": "-less = ไม่มี · -ful = เต็มไปด้วย",
+      "sourceRef": ""
+    },
+    {
+      "position": 11,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "hard",
+      "prompt": "Kellmouth is a small town ___ attracts many visitors in summer.",
+      "choices": [
+        "which",
+        "where",
+        "who",
+        "when"
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "เคลเมาท์เป็นเมืองเล็กที่ดึงดูดผู้มาเยือนมากในหน้าร้อน\nหลังช่องเป็นกริยา attracts แปลว่า**ขาดประธาน** และ a small town เป็นสิ่ง จึงใช้ **which**\nwhere ใช้เมื่อประโยคข้างหลังครบแล้ว แม้ข้างหน้าจะเป็นสถานที่ · who ใช้กับคน · when ใช้กับเวลา",
+      "tip": "นามสถานที่ไม่ได้ใช้ where เสมอ ดูว่าข้างหลังขาดอะไร",
+      "sourceRef": ""
+    },
+    {
+      "position": 12,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Three new bridges ___ in this district since 2020.",
+      "choices": [
+        "have built",
+        "have been built",
+        "has been built",
+        "were building"
+      ],
+      "correctChoiceIndex": 1,
+      "explanation": "มีสะพานใหม่สามแห่งถูกสร้างในเขตนี้ตั้งแต่ปี 2020\nsince 2020 → Perfect และสะพาน**ถูกสร้าง** ประธานพหูพจน์ จึงตอบ **have been built**\nhave built เป็น active สะพานสร้างเองไม่ได้ · has been built ใช้กับเอกพจน์ · were building เป็น active และไม่เข้ากับ since",
+      "tip": "since + passive → have/has been V3",
+      "sourceRef": ""
+    },
+    {
+      "position": 13,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Neither the driver nor the passengers ___ hurt in the accident last night.",
+      "choices": [
+        "was",
+        "is",
+        "were",
+        "has"
+      ],
+      "correctChoiceIndex": 2,
+      "explanation": "ทั้งคนขับและผู้โดยสารไม่ได้รับบาดเจ็บในอุบัติเหตุเมื่อคืน\nneither … nor … ผันกริยาตาม**ประธานตัวใกล้** คือ passengers (พหูพจน์) และ last night เป็นอดีต จึงตอบ **were**\nwas เป็นเอกพจน์ ลวงด้วย the driver · is เป็นเอกพจน์และเป็นปัจจุบัน · has เป็นเอกพจน์และใช้กับ hurt ในความหมายว่าบาดเจ็บแบบนี้ไม่ได้",
+      "tip": "either/neither … → ผันตามตัวใกล้กริยา",
+      "sourceRef": ""
+    },
+    {
+      "position": 14,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "Ms. Adler is very good ___ solving difficult problems.",
+      "choices": [
+        "on",
+        "by",
+        "from",
+        "at"
+      ],
+      "correctChoiceIndex": 3,
+      "explanation": "คุณแอดเลอร์เก่งมากเรื่องการแก้ปัญหายาก\nคำคู่กันคือ **good at** + V-ing หรือนาม (เก่งเรื่อง)\non, by และ from ไม่ใช้คู่กับ good ในความหมายว่าเก่ง",
+      "tip": "good at = เก่งเรื่อง",
+      "sourceRef": ""
+    },
+    {
+      "position": 15,
+      "category": "Grammar",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "I'm too busy now. If I ___ more free time, I would join the evening class.",
+      "choices": [
+        "have",
+        "will have",
+        "had",
+        "having"
+      ],
+      "correctChoiceIndex": 2,
+      "explanation": "ตอนนี้ฉันยุ่งเกินไป ถ้ามีเวลาว่างมากกว่านี้ ฉันคงสมัครเรียนตอนเย็น\nสมมติที่**ขัดกับปัจจุบัน** (จริง ๆ ไม่ว่าง) ใช้ If + V2, would + V1 จึงตอบ **had**\nhave คู่กับ will + V1 · will have ไม่ใช้ในส่วน if แบบนี้ · having ไม่ใช่กริยาแท้",
+      "tip": "If + V2, would + V1 = ไม่จริงในปัจจุบัน",
+      "sourceRef": ""
+    },
+    {
+      "position": 16,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "Read the memo:\n“MEMO\nTo: All staff of the Sales Division\nFrom: Grace Lindt, Division Manager\nDate: 3 May\nSubject: Parking during roof repairs\nThe roof of Car Park B will be repaired from 10 to 21 May. During this period, nobody will be allowed to park there. Staff who usually use it may park in Car Park C, behind the warehouse, by showing their employee card to the guard. Because Car Park C has only forty spaces, we encourage you to share cars or use public transport. Employees who come by bus may claim their fares at the end of the month. Please keep your tickets, as claims without them will be rejected. Spaces near the main entrance are still for visitors only.”\n\nWho is the memo written for?",
+      "choices": [
+        "Workers in the Sales Division",
+        "Guards at the car park",
+        "Visitors to the company",
+        "The people repairing the roof"
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "ถามว่าบันทึกเขียนถึงใคร (ข้อมูลสมมติ)\nบรรทัด **To: All staff of the Sales Division** บอกผู้รับ\nGuards เป็นคนที่พนักงานต้องแสดงบัตรให้ · Visitors กล่าวถึงเรื่องที่จอดหน้าทางเข้า · คนซ่อมหลังคาไม่ใช่ผู้รับ",
+      "tip": "To = ผู้รับ · From = ผู้ส่ง",
+      "sourceRef": ""
+    },
+    {
+      "position": 17,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "easy",
+      "prompt": "Read the memo:\n“MEMO\nTo: All staff of the Sales Division\nFrom: Grace Lindt, Division Manager\nDate: 3 May\nSubject: Parking during roof repairs\nThe roof of Car Park B will be repaired from 10 to 21 May. During this period, nobody will be allowed to park there. Staff who usually use it may park in Car Park C, behind the warehouse, by showing their employee card to the guard. Because Car Park C has only forty spaces, we encourage you to share cars or use public transport. Employees who come by bus may claim their fares at the end of the month. Please keep your tickets, as claims without them will be rejected. Spaces near the main entrance are still for visitors only.”\n\nWhat must staff do to park in Car Park C?",
+      "choices": [
+        "Pay a fee to the guard",
+        "Show their employee card",
+        "Show their bus ticket",
+        "Write to Ms. Lindt first"
+      ],
+      "correctChoiceIndex": 1,
+      "explanation": "ถามว่าต้องทำอะไรจึงจอดที่ลาน C ได้\nบันทึกบอก by **showing their employee card** to the guard (แสดงบัตรพนักงานต่อยาม)\nจ่ายเงินให้ยามและการเขียนถึงคุณลินด์ไม่มีในบันทึก · ตั๋วรถเมล์ใช้เบิกค่าโดยสาร ไม่ใช่จอดรถ",
+      "tip": "by + V-ing = โดยวิธี",
+      "sourceRef": ""
+    },
+    {
+      "position": 18,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Read the memo:\n“MEMO\nTo: All staff of the Sales Division\nFrom: Grace Lindt, Division Manager\nDate: 3 May\nSubject: Parking during roof repairs\nThe roof of Car Park B will be repaired from 10 to 21 May. During this period, nobody will be allowed to park there. Staff who usually use it may park in Car Park C, behind the warehouse, by showing their employee card to the guard. Because Car Park C has only forty spaces, we encourage you to share cars or use public transport. Employees who come by bus may claim their fares at the end of the month. Please keep your tickets, as claims without them will be rejected. Spaces near the main entrance are still for visitors only.”\n\nWhat does the word \"them\" refer to?",
+      "choices": [
+        "The fares",
+        "The employees",
+        "The tickets",
+        "The spaces"
+      ],
+      "correctChoiceIndex": 2,
+      "explanation": "claims without them will be rejected = คำขอเบิกที่ไม่มี them จะไม่ได้รับอนุมัติ\nต้นประโยคบอก Please keep your **tickets** (เก็บตั๋วไว้) เพราะต้องใช้เป็นหลักฐาน\nfares คือค่าโดยสารที่ขอเบิก ไม่ใช่สิ่งที่แนบ · employees เป็นคนยื่นคำขอ · spaces เป็นที่จอดรถ ไม่เกี่ยวกับการเบิก",
+      "tip": "them → หานามในประโยคเดียวกันก่อน",
+      "sourceRef": ""
+    },
+    {
+      "position": 19,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Read the memo:\n“MEMO\nTo: All staff of the Sales Division\nFrom: Grace Lindt, Division Manager\nDate: 3 May\nSubject: Parking during roof repairs\nThe roof of Car Park B will be repaired from 10 to 21 May. During this period, nobody will be allowed to park there. Staff who usually use it may park in Car Park C, behind the warehouse, by showing their employee card to the guard. Because Car Park C has only forty spaces, we encourage you to share cars or use public transport. Employees who come by bus may claim their fares at the end of the month. Please keep your tickets, as claims without them will be rejected. Spaces near the main entrance are still for visitors only.”\n\nThe word \"rejected\" is closest in meaning to ___.",
+      "choices": [
+        "not accepted",
+        "paid in full",
+        "checked again",
+        "sent by mail"
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "claims without them will be rejected = คำขอเบิกที่ไม่มีตั๋วจะถูกปฏิเสธ\nบอกให้เก็บตั๋วไว้ เพราะไม่มีแล้วจะเกิดผลเสีย **rejected** จึงแปลว่า**ไม่รับ**\npaid in full = จ่ายเต็ม ตรงข้ามกัน · checked again = ตรวจซ้ำ · sent by mail = ส่งทางไปรษณีย์ ไม่ใช่ความหมายของคำนี้",
+      "tip": "reject = ปฏิเสธ ไม่รับ",
+      "sourceRef": ""
+    },
+    {
+      "position": 20,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Read the memo:\n“MEMO\nTo: All staff of the Sales Division\nFrom: Grace Lindt, Division Manager\nDate: 3 May\nSubject: Parking during roof repairs\nThe roof of Car Park B will be repaired from 10 to 21 May. During this period, nobody will be allowed to park there. Staff who usually use it may park in Car Park C, behind the warehouse, by showing their employee card to the guard. Because Car Park C has only forty spaces, we encourage you to share cars or use public transport. Employees who come by bus may claim their fares at the end of the month. Please keep your tickets, as claims without them will be rejected. Spaces near the main entrance are still for visitors only.”\n\nWhich statement is true according to the memo?",
+      "choices": [
+        "The repair work will begin on 3 May.",
+        "Car Park C has a space for every worker.",
+        "Car Park B will be open on some days in the repair period.",
+        "Staff may not park near the main entrance."
+      ],
+      "correctChoiceIndex": 3,
+      "explanation": "ถามข้อที่จริงตามบันทึก\nSpaces near the main entrance are still **for visitors only** พนักงานจึงจอดไม่ได้\n3 May คือวันที่เขียนบันทึก งานเริ่ม 10 May · ลาน C มีแค่ 40 ที่ จึงขอให้ใช้รถร่วมกัน แปลว่าไม่พอสำหรับทุกคน · ลาน B ห้ามจอดตลอดช่วงซ่อม",
+      "tip": "only = เท่านั้น → คนอื่นไม่ได้",
+      "sourceRef": ""
+    },
+    {
+      "position": 21,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Read the news item:\n“TORVEN, Friday. Hundreds of residents in the valley town of Torven reached safety before a flood struck on Wednesday night, thanks to a warning system that students helped to design.\nThe system uses twelve sensors placed along the River Torvel. When the water rises too quickly, they send a signal to a computer at the fire station, which sounds sirens and sends text messages to every household. On Wednesday the first alarm was given at 9:40 p.m., about fifty minutes before water entered the lowest streets. Nobody was hurt, although thirty homes and a school were damaged.\nThe sensors were built last year by engineering students at Torvel College, together with the town's fire service. Each one costs less than a bicycle. Similar equipment on the market was far beyond the town's budget, according to Fire Chief Nora Voss. 'We asked the students to make something cheap that we could repair ourselves,' she said.\nTwo of the sensors were swept away in the flood, but all the others kept working. Chief Voss said the lost sensors would be replaced next month and fixed more firmly to the bridges. The college has received calls from five other river towns interested in the design.”\n\nWhat is the best headline for the news item?",
+      "choices": [
+        "Flood Injures Hundreds of People in Valley Town",
+        "Torvel College Closed after Damage by River Water",
+        "Students Saved from Fire by Torven's Fire Service",
+        "Low-Cost Warning System Helps Torven Escape Flood"
+      ],
+      "correctChoiceIndex": 3,
+      "explanation": "ถามพาดหัวข่าวที่ดีที่สุด (ข้อมูลสมมติ)\nข่าวเล่าว่า**ระบบเตือนภัย**ราคาถูกช่วยให้ชาวเมืองหนีน้ำท่วมทัน\nInjures Hundreds ผิด Nobody was hurt · College Closed ไม่มีในข่าว ที่เสียหายคือโรงเรียนแห่งหนึ่ง · Fire ผิด เหตุคือน้ำท่วม",
+      "tip": "headline → ใคร ทำอะไร ผลเป็นอย่างไร",
+      "sourceRef": ""
+    },
+    {
+      "position": 22,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "hard",
+      "prompt": "Read the news item:\n“TORVEN, Friday. Hundreds of residents in the valley town of Torven reached safety before a flood struck on Wednesday night, thanks to a warning system that students helped to design.\nThe system uses twelve sensors placed along the River Torvel. When the water rises too quickly, they send a signal to a computer at the fire station, which sounds sirens and sends text messages to every household. On Wednesday the first alarm was given at 9:40 p.m., about fifty minutes before water entered the lowest streets. Nobody was hurt, although thirty homes and a school were damaged.\nThe sensors were built last year by engineering students at Torvel College, together with the town's fire service. Each one costs less than a bicycle. Similar equipment on the market was far beyond the town's budget, according to Fire Chief Nora Voss. 'We asked the students to make something cheap that we could repair ourselves,' she said.\nTwo of the sensors were swept away in the flood, but all the others kept working. Chief Voss said the lost sensors would be replaced next month and fixed more firmly to the bridges. The college has received calls from five other river towns interested in the design.”\n\nAt about what time did water enter the lowest streets?",
+      "choices": [
+        "8:50 p.m.",
+        "10:30 p.m.",
+        "9:40 p.m.",
+        "9:50 p.m."
+      ],
+      "correctChoiceIndex": 1,
+      "explanation": "ถามเวลาที่น้ำเข้าถนนจุดต่ำสุด\nสัญญาณดัง 9:40 ซึ่งเป็น about **fifty minutes before** น้ำเข้า จึงเป็น 9:40 + 50 นาที = **10:30 p.m.**\n8:50 เกิดจากเอา 50 นาทีไปลบ · 9:40 คือเวลาที่เตือน · 9:50 เกิดจากบวกแค่สิบนาที",
+      "tip": "A before B → B เกิดทีหลัง ต้องบวก",
+      "sourceRef": ""
+    },
+    {
+      "position": 23,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Read the news item:\n“TORVEN, Friday. Hundreds of residents in the valley town of Torven reached safety before a flood struck on Wednesday night, thanks to a warning system that students helped to design.\nThe system uses twelve sensors placed along the River Torvel. When the water rises too quickly, they send a signal to a computer at the fire station, which sounds sirens and sends text messages to every household. On Wednesday the first alarm was given at 9:40 p.m., about fifty minutes before water entered the lowest streets. Nobody was hurt, although thirty homes and a school were damaged.\nThe sensors were built last year by engineering students at Torvel College, together with the town's fire service. Each one costs less than a bicycle. Similar equipment on the market was far beyond the town's budget, according to Fire Chief Nora Voss. 'We asked the students to make something cheap that we could repair ourselves,' she said.\nTwo of the sensors were swept away in the flood, but all the others kept working. Chief Voss said the lost sensors would be replaced next month and fixed more firmly to the bridges. The college has received calls from five other river towns interested in the design.”\n\nThe word \"they\" in paragraph 2 refers to ___.",
+      "choices": [
+        "the students",
+        "the residents",
+        "the sensors",
+        "the sirens"
+      ],
+      "correctChoiceIndex": 2,
+      "explanation": "When the water rises too quickly, they send a signal = เมื่อน้ำขึ้นเร็วเกินไป they จะส่งสัญญาณ\nประโยคก่อนหน้าพูดถึง **twelve sensors** (เครื่องตรวจวัด 12 ตัว) ริมแม่น้ำ\nstudents เป็นคนช่วยออกแบบ · residents เป็นคนรับคำเตือน · sirens ดังหลังจากคอมพิวเตอร์ได้รับสัญญาณแล้ว",
+      "tip": "they → นามพหูพจน์ในประโยคก่อนหน้า",
+      "sourceRef": ""
+    },
+    {
+      "position": 24,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "medium",
+      "prompt": "Read the news item:\n“TORVEN, Friday. Hundreds of residents in the valley town of Torven reached safety before a flood struck on Wednesday night, thanks to a warning system that students helped to design.\nThe system uses twelve sensors placed along the River Torvel. When the water rises too quickly, they send a signal to a computer at the fire station, which sounds sirens and sends text messages to every household. On Wednesday the first alarm was given at 9:40 p.m., about fifty minutes before water entered the lowest streets. Nobody was hurt, although thirty homes and a school were damaged.\nThe sensors were built last year by engineering students at Torvel College, together with the town's fire service. Each one costs less than a bicycle. Similar equipment on the market was far beyond the town's budget, according to Fire Chief Nora Voss. 'We asked the students to make something cheap that we could repair ourselves,' she said.\nTwo of the sensors were swept away in the flood, but all the others kept working. Chief Voss said the lost sensors would be replaced next month and fixed more firmly to the bridges. The college has received calls from five other river towns interested in the design.”\n\nThe phrase \"beyond the town's budget\" means the equipment was ___.",
+      "choices": [
+        "too expensive for the town",
+        "too far from the town to deliver",
+        "too difficult for the town to use",
+        "too weak for the town's river"
+      ],
+      "correctChoiceIndex": 0,
+      "explanation": "Similar equipment … was far beyond the town's budget = อุปกรณ์แบบเดียวกันเกินงบของเมืองไปมาก\nbudget = งบประมาณ และหัวหน้าขอให้ทำของ **cheap** (ถูก) จึงแปลว่า**แพงเกินไป**\ntoo far มองคำว่า beyond เป็นระยะทาง · too difficult และ too weak ไม่เกี่ยวกับงบประมาณ",
+      "tip": "beyond one's budget = เกินงบ",
+      "sourceRef": ""
+    },
+    {
+      "position": 25,
+      "category": "Reading",
+      "topic": "ภาษาอังกฤษ",
+      "difficulty": "hard",
+      "prompt": "Read the news item:\n“TORVEN, Friday. Hundreds of residents in the valley town of Torven reached safety before a flood struck on Wednesday night, thanks to a warning system that students helped to design.\nThe system uses twelve sensors placed along the River Torvel. When the water rises too quickly, they send a signal to a computer at the fire station, which sounds sirens and sends text messages to every household. On Wednesday the first alarm was given at 9:40 p.m., about fifty minutes before water entered the lowest streets. Nobody was hurt, although thirty homes and a school were damaged.\nThe sensors were built last year by engineering students at Torvel College, together with the town's fire service. Each one costs less than a bicycle. Similar equipment on the market was far beyond the town's budget, according to Fire Chief Nora Voss. 'We asked the students to make something cheap that we could repair ourselves,' she said.\nTwo of the sensors were swept away in the flood, but all the others kept working. Chief Voss said the lost sensors would be replaced next month and fixed more firmly to the bridges. The college has received calls from five other river towns interested in the design.”\n\nWhat can be inferred from the news item?",
+      "choices": [
+        "The town will have no warning system from next month.",
+        "Each household had to buy a sensor last year.",
+        "Five other towns have already bought the sensors.",
+        "Ten sensors were still working after the flood."
+      ],
+      "correctChoiceIndex": 3,
+      "explanation": "ถามสิ่งที่สรุปได้จากข่าว\nมี 12 ตัว หายไป 2 ตัว และ **all the others kept working** จึงเหลือ 12 - 2 = **10 ตัว**\nเดือนหน้าจะติดตัวใหม่แทน ไม่ได้เลิกใช้ · เครื่องติดริมแม่น้ำ ครัวเรือนรับแค่ข้อความ · ห้าเมืองแค่โทรมาสนใจแบบ ยังไม่ได้ซื้อ",
+      "tip": "interested = สนใจ ยังไม่เท่ากับซื้อแล้ว",
+      "sourceRef": ""
+    }
+  ]
+}

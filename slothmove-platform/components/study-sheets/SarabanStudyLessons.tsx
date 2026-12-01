@@ -36,7 +36,15 @@ function tableShape(block: { columns: string[]; rows: string[][] }) {
   return '';
 }
 
-function Block({ block, index }: { block: LessonBlock; index: number }) {
+// The circle already shows the step number, so a number typed into the titles is dropped (titles may start counting one step late).
+function stepTitle(items: { title: string }[], at: number) {
+  const numbers = items.map((item) => Number(/^(\d+)(?:[).]\s*|\s+)(?=[ก-๙A-Z])/.exec(item.title)?.[1] ?? NaN));
+  const run = numbers.filter((n) => !Number.isNaN(n));
+  const counted = run.length >= 3 && run.every((n, i) => n === i + 1);
+  return counted || numbers[at] === at + 1 ? items[at].title.replace(/^\d+(?:[).]\s*|\s+)(?=[ก-๙A-Z])/, '') : items[at].title;
+}
+
+function Block({ block, index, open = false }: { block: LessonBlock; index: number; open?: boolean }) {
   switch (block.type) {
     case 'code':
       return (
@@ -123,7 +131,7 @@ function Block({ block, index }: { block: LessonBlock; index: number }) {
               <li key={item.title}>
                 <span className={styles.stepNo}>{stepIndex + 1}</span>
                 <div>
-                  <strong>{item.title.replace(new RegExp(`^${stepIndex + 1}[).]\\s*`), '')}</strong>
+                  <strong>{stepTitle(block.items, stepIndex)}</strong>
                   <p><Rich text={item.desc} /></p>
                 </div>
               </li>
@@ -198,11 +206,106 @@ function Block({ block, index }: { block: LessonBlock; index: number }) {
           </div>
         </aside>
       );
+    case 'dialogue':
+      return <DialogueBlock block={block} index={index} open={open} />;
+    case 'passage':
+      return <PassageBlock block={block} index={index} open={open} />;
+    case 'drill':
+      return (
+        <section className={styles.section}>
+          <SectionHeader index={index} title={block.title} intro={block.intro} explain={block.explain} fold={block.fold} />
+          <div className={styles.drill}>
+            {block.items.map((item) => <PracticeItem key={item.q} tag={item.tag} q={item.q} th={item.th} choices={item.choices} answer={item.answer} why={item.why} open={open} />)}
+          </div>
+        </section>
+      );
     case 'diagram':
       return <PremiumDiagram block={block} />;
     default:
       return null;
   }
+}
+
+// One question with tap-to-answer choices; `open` (print) shows the answer from the start. The translation appears after answering.
+function PracticeItem({ tag, q, th, choices, answer, why, open = false, onPick }: { tag?: string; q?: string; th?: string; choices: string[]; answer: number; why: string; open?: boolean; onPick?: () => void }) {
+  const [picked, setPicked] = useState<number | null>(null);
+  const shown = open || picked !== null;
+  return (
+    <div className={styles.practice}>
+      {q || tag ? <p className={styles.practiceQ}>{tag ? <span>{tag}</span> : null}{q ? <Rich text={q} /> : null}</p> : null}
+      <div className={`${styles.practiceChoices} ${choices.every((choice) => choice.length <= 14 && choice.split(' ').every((word) => word.length <= 11)) ? styles.shortChoices : ''}`}>
+        {choices.map((choice, i) => (
+          <button type="button" key={choice} disabled={shown} onClick={() => { setPicked(i); onPick?.(); }}
+            className={`${styles.quizChoice} ${!shown ? '' : i === answer ? styles.choiceRight : i === picked ? styles.choiceWrong : styles.choiceDim}`}>
+            <span>{['ก', 'ข', 'ค', 'ง'][i]}</span>{choice}
+          </button>
+        ))}
+      </div>
+      {shown ? (
+        <div className={styles.practiceWhy} role="status">
+          <p><strong>{open ? 'เฉลย' : picked === answer ? 'ถูกต้อง' : 'เฉลย'}: {choices[answer]}</strong></p>
+          {th ? <p className={styles.practiceTh}><Rich text={th} /></p> : null}
+          <p><Rich text={why} /></p>
+        </div>
+      ) : null}
+    </div>
+  );
+}
+
+function DialogueBlock({ block, index, open }: { block: Extract<LessonBlock, { type: 'dialogue' }>; index: number; open: boolean }) {
+  const [thai, setThai] = useState(false);
+  const [done, setDone] = useState<number[]>([]);
+  const first = block.lines[0]?.who;
+  // Once a blank is answered, its sentence appears in the conversation.
+  const fill = (text: string) => text.replace(/\((\d)\) ?_+/g, (blank, n) => (open || done.includes(Number(n)) ? `**${block.blanks[Number(n) - 1]?.choices[block.blanks[Number(n) - 1].answer] ?? blank}**` : blank));
+  return (
+    <section className={styles.section}>
+      <SectionHeader index={index} title={block.title} intro={block.intro} explain={block.explain} fold={block.fold} />
+      <p className={styles.situation}><b>Situation</b> <Rich text={block.situation} /></p>
+      <ol className={styles.chat}>
+        {block.lines.map((line, i) => (
+          <li key={i} className={line.who === first ? styles.chatLeft : styles.chatRight}>
+            <span>{line.who}</span>
+            <div>
+              <p lang="en"><Rich text={fill(line.text)} /></p>
+              {thai || open ? <small><Rich text={line.th} /></small> : null}
+            </div>
+          </li>
+        ))}
+      </ol>
+      {open ? null : <button type="button" className={styles.thaiToggle} aria-pressed={thai} onClick={() => setThai(!thai)}>{thai ? 'ซ่อนคำแปล' : 'ดูคำแปล'}</button>}
+      <div className={styles.drill}>
+        {block.blanks.map((blank, i) => <PracticeItem key={i} tag={`ช่อง (${i + 1})`} onPick={() => setDone((list) => [...list, i + 1])} choices={blank.choices} answer={blank.answer} why={blank.why} open={open} />)}
+      </div>
+    </section>
+  );
+}
+
+function PassageBlock({ block, index, open }: { block: Extract<LessonBlock, { type: 'passage' }>; index: number; open: boolean }) {
+  const [thai, setThai] = useState(false);
+  // Long texts carry small sentence numbers, because their questions point at "sentence 4".
+  const numbered = block.questions.some((item) => /sentence \d/.test(item.q + item.why)) || /ประโยคที่ \d/.test(block.questions.map((item) => item.why).join());
+  const paras: { en: string; th: string }[][] = [];
+  block.lines.forEach((line) => { if (line.newPara || !paras.length) paras.push([]); paras[paras.length - 1].push(line); });
+  return (
+    <section className={styles.section}>
+      <SectionHeader index={index} title={block.title} intro={block.intro} explain={block.explain} fold={block.fold} />
+      <article className={styles.paper}>
+        <span className={styles.paperKind}>{block.kind} · ข้อมูลสมมติ</span>
+        {block.head?.length ? <dl>{block.head.map((row) => <div key={row.label + row.text}><dt>{row.label}</dt><dd lang="en">{row.text}</dd></div>)}</dl> : null}
+        {paras.map((para, i) => thai || open
+          ? <div key={i} className={styles.paperPair}>{para.map((line) => <div key={line.en}><p lang="en"><Rich text={line.en} /></p><small><Rich text={line.th} /></small></div>)}</div>
+          : <p key={i} lang="en">{para.map((line, k) => <span key={line.en}>{k ? ' ' : ''}{numbered ? <sup>{block.lines.indexOf(line as typeof block.lines[number]) + 1}</sup> : null}<Rich text={line.en} /></span>)}</p>)}
+        {block.sign ? <p className={styles.paperSign} lang="en">{block.sign}</p> : null}
+      </article>
+      {open ? null : <button type="button" className={styles.thaiToggle} aria-pressed={thai} onClick={() => setThai(!thai)}>{thai ? 'ซ่อนคำแปล' : 'ดูคำแปลทีละประโยค'}</button>}
+      {block.questions.length ? (
+        <div className={styles.drill}>
+          {block.questions.map((item) => <PracticeItem key={item.q} tag={item.skill} q={item.q} th={item.th} choices={item.choices} answer={item.answer} why={item.why} open={open} />)}
+        </div>
+      ) : null}
+    </section>
+  );
 }
 
 function QuizCard({ item, number }: { item: SarabanLesson['quiz'][number]; number: number }) {
@@ -240,6 +343,9 @@ function GuideView({ lesson, inReader, reading }: { lesson: SarabanLesson; inRea
   const { goals = [], story = [], check = [], quick = [] } = lesson;
   const core = lesson.blocks.filter((block) => block.level !== 'extra');
   const extra = lesson.blocks.filter((block) => block.level === 'extra');
+  const jump: [string, string][] = core.map((block, index): [string, string] => [`h-${index + 1}`, block.title]);
+  if (lesson.quiz.length) jump.push(['h-quiz', 'ลองทำข้อสอบ']);
+  if (extra.length) jump.push(['h-extra', 'อ่านเสริม']);
   return (
     <div className={`${shared.seriesLesson} ${styles.lesson} ${styles.guide} ${reading ? styles.reading : ''}`}>
       {inReader ? null : <section className={`${shared.lessonHero} ${styles.hero}`}>
@@ -270,8 +376,15 @@ function GuideView({ lesson, inReader, reading }: { lesson: SarabanLesson; inRea
         <ol>{quick.map((line) => <li key={line}><span><Rich text={line} /></span></li>)}</ol>
       </section>
 
+      {inReader && jump.length > 3 ? (
+        <details className={styles.jump}>
+          <summary>ข้ามไปหัวข้อที่ต้องการ</summary>
+          <nav aria-label="หัวข้อในบทนี้">{jump.map(([id, title]) => <a href={`#${id}`} key={id}>{title}</a>)}</nav>
+        </details>
+      ) : null}
+
       {core.map((block, index) => (
-        <div id={`h-${index + 1}`} className={styles.anchor} key={`${block.type}-${index}`}><Block block={block} index={index + 1} /></div>
+        <div id={`h-${index + 1}`} className={styles.anchor} key={`${block.type}-${index}`}><Block block={block} index={index + 1} open={!inReader} /></div>
       ))}
 
       {lesson.traps.length ? (
@@ -309,9 +422,17 @@ function GuideView({ lesson, inReader, reading }: { lesson: SarabanLesson; inRea
       ) : null}
 
       {extra.length ? (
-        <details className={styles.extra} open={!inReader}>
+        <details className={styles.extra} id="h-extra" open={!inReader}>
           <summary>อ่านเสริม เมื่อจำส่วนบนได้แล้ว</summary>
-          <div>{extra.map((block, index) => <Block block={block} index={index + 1} key={`${block.type}-${index}`} />)}</div>
+          <div>
+            {extra.length > 4 && inReader ? <p className={styles.extraHint}>แตะหัวข้อที่อยากอ่าน ไม่ต้องอ่านครบในรอบเดียว</p> : null}
+            {extra.map((block, index) => (
+              // A long reading list opens one topic at a time.
+              extra.length > 4 && inReader && block.type !== 'diagram' && block.type !== 'callout'
+                ? <details className={styles.topic} key={`${block.type}-${index}`}><summary><Rich text={block.title} /></summary><Block block={block} index={index + 1} /></details>
+                : <Block block={block} index={index + 1} open={!inReader} key={`${block.type}-${index}`} />
+            ))}
+          </div>
         </details>
       ) : null}
     </div>

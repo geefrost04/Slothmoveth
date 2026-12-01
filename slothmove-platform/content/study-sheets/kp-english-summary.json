@@ -10,13 +10,13 @@
     "content_format": "lesson",
     "version": 1,
     "status": "published",
-    "section_count": 4,
-    "chapter_count": 4,
-    "intro_md": "# วิธีใช้โน้ตนี้\n\n* เนื้อหาสำหรับการสอบวัดความรู้ความสามารถทั่วไป (ภาค ก) ระดับปริญญาตรี ของสำนักงาน ก.พ.: ไวยากรณ์ คำศัพท์ บทสนทนา และการอ่าน\n* อ่านกล่อง **\"จำให้ได้ก่อน\"** ก่อนทุกบท แล้วลองตอบ **แบบฝึกท้ายบท**",
+    "section_count": 20,
+    "chapter_count": 19,
+    "intro_md": "# วิธีใช้โน้ตนี้\n\n* เนื้อหาสำหรับการสอบวัดความรู้ความสามารถทั่วไป (ภาค ก) ระดับปริญญาตรี ของสำนักงาน ก.พ.: ไวยากรณ์ คำศัพท์ บทสนทนา และการอ่าน\n* อ่าน **\"เข้าใจก่อนจำ\"** แล้วจำกล่อง **\"ต้องจำ\"** จากนั้นลองตอบ **\"ปิดหน้าจอ แล้วตอบ\"** ท้ายบท",
     "references_md": "## ขอบเขตเนื้อหา\n\n- การสอบวัดความรู้ความสามารถทั่วไป (ภาค ก) ระดับปริญญาตรี ของสำนักงาน ก.พ.\n- เนื้อหาและตัวอย่างทั้งหมดเขียนโดย SlothMove ไม่ใช่ข้อสอบจริงของสำนักงาน ก.พ.",
     "recommended_renderer": "lesson",
     "metadata": {},
-    "updated_at": "2026-11-27T23:45:09.944Z"
+    "updated_at": "2026-12-01T12:37:09.959Z"
   },
   "sections": [
     {
@@ -25,10 +25,10 @@
       "section_type": "chapter",
       "chapter_no": 1,
       "slug": "lesson-01",
-      "title": "Tenses · Subject-Verb Agreement · Passive Voice · Gerund/Infinitive",
+      "title": "แผนสอบอังกฤษและวินิจฉัยตัวเอง",
       "sort_order": 1,
       "visual_placeholders": [],
-      "content_md": "# Tenses · Subject-Verb Agreement · Passive Voice · Gerund/Infinitive\n\n**since/for → have+V3** · **ago/last/yesterday → V2** · **by + อนาคต → will have+V3** · ประธานแท้ (ตัด of/as well as) · **Neither...nor ตามตัวหลัง** · **The number of = เอกพจน์** · Passive = **be + V3** · **หลัง preposition → V-ing** · suggest/avoid/postpone + V-ing · plan/decide/aim + to V"
+      "content_md": "# แผนสอบอังกฤษและวินิจฉัยตัวเอง\n\nดู**ตัวเลือก**เพื่อแยกชนิดข้อ · เก็บ **13 ข้อแรก** แล้วค่อยทำอ่านยาว · ติดเกิน 1 นาทีให้ข้าม · ใช้ผลวินิจฉัยเลือกบท · อ่านคำชี้แจงก่อนเดา"
     },
     {
       "id": "kp-english-summary-lesson-02",
@@ -36,10 +36,10 @@
       "section_type": "chapter",
       "chapter_no": 2,
       "slug": "lesson-02",
-      "title": "Conditionals · Relative Clauses · Comparison · Prepositions · Error Identification",
+      "title": "บทสนทนา: หน้าที่ประโยค",
       "sort_order": 2,
       "visual_placeholders": [],
-      "content_md": "# Conditionals · Relative Clauses · Comparison · Prepositions · Error Identification\n\n**If 1: V1/will · If 2: V2(were)/would · If 3: had V3/would have V3** · Unless = if not · **who คน · which สิ่ง · whose + N** · หลัง comma ห้าม that · ย่อ clause: **ทำเอง V-ing / ถูกทำ V3** · **-er/more + than · the -est/most** · **bad → worse → worst** · ห้าม more better · **in ปี/เดือน · on วัน/วันที่ · at เวลา** · discuss/attend ไม่มี preposition"
+      "content_md": "# บทสนทนา: หน้าที่ประโยค\n\nถาม **A กำลังทำอะไร** ก่อน · Could you **ขอร้อง** May I **ขออนุญาต** Shall we **ชวน** · mind ตอบ No เมื่อยอม · ปฏิเสธด้วย I'm afraid หรือ but + เหตุผล · ดูหลังช่องว่ารับหรือปฏิเสธ"
     },
     {
       "id": "kp-english-summary-lesson-03",
@@ -47,10 +47,10 @@
       "section_type": "chapter",
       "chapter_no": 3,
       "slug": "lesson-03",
-      "title": "Vocabulary: เศรษฐกิจ นโยบาย และงานสำนักงาน",
+      "title": "บทสนทนา: คำถามกับคำตอบ",
       "sort_order": 3,
       "visual_placeholders": [],
-      "content_md": "# Vocabulary: เศรษฐกิจ นโยบาย และงานสำนักงาน\n\n**GDP** ผลิตภัณฑ์มวลรวม · **inflation** เฟ้อ / **deflation** ฝืด / **recession** ถดถอย · **fiscal คลัง / monetary การเงิน** · **deficit ขาด / surplus เกิน** · formulate → **implement** → **monitor** → **evaluate** · **memo** บันทึกข้อความ · **agenda** วาระ / **minutes** รายงานการประชุม · economic/economical · affect (v.)/effect (n.)"
+      "content_md": "# บทสนทนา: คำถามกับคำตอบ\n\nคำแรกของคำถามบอก**ชนิดคำตอบ** · yes/no ใช้**กริยาช่วยตัวเดิม** · ปฏิเสธและ tag ตอบ**ตามความจริง** · How long นาน How often บ่อย How soon อีกนานไหม · เลือกคำถามโดยดูชนิดข้อมูล ประธาน เวลา และบรรทัดถัดไป"
     },
     {
       "id": "kp-english-summary-lesson-04",
@@ -58,10 +58,186 @@
       "section_type": "chapter",
       "chapter_no": 4,
       "slug": "lesson-04",
-      "title": "Conversation และ Reading Comprehension",
+      "title": "บทสนทนายาว 5 ช่อง",
       "sort_order": 4,
       "visual_placeholders": [],
-      "content_md": "# Conversation และ Reading Comprehension\n\nThank you → **My pleasure** · Sorry → **That's all right** · **Do you mind if ...? → No, not at all** · โทรศัพท์ → **May I take a message? / Hold on** · อ่าน: **main idea · detail · vocab · inference** · **contract = หดตัว · slow down = ชะลอ · recover = ฟื้น** · despite + N / although + ประโยค · **unless = if not** (ห้าม not ซ้ำ) · **otherwise = มิฉะนั้น** · **so + adj + that / such + N + that**"
+      "content_md": "# บทสนทนายาว 5 ช่อง\n\nอ่านทั้งบทหา **ใคร ที่ไหน อยากได้อะไร** · แต่ละช่องดู**บรรทัดหลัง** แล้วบรรทัดก่อน · ตัดผิดบทบาท ผิดชนิดคำตอบ และขัดข้อเท็จจริง · ช่องยากข้ามก่อน แล้วอ่านซ้ำเป็นเรื่องเดียว"
+    },
+    {
+      "id": "kp-english-summary-lesson-05",
+      "sheet_id": "kp-english-summary",
+      "section_type": "chapter",
+      "chapter_no": 5,
+      "slug": "lesson-05",
+      "title": "ชนิดคำ ท้ายคำ โครงประโยค",
+      "sort_order": 5,
+      "visual_placeholders": [],
+      "content_md": "# ชนิดคำ ท้ายคำ โครงประโยค\n\nดู**ที่นั่ง**คู่กับ**ท้ายคำ** · the ___ of = noun · หน้านามหรือหลัง be = adj · ขยายกริยาหรือ adj = adv · นับไม่ได้ไม่เติม s และเป็นเอกพจน์ · ปิดส่วนขยายแล้วดูประธานจริง"
+    },
+    {
+      "id": "kp-english-summary-lesson-06",
+      "sheet_id": "kp-english-summary",
+      "section_type": "chapter",
+      "chapter_no": 6,
+      "slug": "lesson-06",
+      "title": "Tenses ดูจากคำบอกเวลา",
+      "sort_order": 6,
+      "visual_placeholders": [],
+      "content_md": "# Tenses ดูจากคำบอกเวลา\n\nหา**คำบอกเวลา** ไม่มีก็ดู**กริยาอีกตัว** · usually V-s · now be V-ing · ago V2 · since has/have V3 · เรื่องก่อนในอดีต had V3 · by + อนาคต will have V3 · หลังคำเชื่อมเวลาใช้ present"
+    },
+    {
+      "id": "kp-english-summary-lesson-07",
+      "sheet_id": "kp-english-summary",
+      "section_type": "chapter",
+      "chapter_no": 7,
+      "slug": "lesson-07",
+      "title": "Active กับ Passive",
+      "sort_order": 7,
+      "visual_placeholders": [],
+      "content_md": "# Active กับ Passive\n\nถามว่า**ใครลงมือ** · ถูกทำ = **be ตามเวลา + V3** · กำลัง being · แล้ว been · หลัง modal ใช้ be + V3 · happen, rise ไม่มี passive · ดูคำหลัง by ก่อนตัดสิน"
+    },
+    {
+      "id": "kp-english-summary-lesson-08",
+      "sheet_id": "kp-english-summary",
+      "section_type": "chapter",
+      "chapter_no": 8,
+      "slug": "lesson-08",
+      "title": "V-ing, to + V1, V1 และ modal",
+      "sort_order": 8,
+      "visual_placeholders": [],
+      "content_md": "# V-ing, to + V1, V1 และ modal\n\nดู**คำหน้าช่อง** · บุพบท → V-ing · modal, let, make → **V1** · decide, plan → **to V1** · enjoy, avoid → V-ing · ask, allow + คน + to V1 · remember, stop ดูว่าทำแล้วหรือยัง"
+    },
+    {
+      "id": "kp-english-summary-lesson-09",
+      "sheet_id": "kp-english-summary",
+      "section_type": "chapter",
+      "chapter_no": 9,
+      "slug": "lesson-09",
+      "title": "Relative และ wh-clause",
+      "sort_order": 9,
+      "visual_placeholders": [],
+      "content_md": "# Relative และ wh-clause\n\nถาม**หน้าช่องคืออะไร** และ**หลังช่องขาดอะไร** · ขาด = who, whom, which · ครบ = where, when, why · นามเปล่า = whose · ไม่มีนามหน้า = what, how · ถามทางอ้อมไม่สลับกริยา"
+    },
+    {
+      "id": "kp-english-summary-lesson-10",
+      "sheet_id": "kp-english-summary",
+      "section_type": "chapter",
+      "chapter_no": 10,
+      "slug": "lesson-10",
+      "title": "การเปรียบเทียบ",
+      "sort_order": 10,
+      "visual_placeholders": [],
+      "content_md": "# การเปรียบเทียบ\n\nวง**ป้าย**ก่อน · than ขั้นกว่า · the + of all/in **ขั้นสุด** · as ... as ขั้นปกติ · ท้าย y ใช้ -ier · คำยาวใช้ more · เน้นด้วย much · เทียบของชนิดเดียวกันด้วย that of / those of"
+    },
+    {
+      "id": "kp-english-summary-lesson-11",
+      "sheet_id": "kp-english-summary",
+      "section_type": "chapter",
+      "chapter_no": 11,
+      "slug": "lesson-11",
+      "title": "บุพบท",
+      "sort_order": 11,
+      "visual_placeholders": [],
+      "content_md": "# บุพบท\n\nดู**คำหลัง** แล้วดู**คำหน้า** · in เดือน on วัน at เวลา · by ไม่เกิน until ต่อเนื่อง within ช่วง · across ข้าม through ทะลุ · by วิธี with เครื่องมือ · คู่คำจำเป็นวลี"
+    },
+    {
+      "id": "kp-english-summary-lesson-12",
+      "sheet_id": "kp-english-summary",
+      "section_type": "chapter",
+      "chapter_no": 12,
+      "slug": "lesson-12",
+      "title": "คำเชื่อม คู่คำเชื่อม If",
+      "sort_order": 12,
+      "visual_placeholders": [],
+      "content_md": "# คำเชื่อม คู่คำเชื่อม If\n\nแปล**สองฝั่ง** แล้วดู**โครงหลังช่อง** · although + ประโยค despite + นาม · both-and either-or neither-nor not only-but also · If: V1-will, V2-would, had V3-would have · หาจุดผิดไล่ **6 ด่าน**"
+    },
+    {
+      "id": "kp-english-summary-lesson-13",
+      "sheet_id": "kp-english-summary",
+      "section_type": "chapter",
+      "chapter_no": 13,
+      "slug": "lesson-13",
+      "title": "ศัพท์: เดาจากบริบทและรากศัพท์",
+      "sort_order": 13,
+      "visual_placeholders": [],
+      "content_md": "# ศัพท์: เดาจากบริบทและรากศัพท์\n\nหา**คำใบ้** ติด**ขั้ว** เดาไทย แล้ว**ลองแทน** · หน้าคำเปลี่ยนความหมาย ท้ายคำบอกชนิด · although กลับขั้ว because ต่อเหตุผล such as บอกกลุ่ม · closest กับ opposite ต้องขีดก่อน"
+    },
+    {
+      "id": "kp-english-summary-lesson-14",
+      "sheet_id": "kp-english-summary",
+      "section_type": "chapter",
+      "chapter_no": 14,
+      "slug": "lesson-14",
+      "title": "ศัพท์: คำคู่และสำนวน",
+      "sort_order": 14,
+      "visual_placeholders": [],
+      "content_md": "# ศัพท์: คำคู่และสำนวน\n\nจดศัพท์**เป็นก้อน** · make decision, do research, meet deadline, reach agreement · ดู**คำหลังและบุพบท** · put off เลื่อน call off ยกเลิก · raise มีกรรม rise ไม่มี · borrow ยืมมา lend ให้ยืม"
+    },
+    {
+      "id": "kp-english-summary-lesson-15",
+      "sheet_id": "kp-english-summary",
+      "section_type": "chapter",
+      "chapter_no": 15,
+      "slug": "lesson-15",
+      "title": "ศัพท์: งานราชการ ธุรกิจ ข่าว",
+      "sort_order": 15,
+      "visual_placeholders": [],
+      "content_md": "# ศัพท์: งานราชการ ธุรกิจ ข่าว\n\nตั้งชื่อ**ฉาก**ก่อนเลือก · เอกสาร submit attach verify · บุคคล **retire** resign promote · นโยบาย formulate implement monitor evaluate · เงิน deficit surplus · ภัยพิบัติ evacuate victim relief"
+    },
+    {
+      "id": "kp-english-summary-lesson-16",
+      "sheet_id": "kp-english-summary",
+      "section_type": "chapter",
+      "chapter_no": 16,
+      "slug": "lesson-16",
+      "title": "อ่านเอกสารสั้น",
+      "sort_order": 16,
+      "visual_placeholders": [],
+      "content_md": "# อ่านเอกสารสั้น\n\nอ่าน**กรอบ**ก่อน ผู้ส่ง ผู้รับ เรื่อง จุดประสงค์ แล้วค่อยหาประโยคที่คำถามชี้ ระวังคำจำกัด **only, except, at least, by** และอย่าสลับวัน ราคา หรือคน"
+    },
+    {
+      "id": "kp-english-summary-lesson-17",
+      "sheet_id": "kp-english-summary",
+      "section_type": "chapter",
+      "chapter_no": 17,
+      "slug": "lesson-17",
+      "title": "ใจความ ชื่อเรื่อง รายละเอียด",
+      "sort_order": 17,
+      "visual_placeholders": [],
+      "content_md": "# ใจความ ชื่อเรื่อง รายละเอียด\n\nข้อใจความต้อง**คลุมทุกส่วนและไม่เกินเรื่อง** ดูหัว ท้าย จุดหัก และคำซ้ำ ข้อจุดประสงค์ดูน้ำเสียง ข้อรายละเอียดตามคำสำคัญและคำที่เปลี่ยนรูป"
+    },
+    {
+      "id": "kp-english-summary-lesson-18",
+      "sheet_id": "kp-english-summary",
+      "section_type": "chapter",
+      "chapter_no": 18,
+      "slug": "lesson-18",
+      "title": "ศัพท์ คำอ้างอิง และอนุมาน",
+      "sort_order": 18,
+      "visual_placeholders": [],
+      "content_md": "# ศัพท์ คำอ้างอิง และอนุมาน\n\nศัพท์ใช้**คำใบ้แล้วแทนกลับ** คำอ้างอิงดู**จำนวนและความหมาย** ข้อถูกผิดตรวจทีละข้อ และอนุมานต้อง**จริงแน่**จากเรื่อง"
+    },
+    {
+      "id": "kp-english-summary-lesson-19",
+      "sheet_id": "kp-english-summary",
+      "section_type": "chapter",
+      "chapter_no": 19,
+      "slug": "lesson-19",
+      "title": "บทความยาวและข่าว จับเวลา",
+      "sort_order": 19,
+      "visual_placeholders": [],
+      "content_md": "# บทความยาวและข่าว จับเวลา\n\nเรื่องยาวใช้**แผนที่และนาฬิกา** อ่านคำถาม 1 นาที อ่านเรื่อง 3 นาที ตอบ 4 นาที ทำจุดเล็กก่อนภาพใหญ่ และทุกคำตอบต้อง**ชี้หลักฐาน**ได้"
+    },
+    {
+      "id": "kp-english-summary-review",
+      "sheet_id": "kp-english-summary",
+      "section_type": "quick_review",
+      "chapter_no": 20,
+      "slug": "review",
+      "title": "โน้ตทบทวนก่อนสอบ",
+      "sort_order": 20,
+      "visual_placeholders": [],
+      "content_md": "# โน้ตทบทวนก่อนสอบ\n\nดูตัวเลือกบอก**เรื่องที่ถาม** ใช้ตารางตัดสิน แล้ว**แทนกลับอ่านทั้งประโยค** บทสนทนาดูก่อนและหลัง บทอ่านต้องชี้หลักฐาน เป้าคืออย่างน้อย **13 จาก 25 ข้อ**"
     }
   ],
   "assets": []

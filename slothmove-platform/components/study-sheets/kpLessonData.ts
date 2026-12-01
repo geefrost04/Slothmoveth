@@ -1,11 +1,15 @@
 import type { SarabanLesson as NoteLesson } from './sarabanLessonData';
-import { LESSONS as ANALYTICAL } from './kp/analytical';
-import { LESSONS as ENGLISH } from './kp/english';
-import { LESSONS as CIVIL } from './kp/civil';
+import { LESSONS as ANALYTICAL_A } from './kpGuide/analyticalA';
+import { LESSONS as ANALYTICAL_B } from './kpGuide/analyticalB';
+import { LESSONS as ENGLISH_A } from './kpGuide/englishA';
+import { LESSONS as ENGLISH_B } from './kpGuide/englishB';
+import { LESSONS as ENGLISH_C } from './kpGuide/englishC';
+import { LESSONS as CIVIL } from './kpGuide/civil';
+import { GG_LESSONS } from './kpGuide/civilGG';
 import { thaiWrapDeep } from '@/lib/thaiText';
 
-// ก.พ. ภาค ก (course id kp): one lesson file per subject in kp/<topic>.ts. kpTopics.json holds the sheet titles.
-const SOURCES: Record<string, NoteLesson[]> = { analytical: ANALYTICAL, english: ENGLISH, civil: CIVIL };
+// ก.พ. ภาค ก (course id kp): beginner-layout lessons in kpGuide/*.ts (the older notes stay in kp/<topic>.ts). kpTopics.json holds the sheet titles.
+const SOURCES: Record<string, NoteLesson[]> = { analytical: [...ANALYTICAL_A, ...ANALYTICAL_B], english: [...ENGLISH_A.slice(0, 4), ...ENGLISH_B, ...ENGLISH_A.slice(4), ...ENGLISH_C], civil: [...CIVIL.slice(0, 2), ...GG_LESSONS, ...CIVIL.slice(2)] };
 
 // Chapters are renumbered lesson-01, lesson-02 …; a quick review becomes "review".
 function buildTopic(lessons: NoteLesson[]): NoteLesson[] {

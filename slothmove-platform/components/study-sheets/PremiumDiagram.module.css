@@ -4,7 +4,7 @@
   padding: 18px 18px 20px;
   border: 1px solid color-mix(in srgb, var(--sl-maroon) 18%, #fff);
   border-radius: 18px;
-  background: linear-gradient(180deg, #fbfcff, color-mix(in srgb, var(--sl-maroon) 5%, #fff));
+  background: var(--diagram-bg, linear-gradient(180deg, #fbfcff, color-mix(in srgb, var(--sl-maroon) 5%, #fff)));
 }
 .head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin-bottom: 14px; }
 .badge {

@@ -100,7 +100,7 @@ export function KpCourseHomeClient({ miniMocks, subjects }: { miniMocks: KpSet[]
               <li><strong>{miniMocks.length}</strong> Mini Mock</li>
               <li><strong>{topicSets.length}</strong> ชุดรายวิชา</li>
               <li><strong>{subjects.reduce((total, subject) => total + subject.lessonCount, 0)}</strong> บทโน้ต</li>
-              <li><strong>60%</strong> เกณฑ์ผ่าน</li>
+              <li><strong>60/50/60%</strong> ผ่านรายวิชา</li>
             </ul>
           </div>
 
