@@ -175,18 +175,18 @@
       "position": 10,
       "category": "การมีส่วนร่วม",
       "topic": "การมีส่วนร่วม",
-      "difficulty": "easy",
-      "prompt": "หน่วยงานให้ประชาชนลงประชามติเลือกรูปแบบโครงการ และสัญญาว่าจะทำตามผลที่ประชาชนตัดสินใจ เป็นการมีส่วนร่วมระดับใดของ IAP2",
+      "difficulty": "medium",
+      "prompt": "หน่วยงานสัญญากับประชาชนว่า \"จะแจ้งข้อมูล รับฟังและรับรู้ข้อกังวล และแจ้งกลับว่าความเห็นมีผลต่อการตัดสินใจอย่างไร\" เป็นคำสัญญาของการมีส่วนร่วมระดับใดของ IAP2",
       "choices": [
-        "Collaborate",
-        "Empower",
+        "Inform",
+        "Consult",
         "Involve",
-        "Consult"
+        "Collaborate"
       ],
       "correctChoiceIndex": 1,
-      "explanation": "ระดับ Empower วางการตัดสินใจสุดท้ายไว้ในมือประชาชน และสัญญาว่าจะดำเนินการตามที่ประชาชนตัดสินใจ Collaborate เป็นตัวลวงเพราะร่วมพัฒนาทางเลือกและเลือกทางออกด้วยกัน แต่หน่วยงานยังเป็นหุ้นส่วนในการตัดสินใจ Involve และ Consult หน่วยงานยังเป็นผู้ตัดสินใจ",
-      "tip": "ประชาชนตัดสินใจเอง = Empower",
-      "sourceRef": "IAP2 International Federation, Spectrum of Public Participation (2018) Public Participation Goal"
+      "explanation": "เป็นคำสัญญาของ Consult คือรับฟังแล้วแจ้งกลับ Inform สัญญาเพียงแจ้งข้อมูล Involve ต้องทำงานร่วมกันเพื่อให้ข้อกังวลสะท้อนอยู่ในทางเลือกโดยตรง และ Collaborate ต้องขอคำแนะนำในการหาทางออกและนำไปใช้ให้มากที่สุด",
+      "tip": "ฟังแล้วแจ้งกลับ = Consult",
+      "sourceRef": "IAP2 International Federation, Spectrum of Public Participation (2018) Promise to the Public"
     }
   ]
 }

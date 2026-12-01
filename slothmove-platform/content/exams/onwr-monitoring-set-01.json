@@ -243,17 +243,17 @@
       "position": 14,
       "category": "OECD DAC",
       "topic": "การติดตามและประเมินผลโครงการ",
-      "difficulty": "easy",
-      "prompt": "ข้อใดไม่ใช่เกณฑ์การประเมินของ OECD DAC",
+      "difficulty": "medium",
+      "prompt": "ระบบสูบน้ำแห่งหนึ่งส่งน้ำให้เกษตรกรได้ครบตามวัตถุประสงค์ แต่ใช้เงินเป็น 2 เท่าของอีกวิธีที่ให้ผลเท่ากันในเวลาเท่ากัน ควรสรุปตามเกณฑ์ OECD DAC อย่างไร",
       "choices": [
-        "ความโปร่งใส (Transparency)",
-        "ความเชื่อมโยง (Coherence)",
-        "ประสิทธิภาพ (Efficiency)",
-        "ผลกระทบ (Impact)"
+        "ผ่านด้าน Effectiveness แต่มีปัญหาด้าน Efficiency",
+        "ผ่านด้าน Efficiency แต่มีปัญหาด้าน Effectiveness",
+        "ผ่านด้าน Impact แต่มีปัญหาด้าน Relevance",
+        "ผ่านด้าน Coherence แต่มีปัญหาด้าน Sustainability"
       ],
       "correctChoiceIndex": 0,
-      "explanation": "DAC มี 6 เกณฑ์ คือ Relevance, Coherence, Effectiveness, Efficiency, Impact และ Sustainability ความโปร่งใสเป็นหลักธรรมาภิบาล จึงไม่ใช่เกณฑ์ DAC ส่วน Coherence ที่หลายคนลังเลเป็นเกณฑ์ที่เพิ่มในปี 2019",
-      "tip": "DAC: R-C-E-E-I-S",
+      "explanation": "ได้ผลตามวัตถุประสงค์คือผ่าน Effectiveness ส่วนการใช้เงินมากกว่าทางเลือกที่ให้ผลเท่ากันเป็นปัญหา Efficiency คู่ที่สลับกันผิดเพราะเอาผลกับทรัพยากรสลับที่ และโจทย์ไม่มีข้อมูลผลระยะยาว ความสอดคล้องกับโครงการอื่น หรือความต่อเนื่องให้สรุป",
+      "tip": "ได้ผล = Effectiveness · คุ้มทรัพยากร = Efficiency",
       "sourceRef": "OECD DAC, Better Criteria for Better Evaluation (2019)"
     },
     {
