@@ -4,6 +4,7 @@ import { Hero } from '@/components/Hero';
 import { ProductShowcase } from '@/components/ProductShowcase';
 import { Why } from '@/components/Why';
 import { FAQ } from '@/components/FAQ';
+import { VocabPromo } from '@/components/vocab/VocabPromo';
 import { Footer } from '@/components/Footer';
 import { FAQ_ITEMS } from '@/lib/faq';
 import { isCourseOpen, VISIBLE_COURSES } from '@/courses/registry';
@@ -66,6 +67,9 @@ export default function PlatformHome() {
       <SiteNav />
       <main id="main-content">
         <Hero />
+        <div style={{ padding: '32px 16px 8px' }}>
+          <VocabPromo from="home" />
+        </div>
         <ProductShowcase />
         <Why />
         <FAQ />

@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import { VocabPromo } from '@/components/vocab/VocabPromo';
 import { useEffect, useState } from 'react';
 import styles from './PoliceCourseHome.module.css';
 import own from './KpCourseHome.module.css';
@@ -168,6 +169,10 @@ export function KpCourseHomeClient({ miniMocks, subjects }: { miniMocks: KpSet[]
             </div>
           </section>
         ) : null}
+
+        <div style={{ margin: '8px 0 36px' }}>
+          <VocabPromo from="kp-home" />
+        </div>
 
         <section className={styles.section} aria-labelledby="subjects">
           <SectionHead id="subjects" kicker="วิชาที่สอบ" title="3 วิชา ภาค ก" meta="แต่ละวิชามีโน้ตสรุปพร้อมกล่อง Premium และข้อสอบรายวิชาพร้อมเฉลย" />

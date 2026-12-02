@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { VocabPromo } from '@/components/vocab/VocabPromo';
 import courseTheme from './CourseTheme.module.css';
 import type { CourseConfig, SubjectMeta } from '@/lib/course-types';
 import type { CourseKnowledgeData } from '@/lib/knowledge-types';
@@ -293,6 +294,12 @@ function PoliceSubjectLandingPage({
           outline={localDetails?.outline}
           sheetTitle={localDetails?.sheetTitle}
         />
+
+        {subject.id === 'english' && (
+          <div style={{ margin: '28px 0 8px' }}>
+            <VocabPromo from={`${course.id}-english`} />
+          </div>
+        )}
 
         <section className="police-subject-exam-section">
           <div className="police-subject-section-heading">
