@@ -5,6 +5,10 @@ import type { SarabanLesson as NoteLesson } from '../sarabanLessonData';
 // - OECD DAC "Better Criteria for Better Evaluation: Revised Evaluation Criteria Definitions and Principles for Use" (2019):
 //   6 เกณฑ์ relevance · coherence (เพิ่มใหม่) · effectiveness · efficiency · impact · sustainability
 //   อนุมัติโดย EvalNet 20 พ.ย. 2019 และ DAC รับรอง 10 ธ.ค. 2019 (oecd.org, สำเนา mfat.govt.nz, mofa.go.jp)
+// - ตรวจ 2 ธ.ค. 2569: OECD DAC 2019 ข้อ 2.1 para 12 (accountability, learning) และนิยาม Effectiveness (differential results across groups)
+//   สำเนา MFAT https://www.mfat.govt.nz/assets/Aid-Prog-docs/Tools-and-guides/OECD-DAC-Better-Criteria-for-Better-Evaluation-Revised-Evaluation-Criteria-Definitions-and-Principles-for-Use.pdf
+//   (ต้นฉบับ https://www.oecd.org/en/publications/better-criteria-for-better-evaluation_15a9c26b-en.html) ·
+//   Kirkpatrick Level 2 รวม confidence และ commitment https://www.kirkpatrickpartners.com/the-kirkpatrick-model/
 // - ตำราประเมินผลมาตรฐาน: Tyler (objectives-based), Scriven (formative/summative, goal-free), Stake (countenance/responsive; soup analogy),
 //   Stufflebeam (CIPP และการตัดสินใจ 4 แบบ), Provus (discrepancy), Kirkpatrick (4 levels), Phillips (ROI level 5),
 //   Patton (utilization-focused), Denzin (triangulation 4 แบบ), PMI (earned value: SPI, CPI)
@@ -325,7 +329,7 @@ export const LESSONS: NoteLesson[] = [
         type: 'diagram',
         title: 'Kirkpatrick 4 ระดับ + ROI ของ Phillips',
         explain: [
-          '**Kirkpatrick** ใช้ประเมินโครงการฝึกอบรม ซึ่งในงานน้ำมีบ่อย เช่น อบรมเจ้าหน้าที่ใช้แบบจำลองน้ำ อบรมกลุ่มผู้ใช้น้ำ ระดับยิ่งสูงยิ่งวัดยากแต่ยิ่งมีคุณค่า ระดับ 1 วัด**ความพึงพอใจ**ทันทีหลังจบ · ระดับ 2 วัด**ความรู้ทักษะที่เพิ่ม** มักใช้ pre-test/post-test · ระดับ 3 วัด**การนำไปใช้ในงาน** ต้องรอเวลาและให้หัวหน้าหรือผู้ร่วมงานสังเกต · ระดับ 4 วัด**ผลต่อองค์กร**',
+          '**Kirkpatrick** ใช้ประเมินโครงการฝึกอบรม ซึ่งในงานน้ำมีบ่อย เช่น อบรมเจ้าหน้าที่ใช้แบบจำลองน้ำ อบรมกลุ่มผู้ใช้น้ำ ระดับยิ่งสูงยิ่งวัดยากแต่ยิ่งมีคุณค่า ระดับ 1 วัด**ความพึงพอใจ**ทันทีหลังจบ · ระดับ 2 วัด**ความรู้ทักษะที่เพิ่ม** มักใช้ pre-test/post-test และตามแบบ Kirkpatrick ปัจจุบันรวม**ทัศนคติ ความมั่นใจ (confidence) และความตั้งใจจะนำไปใช้ (commitment)** ด้วย ไม่ใช่ระดับ 3 · ระดับ 3 วัด**การนำไปใช้ในงาน** ต้องรอเวลาและให้หัวหน้าหรือผู้ร่วมงานสังเกต · ระดับ 4 วัด**ผลต่อองค์กร**',
           'ระดับ 3 คือ**บุคคล**เปลี่ยนวิธีทำงาน ระดับ 4 คือ**ผลงานของหน่วยงาน**ดีขึ้น เช่น ใช้แบบจำลองพยากรณ์ในงานประจำวัน (3) → ความคลาดเคลื่อนในการแจ้งเตือนน้ำท่วมลดลง (4)',
           '**ROI ของ Phillips** = (ผลประโยชน์สุทธิ ÷ ต้นทุน) × 100 เช่น อบรมใช้ 400,000 บาท ผลประโยชน์แปลงเป็นเงิน 600,000 บาท → (600,000 − 400,000) ÷ 400,000 × 100 = **50%**'
         ],
@@ -481,7 +485,8 @@ export const LESSONS: NoteLesson[] = [
       'DAC 6 เกณฑ์: **Relevance · Coherence · Effectiveness · Efficiency · Impact · Sustainability**',
       '**Coherence** เพิ่มปี 2019 · DAC รับรอง **10 ธ.ค. 2019**',
       'Relevance ทำสิ่งที่ถูกต้องไหม · Coherence **เข้ากับโครงการอื่น**ไหม',
-      '**Effectiveness** ได้ตามเป้า · **Efficiency** คุ้มทรัพยากรและทันเวลา',
+      '**Effectiveness** ได้ตามเป้า รวม**ผลที่ต่างกันระหว่างกลุ่ม** (differential results) · **Efficiency** คุ้มทรัพยากรและทันเวลา',
+      'เกณฑ์ DAC ใช้เพื่อ **ความรับผิดรับชอบ** (รวมให้ข้อมูลแก่สาธารณะ) และ**การเรียนรู้** (ป้อนข้อค้นพบและบทเรียนกลับ)',
       '**Impact** ผลระดับสูงกว่า ทั้งบวก ลบ ตั้งใจ ไม่ตั้งใจ · **Sustainability** อยู่ต่อไหม',
       'ไม่จำเป็นต้องใช้ครบ 6 เกณฑ์ทุกครั้ง **เลือกตามคำถามและบริบท** ไม่ใช้แบบกลไก',
       '**3E** = Economy ซื้อถูก · Efficiency ผลต่อทรัพยากร · Effectiveness ได้ตามเป้า',
