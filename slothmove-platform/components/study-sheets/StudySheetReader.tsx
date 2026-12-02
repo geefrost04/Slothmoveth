@@ -38,7 +38,7 @@ function groupSections(sheet: Sheet, sections: StudySheetSection[]): Group[] {
     const groups: Group[] = [];
     for (const section of sections) {
       const part = section.title.match(PART_PREFIX)?.[1];
-      const label = part ? PART_LABEL[part] : undefined;
+      const label = part ? PART_LABEL[part] ?? part : undefined;
       const last = groups[groups.length - 1];
       if (last && last.label === label) last.sections.push(section);
       else groups.push({ label, sections: [section] });
@@ -48,7 +48,13 @@ function groupSections(sheet: Sheet, sections: StudySheetSection[]): Group[] {
   return [{ sections }];
 }
 
-const PART_PREFIX = /^(Grammar|Vocabulary|Conversation|Reading|Tense|Verb|Clause|Small|Other) · /;
+// ก.พ. chapter titles start with a group name and " · "; the group becomes a chapter-list heading and is dropped from the title.
+const KP_GROUPS = [
+  'Grammar', 'Vocabulary', 'Conversation', 'Reading', 'Tense', 'Verb', 'Clause', 'Small', 'Other',
+  'ภาพรวม', 'อนุกรม', 'โอเปอเรชัน', 'คณิตศาสตร์', 'โจทย์ปัญหา', 'ตารางข้อมูล', 'เงื่อนไข', 'ภาษา', 'ทบทวน',
+  'ระเบียบบริหาร', 'บ้านเมืองที่ดี', 'วิธีปฏิบัติราชการ', 'ละเมิด', 'จริยธรรม', 'ความผิดต่อตำแหน่ง', 'สถานการณ์'
+];
+const PART_PREFIX = new RegExp(`^(${KP_GROUPS.join('|')}) · `);
 const PART_LABEL: Record<string, string> = {
   Conversation: 'Conversation · บทสนทนา',
   Vocabulary: 'Vocabulary · คำศัพท์',
@@ -63,7 +69,7 @@ const PART_LABEL: Record<string, string> = {
 
 // Drops the part prefix ("ลักษณะ 54 · ") and moves an English "(…)" tail into a subtitle.
 function displayTitle(title: string) {
-  const main = title.replace(/^(ลักษณะ 54|ระเบียบสำนักนายกฯ|Grammar|Vocabulary|Conversation|Reading|Tense|Verb|Clause|Small|Other) · /, '');
+  const main = title.replace(/^(ลักษณะ 54|ระเบียบสำนักนายกฯ) · /, '').replace(PART_PREFIX, '');
   const english = main.match(/^(.*?)\s*\(([A-Za-z][^)]*)\)\s*$/);
   return english ? { main: thaiWrap(english[1]), english: english[2] } : { main: thaiWrap(main), english: '' };
 }

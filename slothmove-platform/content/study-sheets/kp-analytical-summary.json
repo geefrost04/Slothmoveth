@@ -10,13 +10,13 @@
     "content_format": "lesson",
     "version": 1,
     "status": "published",
-    "section_count": 13,
-    "chapter_count": 13,
+    "section_count": 29,
+    "chapter_count": 29,
     "intro_md": "# วิธีใช้โน้ตนี้\n\n* เนื้อหาสำหรับการสอบวัดความรู้ความสามารถทั่วไป (ภาค ก) ระดับปริญญาตรี ของสำนักงาน ก.พ.: อนุกรม โอเปอเรชัน โจทย์ปัญหา ตารางข้อมูล เงื่อนไขสัญลักษณ์ เงื่อนไขภาษา อุปมาอุปไมย และบทความ\n* อ่าน **\"เข้าใจก่อนจำ\"** แล้วจำกล่อง **\"ต้องจำ\"** จากนั้นลองตอบ **\"ปิดหน้าจอ แล้วตอบ\"** ท้ายบท",
     "references_md": "## ขอบเขตเนื้อหา\n\n- การสอบวัดความรู้ความสามารถทั่วไป (ภาค ก) ระดับปริญญาตรี ของสำนักงาน ก.พ.\n- เนื้อหาและตัวอย่างทั้งหมดเขียนโดย SlothMove ไม่ใช่ข้อสอบจริงของสำนักงาน ก.พ.",
     "recommended_renderer": "lesson",
     "metadata": {},
-    "updated_at": "2026-12-01T12:37:09.957Z"
+    "updated_at": "2026-12-02T07:02:42.095Z"
   },
   "sections": [
     {
@@ -25,10 +25,10 @@
       "section_type": "chapter",
       "chapter_no": 1,
       "slug": "lesson-01",
-      "title": "อนุกรมพื้นฐาน",
+      "title": "ภาพรวม · ข้อสอบคิดวิเคราะห์",
       "sort_order": 1,
       "visual_placeholders": [],
-      "content_md": "# อนุกรมพื้นฐาน\n\nดูทิศก่อน · สม่ำเสมอให้**ลบ** · พุ่งหรือหดให้**หาร** · ขึ้นลงสลับให้**แยกคี่คู่**แล้วนับช่องว่าง · กฎต้องตรงทุกพจน์"
+      "content_md": "# ภาพรวม · ข้อสอบคิดวิเคราะห์\n\nแยกให้ออกว่าโจทย์เป็นเรื่องอะไร ใช้ก้าวแรกของเรื่องนั้น ติดนานให้ข้าม และแทนคำตอบกลับก่อนตอบ"
     },
     {
       "id": "kp-analytical-summary-lesson-02",
@@ -36,10 +36,10 @@
       "section_type": "chapter",
       "chapter_no": 2,
       "slug": "lesson-02",
-      "title": "อนุกรมหลายชั้นและบวกสะสม",
+      "title": "อนุกรม · บวกลบคงที่",
       "sort_order": 2,
       "visual_placeholders": [],
-      "content_md": "# อนุกรมหลายชั้นและบวกสะสม\n\n**ลบ ดู ลบอีก บวกย้อน** · ชั้น 1 อาจเป็นการคูณ จำนวนเฉพาะ หรือกำลังสอง · ผลต่างเหมือนตัวอนุกรมให้**บวกสองตัวหน้า** · ไม่ตรงลองสามตัว"
+      "content_md": "# อนุกรม · บวกลบคงที่\n\nลบทุกคู่ด้วยตัวหลัง − ตัวหน้า ได้เท่ากันก็ต่อด้วยเลขนั้น ช่องว่างกลางให้เช็กทั้งสองฝั่ง"
     },
     {
       "id": "kp-analytical-summary-lesson-03",
@@ -47,10 +47,10 @@
       "section_type": "chapter",
       "chapter_no": 3,
       "slug": "lesson-03",
-      "title": "อนุกรมผสม",
+      "title": "อนุกรม · คูณหารคงที่",
       "sort_order": 3,
       "visual_placeholders": [],
-      "content_md": "# อนุกรมผสม\n\nใช้ลำดับเดิมทุกข้อ: **รูปร่าง สลับ ลบ หาร บวกสะสม กำลัง ผสม** · เศษส่วนแยกแถว · ตัวอักษรแปลงเป็นเลข · ตรวจกฎกับทุกพจน์"
+      "content_md": "# อนุกรม · คูณหารคงที่\n\nโตหรือหดเป็นเท่าตัวให้หาร ได้เลขเดิมก็คูณต่อ เครื่องหมายสลับคือคูณติดลบ ตัวคูณ 2, 3, 4 ให้ต่อด้วย 5"
     },
     {
       "id": "kp-analytical-summary-lesson-04",
@@ -58,10 +58,10 @@
       "section_type": "chapter",
       "chapter_no": 4,
       "slug": "lesson-04",
-      "title": "โอเปอเรชัน",
+      "title": "อนุกรม · สองชุดสลับ",
       "sort_order": 4,
       "visual_placeholders": [],
-      "content_md": "# โอเปอเรชัน\n\nบอกกฎให้**แทนตรงตำแหน่ง** · ไม่บอกกฎให้เทียบ**ผลบวก ผลคูณ กำลังสอง** แล้วตรวจทุกคู่ · ผลใหญ่แปลกลอง**เขียนต่อกัน** · คูณหารก่อนบวกลบ"
+      "content_md": "# อนุกรม · สองชุดสลับ\n\nขึ้นลงสลับให้แยกคี่คู่ นับตำแหน่ง ? ก่อนต่อ ถ้าแยกแล้วไม่เห็นกฎ ให้ดูสองการกระทำสลับกัน"
     },
     {
       "id": "kp-analytical-summary-lesson-05",
@@ -69,10 +69,10 @@
       "section_type": "chapter",
       "chapter_no": 5,
       "slug": "lesson-05",
-      "title": "ร้อยละ กำไร ส่วนลด ดอกเบี้ย",
+      "title": "อนุกรม · หลายชั้น",
       "sort_order": 5,
       "visual_placeholders": [],
-      "content_md": "# ร้อยละ กำไร ส่วนลด ดอกเบี้ย\n\n**ส่วน = ร้อยละ × ฐาน** · หาฐานให้เจอก่อน · กำไรหารทุน · ย้อนหาทุนให้**หารตัวคูณ** · ลดซ้อนให้คูณ · ดอกเบี้ยทบต้นคูณทีละปี"
+      "content_md": "# อนุกรม · หลายชั้น\n\nลบแล้วไม่เท่าให้ลบอีกชั้นหรือดูว่าแถวผลต่างคุ้นตา แล้วบวกย้อนขึ้นทีละชั้นจนถึงอนุกรม"
     },
     {
       "id": "kp-analytical-summary-lesson-06",
@@ -80,10 +80,10 @@
       "section_type": "chapter",
       "chapter_no": 6,
       "slug": "lesson-06",
-      "title": "อัตราส่วนและค่าเฉลี่ย",
+      "title": "อนุกรม · ผสมและยกกำลัง",
       "sort_order": 6,
       "visual_placeholders": [],
-      "content_md": "# อัตราส่วนและค่าเฉลี่ย\n\nอัตราส่วนหา **1 ส่วน** · รวมอัตราส่วนทำตัวกลางให้เท่า · คน-วันเป็น**ผกผัน** · ค่าเฉลี่ยเปลี่ยนเป็น**ผลรวม**ทุกครั้ง"
+      "content_md": "# อนุกรม · ผสมและยกกำลัง\n\nลบหารไม่เจอ ให้ลองคูณแล้วบวก บวกสองหรือสามตัวหน้า หรือเขียนเป็นกำลังแล้วดูส่วนเกิน"
     },
     {
       "id": "kp-analytical-summary-lesson-07",
@@ -91,10 +91,10 @@
       "section_type": "chapter",
       "chapter_no": 7,
       "slug": "lesson-07",
-      "title": "โจทย์ปัญหา",
+      "title": "อนุกรม · เศษส่วนและตัวอักษร",
       "sort_order": 7,
       "visual_placeholders": [],
-      "content_md": "# โจทย์ปัญหา\n\nจำแบบจากคำสัญญาณ · อายุให้เด็กเป็น **x** · งานคิดเป็น **1/n** · สวนบวก ไล่ลบ · วงปิดไม่ + 1 · แบ่งใช้ **ห.ร.ม.** พร้อมกันใช้ **ค.ร.น.**"
+      "content_md": "# อนุกรม · เศษส่วนและตัวอักษร\n\nเศษส่วนแยกแถวบนล่างและห้ามทอน ตัวอักษรแปลงเป็นลำดับก่อน แล้วใช้วิธีอนุกรมเดิม"
     },
     {
       "id": "kp-analytical-summary-lesson-08",
@@ -102,10 +102,10 @@
       "section_type": "chapter",
       "chapter_no": 8,
       "slug": "lesson-08",
-      "title": "ตารางข้อมูล",
+      "title": "โอเปอเรชัน · แทนค่าและเติมเครื่องหมาย",
       "sort_order": 8,
       "visual_placeholders": [],
-      "content_md": "# ตารางข้อมูล\n\nอ่าน**ชื่อ หน่วย แถวรวม** · เพิ่มเป็น % หาร**ค่าเดิม** · สัดส่วนหาร**ผลรวม** · อัตรารวมให้รวมก่อนหาร · ไม่มีในตารางคือ**ข้อมูลไม่พอ**"
+      "content_md": "# โอเปอเรชัน · แทนค่าและเติมเครื่องหมาย\n\nจับ a กับ b ให้ตรงตำแหน่ง ทำในวงเล็บก่อน แล้วคูณหารก่อนบวกลบ"
     },
     {
       "id": "kp-analytical-summary-lesson-09",
@@ -113,10 +113,10 @@
       "section_type": "chapter",
       "chapter_no": 9,
       "slug": "lesson-09",
-      "title": "เงื่อนไขสัญลักษณ์",
+      "title": "โอเปอเรชัน · หากฎจากตัวอย่าง",
       "sort_order": 9,
       "visual_placeholders": [],
-      "content_md": "# เงื่อนไขสัญลักษณ์\n\nกลับด้านให้**ทางเดียวกัน** ต่อด้วย**ตัวร่วม** · มี > ได้ **>** มีแต่ ≥ ได้ **≥** · คนละกิ่งเทียบไม่ได้ · แน่นอน = ถูก ส่วนขัดและยังไม่แน่ = **ไม่ถูก**"
+      "content_md": "# โอเปอเรชัน · หากฎจากตัวอย่าง\n\nเทียบกับผลบวกผลคูณก่อน หาส่วนที่ขาดหรือเกิน แล้วตรวจกฎกับทุกคู่ก่อนแทนค่า"
     },
     {
       "id": "kp-analytical-summary-lesson-10",
@@ -124,10 +124,10 @@
       "section_type": "chapter",
       "chapter_no": 10,
       "slug": "lesson-10",
-      "title": "เงื่อนไขภาษา",
+      "title": "คณิตศาสตร์ · ร้อยละ",
       "sort_order": 10,
       "visual_placeholders": [],
-      "content_md": "# เงื่อนไขภาษา\n\n**ทุก** วงในวง ย้อนไม่ได้ · **บาง** อย่างน้อยหนึ่ง · **ไม่มี** วงแยก · **ถ้า-แล้ว** ไปหน้า หรือย้อนพร้อมปฏิเสธ · จับคู่**ตีตาราง** · ลำดับวางตัวตายตัวก่อน · หลายแบบให้ตอบสิ่งที่**จริงทุกแบบ**"
+      "content_md": "# คณิตศาสตร์ · ร้อยละ\n\nใช้สูตร ส่วน = ร้อยละ × ฐาน หาให้ถูกว่าฐานคืออะไร เพิ่มหรือลดกี่เปอร์เซ็นต์ให้หารค่าเดิม"
     },
     {
       "id": "kp-analytical-summary-lesson-11",
@@ -135,10 +135,10 @@
       "section_type": "chapter",
       "chapter_no": 11,
       "slug": "lesson-11",
-      "title": "อุปมาอุปไมย",
+      "title": "คณิตศาสตร์ · กำไรขาดทุน",
       "sort_order": 11,
       "visual_placeholders": [],
-      "content_md": "# อุปมาอุปไมย\n\nแต่ง**ประโยคเชื่อม**ก่อน ใส่ทุกตัวเลือกในประโยคเดิม · ตัดคู่ที่แค่**เกี่ยวกัน** คู่ที่**สลับลำดับ** และคู่ที่**ทิศกลับ** · แยกส่วนประกอบกับชนิด ระดับกับตรงข้าม"
+      "content_md": "# คณิตศาสตร์ · กำไรขาดทุน\n\nกำไรขาดทุนหารด้วยทุนเสมอ รู้ราคาขายแล้วหาทุนให้หารด้วย 1 บวกหรือลบร้อยละ"
     },
     {
       "id": "kp-analytical-summary-lesson-12",
@@ -146,10 +146,10 @@
       "section_type": "chapter",
       "chapter_no": 12,
       "slug": "lesson-12",
-      "title": "อ่านบทความสั้น",
+      "title": "คณิตศาสตร์ · ส่วนลด",
       "sort_order": 12,
       "visual_placeholders": [],
-      "content_md": "# อ่านบทความสั้น\n\nอ่านคำถามก่อน · ใจความ**คลุมทั้งเรื่อง** ดูหลัง แต่ ดังนั้น ควร · **ชี้หลักฐานได้ = สรุปได้** · ทุก เสมอ แน่นอน ที่บทความไม่ได้พูด = สรุปเกิน · แยกผู้เขียนออกจากคนในเรื่อง"
+      "content_md": "# คณิตศาสตร์ · ส่วนลด\n\nส่วนลดคิดจากราคาป้าย ลดซ้อนให้คูณตัวคูณต่อกัน และโจทย์ตั้งราคาแล้วลดให้ตั้งทุนเป็น 100"
     },
     {
       "id": "kp-analytical-summary-lesson-13",
@@ -157,10 +157,186 @@
       "section_type": "chapter",
       "chapter_no": 13,
       "slug": "lesson-13",
-      "title": "การใช้ภาษา",
+      "title": "คณิตศาสตร์ · ดอกเบี้ย",
       "sort_order": 13,
       "visual_placeholders": [],
-      "content_md": "# การใช้ภาษา\n\nเรียงข้อความ: **ตัวเปิด → รอยต่อ → สรุป** · ประธานต้องมีภาคแสดง · **เพราะ** นำเหตุ **จึง** นำผล **แต่** สวนทาง **ถ้า** เงื่อนไข · ตระหนักไม่ใช่ตระหนก · กำกวมอ่านได้สองแบบ ฟุ่มเฟือยตัดได้"
+      "content_md": "# คณิตศาสตร์ · ดอกเบี้ย\n\nคงต้นใช้ ต้น × อัตรา × ปี เดือนให้หาร 12 ทบต้นคูณ 1 บวกอัตราทีละปี"
+    },
+    {
+      "id": "kp-analytical-summary-lesson-14",
+      "sheet_id": "kp-analytical-summary",
+      "section_type": "chapter",
+      "chapter_no": 14,
+      "slug": "lesson-14",
+      "title": "คณิตศาสตร์ · อัตราส่วนและสัดส่วน",
+      "sort_order": 14,
+      "visual_placeholders": [],
+      "content_md": "# คณิตศาสตร์ · อัตราส่วนและสัดส่วน\n\nอัตราส่วนให้หา 1 ส่วนก่อนแล้วคูณกลับ รวมอัตราส่วนให้ทำตัวกลางให้เท่ากัน สัดส่วนผกผันใช้ คน × วัน"
+    },
+    {
+      "id": "kp-analytical-summary-lesson-15",
+      "sheet_id": "kp-analytical-summary",
+      "section_type": "chapter",
+      "chapter_no": 15,
+      "slug": "lesson-15",
+      "title": "คณิตศาสตร์ · ค่าเฉลี่ย",
+      "sort_order": 15,
+      "visual_placeholders": [],
+      "content_md": "# คณิตศาสตร์ · ค่าเฉลี่ย\n\nเปลี่ยนค่าเฉลี่ยเป็นผลรวมก่อนเสมอ แล้วบวกลบผลรวม สองกลุ่มคนไม่เท่ากันให้รวมก่อนหาร"
+    },
+    {
+      "id": "kp-analytical-summary-lesson-16",
+      "sheet_id": "kp-analytical-summary",
+      "section_type": "chapter",
+      "chapter_no": 16,
+      "slug": "lesson-16",
+      "title": "โจทย์ปัญหา · อายุและขาสัตว์",
+      "sort_order": 16,
+      "visual_placeholders": [],
+      "content_md": "# โจทย์ปัญหา · อายุและขาสัตว์\n\nอายุให้คนอายุน้อยเป็น x และทุกคนแก่ขึ้นเท่ากัน ขาสัตว์ให้สมมติ 2 ขาหมดแล้วหารขาที่ขาดด้วย 2"
+    },
+    {
+      "id": "kp-analytical-summary-lesson-17",
+      "sheet_id": "kp-analytical-summary",
+      "section_type": "chapter",
+      "chapter_no": 17,
+      "slug": "lesson-17",
+      "title": "โจทย์ปัญหา · งานและคน-วัน",
+      "sort_order": 17,
+      "visual_placeholders": [],
+      "content_md": "# โจทย์ปัญหา · งานและคน-วัน\n\nทำเสร็จใน n วันคือวันละ 1/n ช่วยกันให้บวก ระบายให้ลบ เปลี่ยนคนกลางทางให้คิดงานที่เหลือเป็นคน-วัน"
+    },
+    {
+      "id": "kp-analytical-summary-lesson-18",
+      "sheet_id": "kp-analytical-summary",
+      "section_type": "chapter",
+      "chapter_no": 18,
+      "slug": "lesson-18",
+      "title": "โจทย์ปัญหา · ความเร็ว",
+      "sort_order": 18,
+      "visual_placeholders": [],
+      "content_md": "# โจทย์ปัญหา · ความเร็ว\n\nระยะทาง = ความเร็ว × เวลา แปลงหน่วยให้ตรง สวนกันบวก ไล่กันลบ ไปกลับใช้ระยะรวมหารเวลารวม"
+    },
+    {
+      "id": "kp-analytical-summary-lesson-19",
+      "sheet_id": "kp-analytical-summary",
+      "section_type": "chapter",
+      "chapter_no": 19,
+      "slug": "lesson-19",
+      "title": "โจทย์ปัญหา · นับจำนวน",
+      "sort_order": 19,
+      "visual_placeholders": [],
+      "content_md": "# โจทย์ปัญหา · นับจำนวน\n\nจับมือใช้ n(n − 1) ÷ 2 ปักเสาทางตรงบวก 1 รอบวงไม่บวก เซตหักส่วนซ้อน ยาวสุดใช้ ห.ร.ม. พร้อมกันใช้ ค.ร.น."
+    },
+    {
+      "id": "kp-analytical-summary-lesson-20",
+      "sheet_id": "kp-analytical-summary",
+      "section_type": "chapter",
+      "chapter_no": 20,
+      "slug": "lesson-20",
+      "title": "ตารางข้อมูล · อ่านตารางและร้อยละเปลี่ยน",
+      "sort_order": 20,
+      "visual_placeholders": [],
+      "content_md": "# ตารางข้อมูล · อ่านตารางและร้อยละเปลี่ยน\n\nอ่านชื่อ หน่วย แถวรวมก่อน เพิ่มเป็นร้อยละให้หารค่าเดิม และอย่านับแถวรวมเป็นสมาชิก"
+    },
+    {
+      "id": "kp-analytical-summary-lesson-21",
+      "sheet_id": "kp-analytical-summary",
+      "section_type": "chapter",
+      "chapter_no": 21,
+      "slug": "lesson-21",
+      "title": "ตารางข้อมูล · สัดส่วนและข้อมูลไม่พอ",
+      "sort_order": 21,
+      "visual_placeholders": [],
+      "content_md": "# ตารางข้อมูล · สัดส่วนและข้อมูลไม่พอ\n\nสัดส่วนหารผลรวมกลุ่มเดียวกัน ร้อยละลบกันได้จุดร้อยละ อัตรารวมให้รวมก่อนหาร สิ่งที่ไม่มีในตารางตอบว่าข้อมูลไม่พอ"
+    },
+    {
+      "id": "kp-analytical-summary-lesson-22",
+      "sheet_id": "kp-analytical-summary",
+      "section_type": "chapter",
+      "chapter_no": 22,
+      "slug": "lesson-22",
+      "title": "เงื่อนไข · สัญลักษณ์",
+      "sort_order": 22,
+      "visual_placeholders": [],
+      "content_md": "# เงื่อนไข · สัญลักษณ์\n\nกลับเครื่องหมายให้ชี้ทางเดียวกัน ต่อสายผ่านตัวร่วม มี > ในสายได้ > มีแต่ ≥ ได้ ≥ คนละกิ่งเทียบไม่ได้"
+    },
+    {
+      "id": "kp-analytical-summary-lesson-23",
+      "sheet_id": "kp-analytical-summary",
+      "section_type": "chapter",
+      "chapter_no": 23,
+      "slug": "lesson-23",
+      "title": "เงื่อนไข · ทุก บาง ไม่มี ถ้า",
+      "sort_order": 23,
+      "visual_placeholders": [],
+      "content_md": "# เงื่อนไข · ทุก บาง ไม่มี ถ้า\n\nทุกคือวงเล็กในวงใหญ่ กลับด้านไม่ได้ บางคืออย่างน้อยหนึ่ง ถ้า...แล้ว ใช้ตามลูกศรหรือย้อนพร้อมปฏิเสธ"
+    },
+    {
+      "id": "kp-analytical-summary-lesson-24",
+      "sheet_id": "kp-analytical-summary",
+      "section_type": "chapter",
+      "chapter_no": 24,
+      "slug": "lesson-24",
+      "title": "เงื่อนไข · จับคู่และจัดลำดับ",
+      "sort_order": 24,
+      "visual_placeholders": [],
+      "content_md": "# เงื่อนไข · จับคู่และจัดลำดับ\n\nวาดช่องหรือตาราง วางตัวตายตัวก่อน แล้วตอบสิ่งที่จริงทุกแบบ"
+    },
+    {
+      "id": "kp-analytical-summary-lesson-25",
+      "sheet_id": "kp-analytical-summary",
+      "section_type": "chapter",
+      "chapter_no": 25,
+      "slug": "lesson-25",
+      "title": "ภาษา · อุปมาอุปไมย",
+      "sort_order": 25,
+      "visual_placeholders": [],
+      "content_md": "# ภาษา · อุปมาอุปไมย\n\nแต่งประโยคเชื่อมที่เจาะจง ใส่ทุกตัวเลือก แล้วตรวจลำดับซ้ายขวา"
+    },
+    {
+      "id": "kp-analytical-summary-lesson-26",
+      "sheet_id": "kp-analytical-summary",
+      "section_type": "chapter",
+      "chapter_no": 26,
+      "slug": "lesson-26",
+      "title": "ภาษา · อ่านบทความสั้น",
+      "sort_order": 26,
+      "visual_placeholders": [],
+      "content_md": "# ภาษา · อ่านบทความสั้น\n\nอ่านคำถามก่อน เลือกเฉพาะข้อที่ชี้หลักฐานในบทความได้ ระวังตัวลวง 4 แบบ"
+    },
+    {
+      "id": "kp-analytical-summary-lesson-27",
+      "sheet_id": "kp-analytical-summary",
+      "section_type": "chapter",
+      "chapter_no": 27,
+      "slug": "lesson-27",
+      "title": "ภาษา · เรียงข้อความ",
+      "sort_order": 27,
+      "visual_placeholders": [],
+      "content_md": "# ภาษา · เรียงข้อความ\n\nหาตัวเปิดที่ยืนได้เอง แล้วต่อรอยด้วยประธานกับภาคแสดง คำคู่ และคำอ้างถึง"
+    },
+    {
+      "id": "kp-analytical-summary-lesson-28",
+      "sheet_id": "kp-analytical-summary",
+      "section_type": "chapter",
+      "chapter_no": 28,
+      "slug": "lesson-28",
+      "title": "ภาษา · เติมคำและใช้คำ",
+      "sort_order": 28,
+      "visual_placeholders": [],
+      "content_md": "# ภาษา · เติมคำและใช้คำ\n\nดูว่าสองฝั่งเป็นเหตุ ผล ขัด หรือเงื่อนไข ใช้คำให้แปลก่อนแล้วแทนกลับ"
+    },
+    {
+      "id": "kp-analytical-summary-lesson-29",
+      "sheet_id": "kp-analytical-summary",
+      "section_type": "chapter",
+      "chapter_no": 29,
+      "slug": "lesson-29",
+      "title": "ทบทวน · สูตรและวิธีลัด",
+      "sort_order": 29,
+      "visual_placeholders": [],
+      "content_md": "# ทบทวน · สูตรและวิธีลัด\n\nทวนสูตร ลำดับคิด และกับดัก ติดข้อไหนให้ข้ามก่อน และแทนคำตอบกลับก่อนตอบ"
     }
   ],
   "assets": []
