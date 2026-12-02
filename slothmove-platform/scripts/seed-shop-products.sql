@@ -26,4 +26,23 @@ on conflict (id) do update set
   type = excluded.type,
   metadata = public.products.metadata || excluded.metadata;
 
+
+-- สรุป สทนช. ฉบับเต็ม (applied 2026-12-02, file shop-files/onwr-full.pdf)
+insert into public.products (id, title, description, price, type, metadata, is_published)
+values (
+  'sheet_onwr_full',
+  'สรุปเตรียมสอบ สทนช. นักวิเคราะห์นโยบายและแผน ฉบับเต็ม',
+  'ชีท PDF 222 หน้า ครบ 9 หัวข้อตามประกาศรับสมัคร และสอบสัมภาษณ์',
+  14900, -- satang (149 THB); keep in step with priceThb in lib/shop.ts
+  'sheet',
+  '{"access_type":"paid","currency":"thb","shop_slug":"onwr-full"}'::jsonb,
+  true
+)
+on conflict (id) do update set
+  title = excluded.title,
+  description = excluded.description,
+  price = excluded.price,
+  type = excluded.type,
+  metadata = public.products.metadata || excluded.metadata;
+
 commit;
