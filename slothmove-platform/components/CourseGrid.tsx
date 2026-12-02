@@ -55,8 +55,8 @@ export function CourseGrid({ previewOnly = false }: { previewOnly?: boolean }) {
         <div className="home-section-header">
           <div>
             <div className="section-label">เลือกเส้นทาง</div>
-            <h2 className="section-title">{previewOnly ? 'เริ่มจากสนามที่เปิดอยู่' : 'สนามฝึกทั้งหมด'}</h2>
-            <p className="section-subtitle">เริ่มฝึกกับสายตำรวจได้ทันที ส่วนคอร์ส ก.พ. กำลังเตรียมเปิดในลำดับถัดไป</p>
+            {previewOnly ? <h2 className="section-title">เริ่มจากสนามที่เปิดอยู่</h2> : <h1 className="section-title">สนามสอบทั้งหมด</h1>}
+            <p className="section-subtitle">ข้อสอบพร้อมเฉลยและโน้ตสรุปฟรี 5 สนาม เลือกสนามที่กำลังเตรียมตัวได้เลย</p>
           </div>
           {previewOnly ? (
             <Link

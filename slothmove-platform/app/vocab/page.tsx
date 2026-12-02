@@ -7,8 +7,9 @@ import styles from '@/components/vocab/Vocab.module.css';
 
 export const metadata: Metadata = buildMetadata({
   title: 'การ์ดคำศัพท์อังกฤษ 3,000 คำ พร้อมเสียงอ่าน',
-  description: 'ฝึกคำศัพท์ภาษาอังกฤษพื้นฐาน 3,000 คำด้วยการ์ดสุ่มวันละ 10 หรือ 20 ใบ มีประโยคตัวอย่าง คำแปล เสียงอ่าน และแถบความคืบหน้า ใช้ฟรี',
+  description: 'ท่องศัพท์ภาษาอังกฤษพื้นฐาน 3,000 คำ ฟรี เลือกได้ 18 หมวด ท่องรอบละ 10 ใบ ทุกใบมีเสียงอ่าน ประโยคตัวอย่างพร้อมคำแปล และตัวช่วยจำ คำที่ลืมวนกลับมาให้ทวน',
   path: '/vocab',
+  image: '/og/vocab.png',
 });
 
 export default function VocabPage() {

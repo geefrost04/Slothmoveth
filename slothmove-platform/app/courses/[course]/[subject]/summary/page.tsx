@@ -1,8 +1,24 @@
+import type { Metadata } from 'next';
 import { notFound, redirect } from 'next/navigation';
+import { absoluteUrl } from '@/lib/seo';
 import { getCourse, getSubject } from '@/courses/registry';
 import { CourseLayout } from '@/components/course/CourseLayout';
 import { getPublishedStudySheet } from '@/lib/study-sheets';
 import type { StudySheetBundle } from '@/lib/study-sheet-types';
+
+// This index only forwards to the first chapter. Because a parent loading.tsx streams the page, the redirect
+// arrives as a 200 with a meta refresh, so the page also says where the real content is (canonical) and asks
+// search engines not to index this hop.
+export async function generateMetadata({ params }: { params: Promise<{ course: string; subject: string }> }): Promise<Metadata> {
+  const { course: courseId, subject: subjectId } = await params;
+  const subject = getSubject(courseId, subjectId);
+  const first = (await loadBundle(courseId, subjectId))?.sections[0];
+  return {
+    title: subject ? `โน้ตสรุป ${subject.subject.title}` : 'โน้ตสรุป',
+    robots: { index: false, follow: true },
+    alternates: first ? { canonical: absoluteUrl(`/courses/${courseId}/${subjectId}/summary/${first.slug}`) } : undefined
+  };
+}
 
 export default async function StudySheetIndex({ params }: { params: Promise<{ course: string; subject: string }> }) {
   const { course: courseId, subject: subjectId } = await params;
@@ -10,6 +26,15 @@ export default async function StudySheetIndex({ params }: { params: Promise<{ co
   const subject = getSubject(courseId, subjectId);
   if (!course || !subject) notFound();
 
+  const bundle = await loadBundle(courseId, subjectId);
+  const firstSection = bundle?.sections[0];
+  if (!firstSection) {
+    return <CourseLayout course={course}><div className="study-sheet-empty"><h1>ยังไม่มีชีทสรุปที่เผยแพร่</h1><p>กรุณากลับมาตรวจสอบอีกครั้งภายหลัง</p></div></CourseLayout>;
+  }
+  redirect(`/courses/${courseId}/${subjectId}/summary/${firstSection.slug}`);
+}
+
+async function loadBundle(courseId: string, subjectId: string): Promise<StudySheetBundle | null> {
   let bundle: StudySheetBundle | null = null;
   const normalizedSubjectId = subjectId === 'sarabum' ? 'saraban' : subjectId;
 
@@ -56,9 +81,5 @@ export default async function StudySheetIndex({ params }: { params: Promise<{ co
     bundle = await getPublishedStudySheet(courseId, normalizedSubjectId);
   }
 
-  const firstSection = bundle?.sections[0];
-  if (!firstSection) {
-    return <CourseLayout course={course}><div className="study-sheet-empty"><h1>ยังไม่มีชีทสรุปที่เผยแพร่</h1><p>กรุณากลับมาตรวจสอบอีกครั้งภายหลัง</p></div></CourseLayout>;
-  }
-  redirect(`/courses/${courseId}/${subjectId}/summary/${firstSection.slug}`);
+  return bundle;
 }

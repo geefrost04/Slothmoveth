@@ -5,6 +5,8 @@ import { CourseLayout } from '@/components/course/CourseLayout';
 import { StudySheetReader } from '@/components/study-sheets/StudySheetReader';
 import { getPublishedStudySheet } from '@/lib/study-sheets';
 import { buildMetadata } from '@/lib/seo';
+import { localCourse } from '@/lib/localCourses';
+import { getLocalLesson } from '@/components/study-sheets/localLessons';
 import type { StudySheetBundle } from '@/lib/study-sheet-types';
 
 import fs from 'fs';
@@ -139,10 +141,17 @@ export async function generateMetadata({ params }: { params: Promise<{ course: s
   const section = bundle?.sections.find((item: any) => item.slug === sectionSlug);
   if (!bundle || !section) return buildMetadata({ title: 'ไม่พบชีทสรุป', description: 'ไม่พบเนื้อหาที่ต้องการ', path: `/courses/${courseId}/${subjectId}/summary/${sectionSlug}`, noIndex: true });
 
+  // Short title: chapter name (without its chapter-list group, e.g. "คณิตศาสตร์ · ") + subject + exam.
+  // Description: the chapter's own lead line when it has one, so the chapters of a sheet do not share one description.
+  const chapter = section.title.replace(/^[^·]{1,24} · /, '');
+  const exam = localCourse(courseId)?.short ?? 'นายสิบตำรวจ';
+  const subjectName = getSubject(courseId, subjectId)?.subject.title ?? '';
+  const full = `${chapter} · ${subjectName} ${exam}`;
+  const lead = getLocalLesson(courseId, normalizedSubjectId, sectionSlug)?.lead?.replace(/[\u200b\u2060]/g, '');
   return buildMetadata({
-    title: `${section.title} - ${bundle.sheet.title}`,
-    description: bundle.sheet.description,
+    title: full.length <= 58 ? full : `${chapter} · โน้ต${exam}`,
+    description: lead ? `${lead} · ${bundle.sheet.title}` : bundle.sheet.description,
     path: `/courses/${courseId}/${subjectId}/summary/${sectionSlug}`,
-    keywords: ['สอบตำรวจ', subjectId, 'ชีทสรุป', section.title]
+    keywords: [exam, subjectName, 'โน้ตสรุป', chapter]
   });
 }

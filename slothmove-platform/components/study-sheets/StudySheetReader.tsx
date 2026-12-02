@@ -895,8 +895,8 @@ export function StudySheetReader({ bundle, current }: { bundle: StudySheetBundle
       </div>
 
       <article className={styles.printDocument} aria-hidden="true">
-        <SafeMarkdown content={sheet.intro_md} assets={assets} id="print-intro" />
-        {sections.map((section) => (
+        {/* Print copy of the open chapter only. Printing every chapter put the whole sheet into each page's HTML (700 KB+). */}
+        {[current].map((section) => (
           <section key={section.id} className={styles.printSection}>
             {(() => {
               const printLesson = lessonFor(section.slug);
@@ -906,7 +906,6 @@ export function StudySheetReader({ bundle, current }: { bundle: StudySheetBundle
             })()}
           </section>
         ))}
-        <SafeMarkdown content={sheet.references_md} assets={assets} id="print-references" />
       </article>
     </div>
   );

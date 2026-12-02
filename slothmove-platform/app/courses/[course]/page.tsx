@@ -136,7 +136,8 @@ export async function generateMetadata({
   }
 
   return buildMetadata({
-    title: `${course.title} ${course.tagline} ข้อสอบพร้อมเฉลย`,
+    // Short enough for search results (about 60 characters); the agency name lives in the description.
+    title: `${course.id === 'police_admin' ? course.tagline : course.title} ข้อสอบพร้อมเฉลย ฟรี`,
     description: course.meta.description,
     path: `/courses/${course.id}`,
     keywords: [

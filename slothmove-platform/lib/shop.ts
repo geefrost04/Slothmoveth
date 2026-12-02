@@ -52,6 +52,7 @@ export type ShopProduct = {
   forWho: string[];
   faqs: { q: string; a: string }[];
   freeSample?: { label: string; href: string };
+  ogImage?: string; // 1200x630 share image in public/og
 };
 
 export const PRODUCTS: ShopProduct[] = [
@@ -181,7 +182,8 @@ export const PRODUCTS: ShopProduct[] = [
       { q: 'ต้องสมัครสมาชิกไหม', a: 'ต้องเข้าสู่ระบบก่อนซื้อ เพื่อผูกสิทธิ์ดาวน์โหลดไว้กับบัญชีของคุณ' },
       { q: 'ส่งต่อไฟล์ให้เพื่อนได้ไหม', a: 'ขอให้ใช้ส่วนตัว ถ้าเพื่อนอยากได้ ชวนมาซื้อในราคาเดียวกันได้' }
     ],
-    freeSample: { label: 'ลองอ่านโน้ตและทำข้อสอบ สทนช. บนเว็บฟรีก่อน', href: '/courses/onwr' }
+    freeSample: { label: 'ลองอ่านโน้ตและทำข้อสอบ สทนช. บนเว็บฟรีก่อน', href: '/courses/onwr' },
+    ogImage: '/og/shop-onwr-full.png'
   }
 ];
 
