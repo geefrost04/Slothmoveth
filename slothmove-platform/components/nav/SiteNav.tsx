@@ -86,6 +86,15 @@ const COURSE_NAV: Record<string, CourseNavMeta> = {
 const FACEBOOK_URL = 'https://www.facebook.com/profile.php?id=61589670089745';
 const COURSE_LEVEL_PAGES = new Set(['mini-mock', 'mini-drill', 'mock-test', 'leaderboard']);
 
+function CardsIcon() {
+  return (
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <rect x="7" y="4" width="13" height="16" rx="2" />
+      <path d="M4 7v11a2 2 0 0 0 2 2" />
+    </svg>
+  );
+}
+
 function BagIcon() {
   return (
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -225,6 +234,9 @@ export function SiteNav({ course }: { course?: CourseConfig }) {
           <Link href="/courses" className={`${styles.action} ${isActive('/courses') && !course ? styles.current : ''}`}>
             <NavControlIcon type="exam" /><span>สนามสอบ</span>
           </Link>
+          <Link href="/vocab" className={`${styles.action} ${isActive('/vocab') ? styles.current : ''}`}>
+            <CardsIcon /><span>คำศัพท์</span>
+          </Link>
           <Link href="/shop" className={`${styles.action} ${isActive('/shop') ? styles.current : ''}`}>
             <BagIcon /><span>ร้านค้า</span>
           </Link>
@@ -299,6 +311,11 @@ export function SiteNav({ course }: { course?: CourseConfig }) {
           <Link href="/courses">
             <span className={styles.drawerIcon}><NavControlIcon type="exam" /></span>
             <span><strong>สนามสอบทั้งหมด</strong><small>นายสิบตำรวจ · สทนช. · สนามอื่น</small></span>
+            <ArrowIcon />
+          </Link>
+          <Link href="/vocab">
+            <span className={styles.drawerIcon}><CardsIcon /></span>
+            <span><strong>การ์ดคำศัพท์ 3,000 คำ</strong><small>ฟรี รอบละ 10 ใบ มีเสียงอ่าน</small></span>
             <ArrowIcon />
           </Link>
           <Link href="/shop">

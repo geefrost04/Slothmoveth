@@ -10,13 +10,13 @@
     "content_format": "lesson",
     "version": 1,
     "status": "published",
-    "section_count": 20,
-    "chapter_count": 19,
+    "section_count": 26,
+    "chapter_count": 25,
     "intro_md": "# วิธีใช้โน้ตนี้\n\n* เนื้อหาสำหรับการสอบวัดความรู้ความสามารถทั่วไป (ภาค ก) ระดับปริญญาตรี ของสำนักงาน ก.พ.: ไวยากรณ์ คำศัพท์ บทสนทนา และการอ่าน\n* อ่าน **\"เข้าใจก่อนจำ\"** แล้วจำกล่อง **\"ต้องจำ\"** จากนั้นลองตอบ **\"ปิดหน้าจอ แล้วตอบ\"** ท้ายบท",
     "references_md": "## ขอบเขตเนื้อหา\n\n- การสอบวัดความรู้ความสามารถทั่วไป (ภาค ก) ระดับปริญญาตรี ของสำนักงาน ก.พ.\n- เนื้อหาและตัวอย่างทั้งหมดเขียนโดย SlothMove ไม่ใช่ข้อสอบจริงของสำนักงาน ก.พ.",
     "recommended_renderer": "lesson",
     "metadata": {},
-    "updated_at": "2026-12-01T12:37:09.959Z"
+    "updated_at": "2026-12-02T04:23:52.352Z"
   },
   "sections": [
     {
@@ -25,10 +25,10 @@
       "section_type": "chapter",
       "chapter_no": 1,
       "slug": "lesson-01",
-      "title": "แผนสอบอังกฤษและวินิจฉัยตัวเอง",
+      "title": "ภาพรวมข้อสอบอังกฤษ ก.พ.",
       "sort_order": 1,
       "visual_placeholders": [],
-      "content_md": "# แผนสอบอังกฤษและวินิจฉัยตัวเอง\n\nดู**ตัวเลือก**เพื่อแยกชนิดข้อ · เก็บ **13 ข้อแรก** แล้วค่อยทำอ่านยาว · ติดเกิน 1 นาทีให้ข้าม · ใช้ผลวินิจฉัยเลือกบท · อ่านคำชี้แจงก่อนเดา"
+      "content_md": "# ภาพรวมข้อสอบอังกฤษ ก.พ.\n\nข้อสอบมี 4 ส่วน รวมราว 25 ข้อ ดูตัวเลือกก่อนเพื่อรู้ว่าเป็นส่วนไหน แล้วใช้วิธีของส่วนนั้น"
     },
     {
       "id": "kp-english-summary-lesson-02",
@@ -36,10 +36,10 @@
       "section_type": "chapter",
       "chapter_no": 2,
       "slug": "lesson-02",
-      "title": "บทสนทนา: หน้าที่ประโยค",
+      "title": "Conversation · ทักทายและสำนวนสุภาพ",
       "sort_order": 2,
       "visual_placeholders": [],
-      "content_md": "# บทสนทนา: หน้าที่ประโยค\n\nถาม **A กำลังทำอะไร** ก่อน · Could you **ขอร้อง** May I **ขออนุญาต** Shall we **ชวน** · mind ตอบ No เมื่อยอม · ปฏิเสธด้วย I'm afraid หรือ but + เหตุผล · ดูหลังช่องว่ารับหรือปฏิเสธ"
+      "content_md": "# Conversation · ทักทายและสำนวนสุภาพ\n\nขอบคุณตอบ You’re welcome, ขอโทษตอบ That’s all right, ขอร้องตอบ Sure, เสนอตอบ Yes, please และชวนตอบ I’d love to"
     },
     {
       "id": "kp-english-summary-lesson-03",
@@ -47,10 +47,10 @@
       "section_type": "chapter",
       "chapter_no": 3,
       "slug": "lesson-03",
-      "title": "บทสนทนา: คำถามกับคำตอบ",
+      "title": "Conversation · ถามแบบนี้ ตอบแบบนี้",
       "sort_order": 3,
       "visual_placeholders": [],
-      "content_md": "# บทสนทนา: คำถามกับคำตอบ\n\nคำแรกของคำถามบอก**ชนิดคำตอบ** · yes/no ใช้**กริยาช่วยตัวเดิม** · ปฏิเสธและ tag ตอบ**ตามความจริง** · How long นาน How often บ่อย How soon อีกนานไหม · เลือกคำถามโดยดูชนิดข้อมูล ประธาน เวลา และบรรทัดถัดไป"
+      "content_md": "# Conversation · ถามแบบนี้ ตอบแบบนี้\n\nดูคำแรกของคำถาม Yes/No ตอบ Yes หรือ No, Wh- ตอบข้อมูล และ Would you mind ถ้ายินดีให้ตอบ Not at all"
     },
     {
       "id": "kp-english-summary-lesson-04",
@@ -58,10 +58,10 @@
       "section_type": "chapter",
       "chapter_no": 4,
       "slug": "lesson-04",
-      "title": "บทสนทนายาว 5 ช่อง",
+      "title": "Conversation · บทสนทนาตามสถานการณ์",
       "sort_order": 4,
       "visual_placeholders": [],
-      "content_md": "# บทสนทนายาว 5 ช่อง\n\nอ่านทั้งบทหา **ใคร ที่ไหน อยากได้อะไร** · แต่ละช่องดู**บรรทัดหลัง** แล้วบรรทัดก่อน · ตัดผิดบทบาท ผิดชนิดคำตอบ และขัดข้อเท็จจริง · ช่องยากข้ามก่อน แล้วอ่านซ้ำเป็นเรื่องเดียว"
+      "content_md": "# Conversation · บทสนทนาตามสถานการณ์\n\nจำประโยคประจำของแต่ละสถานที่ และอ่านประโยคหลังช่องเสมอ เพราะมักบอกว่าช่องนั้นต้องเป็นอะไร"
     },
     {
       "id": "kp-english-summary-lesson-05",
@@ -69,10 +69,10 @@
       "section_type": "chapter",
       "chapter_no": 5,
       "slug": "lesson-05",
-      "title": "ชนิดคำ ท้ายคำ โครงประโยค",
+      "title": "Vocabulary · เดาศัพท์และคำที่ใช้คู่กัน",
       "sort_order": 5,
       "visual_placeholders": [],
-      "content_md": "# ชนิดคำ ท้ายคำ โครงประโยค\n\nดู**ที่นั่ง**คู่กับ**ท้ายคำ** · the ___ of = noun · หน้านามหรือหลัง be = adj · ขยายกริยาหรือ adj = adv · นับไม่ได้ไม่เติม s และเป็นเอกพจน์ · ปิดส่วนขยายแล้วดูประธานจริง"
+      "content_md": "# Vocabulary · เดาศัพท์และคำที่ใช้คู่กัน\n\nใช้คำสัญญาณ ส่วนของคำ และคำคู่ช่วยเดาศัพท์ แล้วฝึกการ์ดคำศัพท์ทุกวันเพื่อให้รู้คำมากขึ้น"
     },
     {
       "id": "kp-english-summary-lesson-06",
@@ -80,10 +80,10 @@
       "section_type": "chapter",
       "chapter_no": 6,
       "slug": "lesson-06",
-      "title": "Tenses ดูจากคำบอกเวลา",
+      "title": "Tense · ปัจจุบัน",
       "sort_order": 6,
       "visual_placeholders": [],
-      "content_md": "# Tenses ดูจากคำบอกเวลา\n\nหา**คำบอกเวลา** ไม่มีก็ดู**กริยาอีกตัว** · usually V-s · now be V-ing · ago V2 · since has/have V3 · เรื่องก่อนในอดีต had V3 · by + อนาคต will have V3 · หลังคำเชื่อมเวลาใช้ present"
+      "content_md": "# Tense · ปัจจุบัน\n\nหาคำบอกเวลา เป็นประจำใช้ V1 หรือ V-s กำลังเกิดใช้ is/am/are + V-ing และกริยาแสดงสภาพไม่ใช้ -ing"
     },
     {
       "id": "kp-english-summary-lesson-07",
@@ -91,10 +91,10 @@
       "section_type": "chapter",
       "chapter_no": 7,
       "slug": "lesson-07",
-      "title": "Active กับ Passive",
+      "title": "Tense · อดีต",
       "sort_order": 7,
       "visual_placeholders": [],
-      "content_md": "# Active กับ Passive\n\nถามว่า**ใครลงมือ** · ถูกทำ = **be ตามเวลา + V3** · กำลัง being · แล้ว been · หลัง modal ใช้ be + V3 · happen, rise ไม่มี passive · ดูคำหลัง by ก่อนตัดสิน"
+      "content_md": "# Tense · อดีต\n\nจบแล้วและรู้เวลาใช้ V2 ส่วนเรื่องที่กำลังทำในอดีตใช้ was/were + V-ing หลัง while มักเป็นเรื่องยาว หลัง when มักเป็นเรื่องสั้นที่แทรก"
     },
     {
       "id": "kp-english-summary-lesson-08",
@@ -102,10 +102,10 @@
       "section_type": "chapter",
       "chapter_no": 8,
       "slug": "lesson-08",
-      "title": "V-ing, to + V1, V1 และ modal",
+      "title": "Tense · Perfect",
       "sort_order": 8,
       "visual_placeholders": [],
-      "content_md": "# V-ing, to + V1, V1 และ modal\n\nดู**คำหน้าช่อง** · บุพบท → V-ing · modal, let, make → **V1** · decide, plan → **to V1** · enjoy, avoid → V-ing · ask, allow + คน + to V1 · remember, stop ดูว่าทำแล้วหรือยัง"
+      "content_md": "# Tense · Perfect\n\nsince, for, already, yet, ever ใช้ have/has + V3 ส่วน ago, yesterday ใช้ V2 และถ้าเรื่องหนึ่งเกิดก่อนอีกเรื่องในอดีตใช้ had + V3"
     },
     {
       "id": "kp-english-summary-lesson-09",
@@ -113,10 +113,10 @@
       "section_type": "chapter",
       "chapter_no": 9,
       "slug": "lesson-09",
-      "title": "Relative และ wh-clause",
+      "title": "Tense · อนาคต",
       "sort_order": 9,
       "visual_placeholders": [],
-      "content_md": "# Relative และ wh-clause\n\nถาม**หน้าช่องคืออะไร** และ**หลังช่องขาดอะไร** · ขาด = who, whom, which · ครบ = where, when, why · นามเปล่า = whose · ไม่มีนามหน้า = what, how · ถามทางอ้อมไม่สลับกริยา"
+      "content_md": "# Tense · อนาคต\n\nตัดสินใจตอนพูดใช้ will วางแผนไว้หรือเห็นหลักฐานใช้ be going to by the time ใช้ will have + V3 และหลัง when หรือ if ในอนาคตใช้ V1"
     },
     {
       "id": "kp-english-summary-lesson-10",
@@ -124,10 +124,10 @@
       "section_type": "chapter",
       "chapter_no": 10,
       "slug": "lesson-10",
-      "title": "การเปรียบเทียบ",
+      "title": "Verb · Passive",
       "sort_order": 10,
       "visual_placeholders": [],
-      "content_md": "# การเปรียบเทียบ\n\nวง**ป้าย**ก่อน · than ขั้นกว่า · the + of all/in **ขั้นสุด** · as ... as ขั้นปกติ · ท้าย y ใช้ -ier · คำยาวใช้ more · เน้นด้วย much · เทียบของชนิดเดียวกันด้วย that of / those of"
+      "content_md": "# Verb · Passive\n\nประธานถูกกระทำใช้ be + V3 แล้วผัน be ตาม tense หลัง modal ใช้ be + V3 และกริยาที่ไม่มีกรรมอย่าง happen ไม่มีรูป passive"
     },
     {
       "id": "kp-english-summary-lesson-11",
@@ -135,10 +135,10 @@
       "section_type": "chapter",
       "chapter_no": 11,
       "slug": "lesson-11",
-      "title": "บุพบท",
+      "title": "Verb · V-ing หรือ to V1",
       "sort_order": 11,
       "visual_placeholders": [],
-      "content_md": "# บุพบท\n\nดู**คำหลัง** แล้วดู**คำหน้า** · in เดือน on วัน at เวลา · by ไม่เกิน until ต่อเนื่อง within ช่วง · across ข้าม through ทะลุ · by วิธี with เครื่องมือ · คู่คำจำเป็นวลี"
+      "content_md": "# Verb · V-ing หรือ to V1\n\nจำกลุ่มกริยา + V-ing และ + to V1 หลังบุพบทใช้ V-ing หลัง modal, let, make ใช้ V1 และ stop, remember, forget ความหมายเปลี่ยนตามรูป"
     },
     {
       "id": "kp-english-summary-lesson-12",
@@ -146,10 +146,10 @@
       "section_type": "chapter",
       "chapter_no": 12,
       "slug": "lesson-12",
-      "title": "คำเชื่อม คู่คำเชื่อม If",
+      "title": "Verb · used to และ get used to",
       "sort_order": 12,
       "visual_placeholders": [],
-      "content_md": "# คำเชื่อม คู่คำเชื่อม If\n\nแปล**สองฝั่ง** แล้วดู**โครงหลังช่อง** · although + ประโยค despite + นาม · both-and either-or neither-nor not only-but also · If: V1-will, V2-would, had V3-would have · หาจุดผิดไล่ **6 ด่าน**"
+      "content_md": "# Verb · used to และ get used to\n\nused to + V1 แปลว่าเคยทำ be used to และ get used to + V-ing แปลว่าชินและค่อย ๆ ชิน ส่วนสิ่งของ be used to + V1 แปลว่าถูกใช้เพื่อ"
     },
     {
       "id": "kp-english-summary-lesson-13",
@@ -157,10 +157,10 @@
       "section_type": "chapter",
       "chapter_no": 13,
       "slug": "lesson-13",
-      "title": "ศัพท์: เดาจากบริบทและรากศัพท์",
+      "title": "Verb · have get make ให้คนอื่นทำ",
       "sort_order": 13,
       "visual_placeholders": [],
-      "content_md": "# ศัพท์: เดาจากบริบทและรากศัพท์\n\nหา**คำใบ้** ติด**ขั้ว** เดาไทย แล้ว**ลองแทน** · หน้าคำเปลี่ยนความหมาย ท้ายคำบอกชนิด · although กลับขั้ว because ต่อเหตุผล such as บอกกลุ่ม · closest กับ opposite ต้องขีดก่อน"
+      "content_md": "# Verb · have get make ให้คนอื่นทำ\n\nhave/get + ของ ใช้ V3 make, let, have + คน ใช้ V1 ส่วน get + คน และ be made ใช้ to V1"
     },
     {
       "id": "kp-english-summary-lesson-14",
@@ -168,10 +168,10 @@
       "section_type": "chapter",
       "chapter_no": 14,
       "slug": "lesson-14",
-      "title": "ศัพท์: คำคู่และสำนวน",
+      "title": "Clause · If 3 แบบ และ unless",
       "sort_order": 14,
       "visual_placeholders": [],
-      "content_md": "# ศัพท์: คำคู่และสำนวน\n\nจดศัพท์**เป็นก้อน** · make decision, do research, meet deadline, reach agreement · ดู**คำหลังและบุพบท** · put off เลื่อน call off ยกเลิก · raise มีกรรม rise ไม่มี · borrow ยืมมา lend ให้ยืม"
+      "content_md": "# Clause · If 3 แบบ และ unless\n\nจับคู่ให้ถูก V1 คู่ will, V2 คู่ would, had V3 คู่ would have V3 ใช้ If I were ในเรื่องไม่จริง และ unless แปลว่าถ้าไม่"
     },
     {
       "id": "kp-english-summary-lesson-15",
@@ -179,10 +179,10 @@
       "section_type": "chapter",
       "chapter_no": 15,
       "slug": "lesson-15",
-      "title": "ศัพท์: งานราชการ ธุรกิจ ข่าว",
+      "title": "Clause · who which whose where",
       "sort_order": 15,
       "visual_placeholders": [],
-      "content_md": "# ศัพท์: งานราชการ ธุรกิจ ข่าว\n\nตั้งชื่อ**ฉาก**ก่อนเลือก · เอกสาร submit attach verify · บุคคล **retire** resign promote · นโยบาย formulate implement monitor evaluate · เงิน deficit surplus · ภัยพิบัติ evacuate victim relief"
+      "content_md": "# Clause · who which whose where\n\nดูหน้าช่องและหลังช่อง คนใช้ who หรือ whom ของใช้ which หลังช่องเป็นนามใช้ whose ถ้าหลังช่องครบใช้ where หรือ when"
     },
     {
       "id": "kp-english-summary-lesson-16",
@@ -190,10 +190,10 @@
       "section_type": "chapter",
       "chapter_no": 16,
       "slug": "lesson-16",
-      "title": "อ่านเอกสารสั้น",
+      "title": "Clause · คำเชื่อม",
       "sort_order": 16,
       "visual_placeholders": [],
-      "content_md": "# อ่านเอกสารสั้น\n\nอ่าน**กรอบ**ก่อน ผู้ส่ง ผู้รับ เรื่อง จุดประสงค์ แล้วค่อยหาประโยคที่คำถามชี้ ระวังคำจำกัด **only, except, at least, by** และอย่าสลับวัน ราคา หรือคน"
+      "content_md": "# Clause · คำเชื่อม\n\nดูความหมายก่อน แล้วดูหลังช่อง ประโยคใช้ because, although, while ส่วนคำนามใช้ because of, despite, during"
     },
     {
       "id": "kp-english-summary-lesson-17",
@@ -201,10 +201,10 @@
       "section_type": "chapter",
       "chapter_no": 17,
       "slug": "lesson-17",
-      "title": "ใจความ ชื่อเรื่อง รายละเอียด",
+      "title": "Small · ประธานกับกริยา",
       "sort_order": 17,
       "visual_placeholders": [],
-      "content_md": "# ใจความ ชื่อเรื่อง รายละเอียด\n\nข้อใจความต้อง**คลุมทุกส่วนและไม่เกินเรื่อง** ดูหัว ท้าย จุดหัก และคำซ้ำ ข้อจุดประสงค์ดูน้ำเสียง ข้อรายละเอียดตามคำสำคัญและคำที่เปลี่ยนรูป"
+      "content_md": "# Small · ประธานกับกริยา\n\nหาประธานตัวจริง each, every, one of และนามนับไม่ได้ใช้เอกพจน์ a number of ใช้พหูพจน์ และ neither ... nor ดูคำที่ใกล้กริยา"
     },
     {
       "id": "kp-english-summary-lesson-18",
@@ -212,10 +212,10 @@
       "section_type": "chapter",
       "chapter_no": 18,
       "slug": "lesson-18",
-      "title": "ศัพท์ คำอ้างอิง และอนุมาน",
+      "title": "Small · a an the",
       "sort_order": 18,
       "visual_placeholders": [],
-      "content_md": "# ศัพท์ คำอ้างอิง และอนุมาน\n\nศัพท์ใช้**คำใบ้แล้วแทนกลับ** คำอ้างอิงดู**จำนวนและความหมาย** ข้อถูกผิดตรวจทีละข้อ และอนุมานต้อง**จริงแน่**จากเรื่อง"
+      "content_md": "# Small · a an the\n\na กับ an ดูที่เสียงแรก the ใช้กับสิ่งที่รู้กันแล้ว มีอันเดียว และขั้นสุด ส่วนนามที่พูดทั่วไปและมื้ออาหารไม่ใส่"
     },
     {
       "id": "kp-english-summary-lesson-19",
@@ -223,21 +223,87 @@
       "section_type": "chapter",
       "chapter_no": 19,
       "slug": "lesson-19",
-      "title": "บทความยาวและข่าว จับเวลา",
+      "title": "Small · บุพบท",
       "sort_order": 19,
       "visual_placeholders": [],
-      "content_md": "# บทความยาวและข่าว จับเวลา\n\nเรื่องยาวใช้**แผนที่และนาฬิกา** อ่านคำถาม 1 นาที อ่านเรื่อง 3 นาที ตอบ 4 นาที ทำจุดเล็กก่อนภาพใหญ่ และทุกคำตอบต้อง**ชี้หลักฐาน**ได้"
+      "content_md": "# Small · บุพบท\n\nเวลาใช้ at จุด on วัน in เดือนปี by แปลว่าไม่เกิน until แปลว่าจนถึง between ใช้กับสองสิ่ง among ใช้กับหลายสิ่ง และคำคู่ต้องจำเป็นคู่"
+    },
+    {
+      "id": "kp-english-summary-lesson-20",
+      "sheet_id": "kp-english-summary",
+      "section_type": "chapter",
+      "chapter_no": 20,
+      "slug": "lesson-20",
+      "title": "Small · ชนิดคำ",
+      "sort_order": 20,
+      "visual_placeholders": [],
+      "content_md": "# Small · ชนิดคำ\n\nดูตำแหน่งก่อน หลัง a หรือ the ใช้คำนาม หน้าคำนามและหลัง be ใช้คุณศัพท์ ขยายกริยาใช้ -ly แล้วใช้คำลงท้ายช่วยเลือก"
+    },
+    {
+      "id": "kp-english-summary-lesson-21",
+      "sheet_id": "kp-english-summary",
+      "section_type": "chapter",
+      "chapter_no": 21,
+      "slug": "lesson-21",
+      "title": "Other · modal และ suggest that",
+      "sort_order": 21,
+      "visual_placeholders": [],
+      "content_md": "# Other · modal และ suggest that\n\nmodal ตามด้วย V1 เสมอ mustn’t แปลว่าห้าม don’t have to แปลว่าไม่จำเป็น และหลัง suggest, insist, It is important that ใช้ V1"
+    },
+    {
+      "id": "kp-english-summary-lesson-22",
+      "sheet_id": "kp-english-summary",
+      "section_type": "chapter",
+      "chapter_no": 22,
+      "slug": "lesson-22",
+      "title": "Other · การเปรียบเทียบ",
+      "sort_order": 22,
+      "visual_placeholders": [],
+      "content_md": "# Other · การเปรียบเทียบ\n\nมี than ใช้ขั้นกว่า มี the และ in หรือ of ใช้ขั้นสุด as ... as ใช้รูปปกติ คำลงท้าย -y ใช้ -ier และเน้นขั้นกว่าด้วย much หรือ far"
+    },
+    {
+      "id": "kp-english-summary-lesson-23",
+      "sheet_id": "kp-english-summary",
+      "section_type": "chapter",
+      "chapter_no": 23,
+      "slug": "lesson-23",
+      "title": "Reading · เอกสารสั้น",
+      "sort_order": 23,
+      "visual_placeholders": [],
+      "content_md": "# Reading · เอกสารสั้น\n\nเอกสารสั้นมีหัวเรื่องบอกเรื่องไว้แล้ว อ่านคำถามก่อน แล้วสแกนหาชื่อ วันที่ และตัวเลข"
+    },
+    {
+      "id": "kp-english-summary-lesson-24",
+      "sheet_id": "kp-english-summary",
+      "section_type": "chapter",
+      "chapter_no": 24,
+      "slug": "lesson-24",
+      "title": "Reading · ใจความ ชื่อเรื่อง และรายละเอียด",
+      "sort_order": 24,
+      "visual_placeholders": [],
+      "content_md": "# Reading · ใจความ ชื่อเรื่อง และรายละเอียด\n\nใจความและชื่อเรื่องดูภาพรวม รายละเอียดใช้คำสำคัญสแกน NOT TRUE ตรวจทีละตัว และตัวเลือกที่ถูกมักเปลี่ยนคำ"
+    },
+    {
+      "id": "kp-english-summary-lesson-25",
+      "sheet_id": "kp-english-summary",
+      "section_type": "chapter",
+      "chapter_no": 25,
+      "slug": "lesson-25",
+      "title": "Reading · ศัพท์ อ้างอิง และอนุมาน",
+      "sort_order": 25,
+      "visual_placeholders": [],
+      "content_md": "# Reading · ศัพท์ อ้างอิง และอนุมาน\n\nศัพท์ให้แทนคำในประโยค อ้างอิงให้ย้อนหาคำนามที่เข้ากัน อนุมานห้ามเกินเรื่อง และเรื่องยาวใช้แผน 8 นาที"
     },
     {
       "id": "kp-english-summary-review",
       "sheet_id": "kp-english-summary",
       "section_type": "quick_review",
-      "chapter_no": 20,
+      "chapter_no": 26,
       "slug": "review",
-      "title": "โน้ตทบทวนก่อนสอบ",
-      "sort_order": 20,
+      "title": "ทบทวนก่อนสอบ",
+      "sort_order": 26,
       "visual_placeholders": [],
-      "content_md": "# โน้ตทบทวนก่อนสอบ\n\nดูตัวเลือกบอก**เรื่องที่ถาม** ใช้ตารางตัดสิน แล้ว**แทนกลับอ่านทั้งประโยค** บทสนทนาดูก่อนและหลัง บทอ่านต้องชี้หลักฐาน เป้าคืออย่างน้อย **13 จาก 25 ข้อ**"
+      "content_md": "# ทบทวนก่อนสอบ\n\nดูตัวเลือกให้รู้ว่าเป็นส่วนไหน แล้วใช้วิธีของส่วนนั้น ข้อที่ไม่แน่ใจเดาไว้ก่อน อย่าเว้นว่าง"
     }
   ],
   "assets": []

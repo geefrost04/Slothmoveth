@@ -33,12 +33,37 @@ function groupSections(sheet: Sheet, sections: StudySheetSection[]): Group[] {
       { label: 'ภาค 2 · ลักษณะที่ 54', sections: sections.filter((section) => section.slug.startsWith('p54-')) }
     ].filter((group) => group.sections.length);
   }
+  if (sheet.course_id === 'kp' && sections.some((section) => PART_PREFIX.test(section.title))) {
+    // ก.พ. English: runs of chapters titled "Grammar · …" share one heading; other chapters stay as their own unlabeled run.
+    const groups: Group[] = [];
+    for (const section of sections) {
+      const part = section.title.match(PART_PREFIX)?.[1];
+      const label = part ? PART_LABEL[part] : undefined;
+      const last = groups[groups.length - 1];
+      if (last && last.label === label) last.sections.push(section);
+      else groups.push({ label, sections: [section] });
+    }
+    return groups;
+  }
   return [{ sections }];
 }
 
+const PART_PREFIX = /^(Grammar|Vocabulary|Conversation|Reading|Tense|Verb|Clause|Small|Other) · /;
+const PART_LABEL: Record<string, string> = {
+  Conversation: 'Conversation · บทสนทนา',
+  Vocabulary: 'Vocabulary · คำศัพท์',
+  Grammar: 'Grammar · ไวยากรณ์',
+  Tense: 'Grammar 1 · Tense',
+  Verb: 'Grammar 2 · รูปกริยา',
+  Clause: 'Grammar 3 · ประโยคซ้อนและคำเชื่อม',
+  Small: 'Grammar 4 · คำเล็กที่ต้องรู้',
+  Other: 'Grammar 5 · modal และเปรียบเทียบ',
+  Reading: 'Reading · การอ่าน'
+};
+
 // Drops the part prefix ("ลักษณะ 54 · ") and moves an English "(…)" tail into a subtitle.
 function displayTitle(title: string) {
-  const main = title.replace(/^(ลักษณะ 54|ระเบียบสำนักนายกฯ) · /, '');
+  const main = title.replace(/^(ลักษณะ 54|ระเบียบสำนักนายกฯ|Grammar|Vocabulary|Conversation|Reading|Tense|Verb|Clause|Small|Other) · /, '');
   const english = main.match(/^(.*?)\s*\(([A-Za-z][^)]*)\)\s*$/);
   return english ? { main: thaiWrap(english[1]), english: english[2] } : { main: thaiWrap(main), english: '' };
 }
@@ -61,8 +86,8 @@ function TocLink({ sheet, group, section, current }: { sheet: Sheet; group: Grou
 function TocGroups({ sheet, groups, current }: { sheet: Sheet; groups: Group[]; current: StudySheetSection }) {
   return (
     <>
-      {groups.map((group) => (
-        <div className={frame.tocGroup} key={group.label ?? 'all'}>
+      {groups.map((group, index) => (
+        <div className={frame.tocGroup} key={`${index}-${group.label ?? 'all'}`}>
           {group.label ? <p className={frame.tocGroupLabel}>{group.label}</p> : null}
           <nav className={frame.tocList}>
             {group.sections.map((section) => <TocLink key={section.id} sheet={sheet} group={group} section={section} current={section.id === current.id} />)}
