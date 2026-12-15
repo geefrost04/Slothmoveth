@@ -57,8 +57,13 @@ export default async function ShopPage({ searchParams }: { searchParams: Promise
   const activeExam = SHOP_EXAMS.some((e) => e.id === exam) ? exam! : null;
   const activeKind = PRODUCT_KINDS.some((k) => k.id === kind) ? kind! : null;
   const shown = all.filter((p) => (!activeKind || p.kind === activeKind) && (!activeExam || !p.exams.length || p.exams.includes(activeExam)));
-  const shelves = [...new Set(shown.map((p) => p.category))].map((category) => ({ category, items: shown.filter((p) => p.category === category) }));
   const big = all.length > 3;
+  // A small shop is one row (new items first) with a single "next product" card; a big one gets a shelf per category.
+  const shelves = big
+    ? [...new Set(shown.map((p) => p.category))].map((category) => ({ category, items: shown.filter((p) => p.category === category) }))
+    : shown.length
+      ? [{ category: 'สินค้าทั้งหมด', items: [...shown].sort((a, b) => Number(b.badge === 'new') - Number(a.badge === 'new')) }]
+      : [];
   const href = (next: { exam?: string | null; kind?: string | null }) => {
     const q = new URLSearchParams();
     const k = next.kind === undefined ? activeKind : next.kind;
