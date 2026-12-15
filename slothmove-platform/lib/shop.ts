@@ -200,6 +200,14 @@ export function getProduct(slug: string) {
   return PRODUCTS.find((product) => product.slug === slug) ?? null;
 }
 
+// Paid book for each course that has one (shown under its notes and exam results). Other courses keep the coffee popup.
+const COURSE_PRODUCT: Record<string, string> = { onwr: 'onwr-full' };
+export function pitchProductFor(courseId?: string): ShopProduct | undefined {
+  const slug = courseId ? COURSE_PRODUCT[courseId] : undefined;
+  const product = slug ? getProduct(slug) : undefined;
+  return product?.status === 'on_sale' ? product : undefined;
+}
+
 export function getProductByProductId(productId: string) {
   return PRODUCTS.find((product) => product.productId === productId) ?? null;
 }

@@ -1,0 +1,86 @@
+/* Paid-book box under ONWR notes and exam results. Tint comes from the product cover (--pitch-tint). */
+.pitch {
+  --pitch-tint: #0b6f9c;
+  display: grid;
+  grid-template-columns: 112px 1fr;
+  gap: 20px;
+  align-items: start;
+  margin: 28px 0 8px;
+  padding: 20px;
+  border: 1px solid color-mix(in srgb, var(--pitch-tint) 28%, #e2e9e5);
+  border-radius: 16px;
+  background: color-mix(in srgb, var(--pitch-tint) 6%, #fff);
+  color: #18231d;
+  text-align: left;
+}
+.cover {
+  width: 112px;
+  height: auto;
+  border-radius: 6px;
+  box-shadow: 0 10px 24px rgba(11, 60, 90, .18);
+}
+.body { min-width: 0; }
+.eyebrow {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--pitch-tint);
+}
+.body h2 {
+  margin: 4px 0 10px;
+  font-size: 20px;
+  line-height: 1.35;
+  color: #18231d;
+}
+.body ul {
+  margin: 0 0 14px;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+  line-height: 1.55;
+  color: #4a5852;
+}
+.body li { padding-left: 18px; position: relative; }
+.body li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--pitch-tint);
+  font-weight: 700;
+}
+.body li b { color: #18231d; }
+.foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 16px;
+}
+.foot strong { font-size: 22px; color: #18231d; }
+.cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: var(--pitch-tint);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+}
+.cta:hover { filter: brightness(1.08); }
+@media (max-width: 560px) {
+  .pitch { grid-template-columns: 72px 1fr; gap: 14px; padding: 16px; }
+  .cover { width: 72px; }
+  .body h2 { font-size: 17px; }
+  .body li:nth-child(n + 3) { display: none; }
+}
+@media (prefers-color-scheme: dark) {
+  :global(html:not([data-theme='light'])) .pitch { background: color-mix(in srgb, var(--pitch-tint) 18%, #111a16); color: #e8efe9; border-color: color-mix(in srgb, var(--pitch-tint) 45%, #2a3530); }
+  :global(html:not([data-theme='light'])) .body h2,
+  :global(html:not([data-theme='light'])) .body li b,
+  :global(html:not([data-theme='light'])) .foot strong { color: #f1f6f2; }
+  :global(html:not([data-theme='light'])) .body ul { color: #b9c7bf; }
+}

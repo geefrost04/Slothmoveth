@@ -1,6 +1,8 @@
 import Link from 'next/link';
 import type { StudySheetAsset, StudySheetBundle, StudySheetSection } from '@/lib/study-sheet-types';
 import { getStudySheetAssetUrl } from '@/lib/study-sheets';
+import { pitchProductFor } from '@/lib/shop';
+import { ProductPitch } from '@/components/shop/ProductPitch';
 import { SafeMarkdown, markdownOutline } from './SafeMarkdown';
 import { PrintStudySheetButton } from './PrintStudySheetButton';
 import { BackToTopButton } from './BackToTopButton';
@@ -105,10 +107,14 @@ function TocGroups({ sheet, groups, current }: { sheet: Sheet; groups: Group[]; 
 }
 
 function PagerCards({ sheet, previous, next }: { sheet: Sheet; previous?: StudySheetSection; next?: StudySheetSection }) {
+  // Courses with a paid book point to it here; the rest keep the coffee nudge.
+  const pitchProduct = pitchProductFor(sheet.course_id ?? undefined);
   return (
     <>
     <div className={frame.coffeeSlot}>
-      <CoffeeNudge source="notes_end" title="อ่านจบบทแล้ว โน้ตนี้มีประโยชน์ไหม?" text="โน้ตทุกบทเปิดฟรี เลี้ยงกาแฟสักแก้วเป็นกำลังใจให้ทำต่อได้ครับ" />
+      {pitchProduct ? <ProductPitch product={pitchProduct} placement="note_end" /> : (
+        <CoffeeNudge source="notes_end" title="อ่านจบบทแล้ว โน้ตนี้มีประโยชน์ไหม?" text="โน้ตทุกบทเปิดฟรี เลี้ยงกาแฟสักแก้วเป็นกำลังใจให้ทำต่อได้ครับ" />
+      )}
     </div>
     <nav className={frame.pager} aria-label="เปลี่ยนบท">
       {previous ? (

@@ -4,6 +4,8 @@ import { localCourse } from '@/lib/localCourses';
 import Link from 'next/link';
 import { thaiWrap } from '@/lib/thaiText';
 import { recordExamCompletedAndMaybePrompt } from '@/lib/donate-prompt';
+import { ProductPitch } from '@/components/shop/ProductPitch';
+import { pitchProductFor } from '@/lib/shop';
 import { CoffeeNudge } from '@/components/CoffeeNudge';
 import { useEffect, useRef, useState } from 'react';
 import { queuePendingAttempt, type PendingAttempt } from '@/lib/pending-attempts';
@@ -230,6 +232,8 @@ export function ExamRunner({
   const themeStyle = localExamTheme(course?.id);
   // Course id for analytics: police_admin, onwr, nesdc … (exam set ids start with the course prefix).
   const analyticsCourseId = course?.id ?? (examSetId.startsWith('police-') ? 'police_admin' : examSetId.split('-')[0]);
+  // Courses with a paid book show it under the result instead of the automatic coffee popup.
+  const pitchProduct = pitchProductFor(analyticsCourseId);
   const [examSet, setExamSet] = useState<ExamSet | null>(initialData?.examSet ?? null);
   const [questions, setQuestions] = useState<ExamQuestion[]>(initialData?.questions ?? []);
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -560,7 +564,7 @@ export function ExamRunner({
     };
 
     setResult(completedResult);
-    recordExamCompletedAndMaybePrompt();
+    if (!pitchProduct) recordExamCompletedAndMaybePrompt();
     trackAnalyticsEvent('practice_completed', {
       practice_type: 'exam_set', course_id: analyticsCourseId, subject_id: subjectId, question_count: completedResult.total,
       score: completedResult.score, score_pct: Math.round((completedResult.score / Math.max(1, completedResult.total)) * 100),
@@ -1161,6 +1165,7 @@ export function ExamRunner({
                 ) : null}
               </div>
             )}
+            {pitchProduct ? <ProductPitch product={pitchProduct} placement="exam_result" missed={missedCategories} /> : null}
             {subjectId === 'mock_test' && nextSubjects.length > 0 ? (
               <section className={styles.nextStudyPlan} aria-labelledby="next-study-plan-title">
                 <div className={styles.nextStudyPlanHead}>
