@@ -40,7 +40,7 @@ export type ShopProduct = {
   pages: string; // e.g. 'ราว 40 หน้า'
   updated: string;
   file: string; // object path inside SHOP_BUCKET
-  downloadName: string;
+  downloadName: string; // ASCII only: Thai names arrive %-encoded from the storage download link
   cover: { lines: string[]; layout: CoverLayout; tint?: string; note?: string; tabs?: string[]; stamp?: string };
   // Real product mockups in public/shop/ (marketing images only, never the file itself).
   // Products without one fall back to the drawn thumbnail above.
@@ -73,7 +73,7 @@ export const PRODUCTS: ShopProduct[] = [
     pages: 'PDF 69 หน้า A4 · สรุปแบบอินโฟกราฟิก · 9 บท · ข้อสอบ 160 ข้อพร้อมเฉลยและเหตุผล',
     updated: 'ตามระเบียบฉบับล่าสุด พ.ศ. 2564',
     file: 'saraban-all-in-one.pdf',
-    downloadName: 'SlothMove-สรุประเบียบสารบรรณ-ครบทุกฉบับ.pdf',
+    downloadName: 'SlothMove-Saraban-All-in-One.pdf',
     cover: { lines: ['ระเบียบ', 'งานสารบรรณ'], layout: 'letter', note: 'ครบทุกฉบับ ในไฟล์เดียว', tabs: ['2526', '2548', '2560', '2564'], stamp: 'ด่วนที่สุด' },
     mockup: {
       thumb: { src: '/shop/saraban/thumb-info.webp', width: 438, height: 567 },
@@ -141,7 +141,7 @@ export const PRODUCTS: ShopProduct[] = [
     pages: 'PDF 222 หน้า · หนึ่งหน้า หนึ่งเรื่อง · 10 บท · แบบฝึก 90 ข้อพร้อมเฉลยและเหตุผล',
     updated: 'ตรวจกับตัวบทและเอกสารทางการ ธ.ค. 2569',
     file: 'onwr-full.pdf',
-    downloadName: 'SlothMove-สรุปเตรียมสอบ-สทนช-ฉบับเต็ม.pdf',
+    downloadName: 'SlothMove-ONWR-Full-Book.pdf',
     cover: { lines: ['สรุปเตรียมสอบ', 'สทนช.'], layout: 'diagram', tint: '#0b6f9c', note: 'ฉบับเต็ม 222 หน้า' },
     mockup: {
       thumb: { src: '/shop/onwr/thumb.webp', width: 438, height: 584 },
@@ -203,7 +203,7 @@ export const PRODUCTS: ShopProduct[] = [
     pages: 'PDF 623 หน้า · 3+1 เล่มในไฟล์เดียว · แบบฝึก 150 ข้อพร้อมเฉลยและเหตุผล',
     updated: 'ตามหลักสูตรภาค ก ปัจจุบัน ธ.ค. 2569',
     file: 'kp-full.pdf',
-    downloadName: 'SlothMove-ชุดเตรียมสอบ-กพ-ภาคก-3+1เล่ม.pdf',
+    downloadName: 'SlothMove-KP-Phak-Kor-3plus1.pdf',
     cover: { lines: ['ก.พ.', 'ภาค ก'], layout: 'diagram', tint: '#0b6f9c', note: 'ชุด 3+1 เล่ม' },
     mockup: {
       thumb: { src: '/shop/kp/thumb.webp', width: 438, height: 584 },
@@ -261,7 +261,7 @@ export const PRODUCTS: ShopProduct[] = [
     pages: 'PDF 215 หน้า · 18 หมวด · ดัชนี A ถึง Z',
     updated: 'ธ.ค. 2569',
     file: 'kp-vocab.pdf',
-    downloadName: 'SlothMove-เล่มคำศัพท์-กพ-3133คำ.pdf',
+    downloadName: 'SlothMove-KP-Vocab-3000.pdf',
     cover: { lines: ['คำศัพท์', '3,000 คำ'], layout: 'table', tint: '#c2410c', note: 'ของขวัญสมาชิก' },
     mockup: {
       thumb: { src: '/shop/kp/vocab-thumb.webp', width: 438, height: 584 },
