@@ -4,16 +4,6 @@ import styles from './Hero.module.css';
 // One short, sign-up-free set per course so a visitor can start answering within seconds.
 const QUICK_STARTS = [
   {
-    courseId: 'police_admin',
-    name: 'นายสิบตำรวจ',
-    note: 'สายอำนวยการ · 6 วิชา',
-    href: '/courses/police_admin/mini-mock/police-mini_mock-set-03',
-    icon: '/pic/logo_police.png',
-    accent: '#7a1822',
-    soft: '#fdebed',
-    label: 'Mini Drill คณิต 20 ข้อ'
-  },
-  {
     courseId: 'nesdc',
     name: 'สศช.',
     note: 'งานวิเคราะห์นโยบายและแผน',

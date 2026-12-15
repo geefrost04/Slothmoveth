@@ -39,12 +39,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly' as const,
       priority: 0.7,
     })),
-    {
-      url: absoluteUrl('/courses/police_admin/mock-test'),
-      lastModified: now,
-      changeFrequency: 'weekly',
-      priority: 0.9,
-    },
   ];
 
   const coursePages: MetadataRoute.Sitemap = COURSES.filter((course) => isCourseOpen(course.id)).flatMap((course) => [
