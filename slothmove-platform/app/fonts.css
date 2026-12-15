@@ -1,0 +1,7 @@
+/* Font families for the CSS variables the site uses (files come from @fontsource, imported in layouts). */
+:root {
+  --font-kanit: 'Kanit';
+  --font-noto-sans-thai: 'Noto Sans Thai';
+  --font-sarabun: 'Sarabun';
+  --font-anuphan: 'Anuphan';
+}

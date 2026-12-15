@@ -1,5 +1,19 @@
 import type { Metadata, Viewport } from 'next';
-import { Kanit, Noto_Sans_Thai, Sarabun } from 'next/font/google';
+// Fonts are bundled with the site (Fontsource) so builds never depend on fetching Google Fonts.
+import '@fontsource/kanit/400.css';
+import '@fontsource/kanit/600.css';
+import '@fontsource/kanit/700.css';
+import '@fontsource/kanit/800.css';
+import '@fontsource/kanit/900.css';
+import '@fontsource/noto-sans-thai/400.css';
+import '@fontsource/noto-sans-thai/500.css';
+import '@fontsource/noto-sans-thai/600.css';
+import '@fontsource/noto-sans-thai/700.css';
+import '@fontsource/sarabun/400.css';
+import '@fontsource/sarabun/500.css';
+import '@fontsource/sarabun/600.css';
+import '@fontsource/sarabun/700.css';
+import './fonts.css';
 import './globals.css';
 import './home-shell.css';
 import './nav-consistency.css';
@@ -9,27 +23,6 @@ import { NavigationProgress } from '@/components/loading/NavigationProgress';
 import { Suspense } from 'react';
 import { DonatePopup } from '@/components/DonatePopup';
 import { absoluteUrl, serializeJsonLd, siteConfig } from '@/lib/seo';
-
-const kanit = Kanit({
-  weight: ['400', '600', '700', '800', '900'],
-  subsets: ['thai', 'latin'],
-  display: 'swap',
-  variable: '--font-kanit',
-});
-
-const notoSansThai = Noto_Sans_Thai({
-  weight: ['400', '500', '600', '700'],
-  subsets: ['thai', 'latin'],
-  display: 'swap',
-  variable: '--font-noto-sans-thai',
-});
-
-const sarabun = Sarabun({
-  weight: ['400', '500', '600', '700'],
-  subsets: ['thai', 'latin'],
-  display: 'swap',
-  variable: '--font-sarabun',
-});
 
 export const metadata: Metadata = {
   title: {
@@ -109,7 +102,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html
       lang="th"
-      className={`${kanit.variable} ${notoSansThai.variable} ${sarabun.variable}`}
       suppressHydrationWarning
     >
       <head>
