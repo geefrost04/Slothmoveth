@@ -54,7 +54,7 @@ begin;
 insert into public.products (id, title, description, price, type, metadata, is_published)
 values (
   'sheet_kp_full',
-  'ชุดเตรียมสอบ ก.พ. ภาค ก ฉบับเต็ม 3 เล่ม แถมเล่มคำศัพท์',
+  'ชุดเตรียมสอบ ก.พ. ภาค ก ฉบับเต็ม 3+1 เล่ม',
   'ชีท PDF 623 หน้า คิดวิเคราะห์ ภาษาอังกฤษ ข้าราชการที่ดี แถมเล่มคำศัพท์ 3,133 คำ ในไฟล์เดียว',
   19900, -- satang (199 THB); keep in step with priceThb in lib/shop.ts
   'sheet',
@@ -67,5 +67,30 @@ on conflict (id) do update set
   price = excluded.price,
   type = excluded.type,
   metadata = public.products.metadata || excluded.metadata;
+
+commit;
+
+
+-- เล่มคำศัพท์ ก.พ. (gift, applied 2026-12-15, file shop-files/kp-vocab.pdf).
+-- Not for sale (is_published = false, price 0). Unlocked by an entitlements row for every
+-- account created up to 15 Dec 2026; buyers of kp-full get the same book inside their file.
+begin;
+
+insert into public.products (id, title, description, price, type, metadata, is_published)
+values (
+  'sheet_kp_vocab',
+  'เล่มคำศัพท์ ก.พ. 3,133 คำ (ของขวัญสมาชิก)',
+  'ชีท PDF 215 หน้า ของขวัญสมาชิกที่สมัครถึง 15 ธ.ค. 2569',
+  0,
+  'sheet',
+  '{"access_type":"gift","currency":"thb","shop_slug":"kp-vocab"}'::jsonb,
+  false
+)
+on conflict (id) do nothing;
+
+insert into public.entitlements (user_id, product_id)
+select u.id, 'sheet_kp_vocab' from auth.users u
+where u.created_at < '2026-12-16 00:00:00+07'
+  and not exists (select 1 from public.entitlements e where e.user_id = u.id and e.product_id = 'sheet_kp_vocab');
 
 commit;

@@ -3,7 +3,7 @@ import path from 'node:path';
 import type { MetadataRoute } from 'next';
 import { COURSES, isCourseOpen } from '@/courses/registry';
 import { absoluteUrl } from '@/lib/seo';
-import { PRODUCTS } from '@/lib/shop';
+import { LISTED_PRODUCTS } from '@/lib/shop';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
@@ -33,7 +33,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'weekly',
       priority: 0.8,
     },
-    ...PRODUCTS.map((product) => ({
+    ...LISTED_PRODUCTS.map((product) => ({
       url: absoluteUrl(`/shop/${product.slug}`),
       lastModified: now,
       changeFrequency: 'monthly' as const,

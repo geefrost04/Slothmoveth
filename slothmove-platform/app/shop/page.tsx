@@ -4,7 +4,7 @@ import { SiteNav } from '@/components/nav/SiteNav';
 import { Footer } from '@/components/Footer';
 import { ProductThumb } from '@/components/shop/ProductThumb';
 import { buildMetadata } from '@/lib/seo';
-import { formatThb, kindLabel, PRODUCT_KINDS, PRODUCTS, SHOP_EXAMS, type ShopProduct } from '@/lib/shop';
+import { formatThb, kindLabel, PRODUCT_KINDS, LISTED_PRODUCTS, SHOP_EXAMS, type ShopProduct } from '@/lib/shop';
 import { DEMO_PRODUCTS } from '@/lib/shopDemo';
 import styles from '@/components/shop/Shop.module.css';
 
@@ -53,7 +53,7 @@ function ProductCard({ product }: { product: ShopProduct }) {
 export default async function ShopPage({ searchParams }: { searchParams: Promise<{ exam?: string; kind?: string; demo?: string }> }) {
   const { exam, kind, demo: demoParam } = await searchParams;
   const demo = process.env.NODE_ENV !== 'production' && demoParam === '1';
-  const all = demo ? [...PRODUCTS, ...DEMO_PRODUCTS] : PRODUCTS;
+  const all = demo ? [...LISTED_PRODUCTS, ...DEMO_PRODUCTS] : LISTED_PRODUCTS;
   const activeExam = SHOP_EXAMS.some((e) => e.id === exam) ? exam! : null;
   const activeKind = PRODUCT_KINDS.some((k) => k.id === kind) ? kind! : null;
   const shown = all.filter((p) => (!activeKind || p.kind === activeKind) && (!activeExam || !p.exams.length || p.exams.includes(activeExam)));

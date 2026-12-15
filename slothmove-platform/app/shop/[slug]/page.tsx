@@ -20,7 +20,8 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const product = getProduct((await params).slug);
   if (!product) return {};
-  return buildMetadata({ title: product.title, description: product.pitch, path: `/shop/${product.slug}`, image: product.ogImage });
+  const meta = buildMetadata({ title: product.title, description: product.pitch, path: `/shop/${product.slug}`, image: product.ogImage });
+  return product.giftFor ? { ...meta, robots: { index: false, follow: true } } : meta;
 }
 
 async function ownsProduct(productId: string) {
@@ -57,15 +58,18 @@ export default async function SheetPage({
   const { download } = await searchParams;
   const owned = product.status === 'on_sale' && (await ownsProduct(product.productId));
   const notice = download ? DOWNLOAD_NOTICE[download] : null;
+  const gift = product.giftFor ? getProduct(product.giftFor) : null;
 
   const buyBox = (
     <div className={styles.buy}>
       <div className={styles.price}>
-        <strong>{formatThb(product.priceThb)}</strong>
-        <span>จ่ายครั้งเดียว ดาวน์โหลดได้ตลอด</span>
+        <strong>{gift ? 'ของขวัญสมาชิก' : formatThb(product.priceThb)}</strong>
+        <span>{gift ? 'สำหรับสมาชิกที่สมัครถึง 15 ธ.ค. 2569' : 'จ่ายครั้งเดียว ดาวน์โหลดได้ตลอด'}</span>
       </div>
       {owned ? (
         <a className={styles.primary} href={`/api/shop/download/${product.slug}`}>ดาวน์โหลดไฟล์</a>
+      ) : gift ? (
+        <Link className={styles.primary} href={`/shop/${gift.slug}`}>ดูชุด {gift.shortTitle}</Link>
       ) : product.status === 'on_sale' ? (
         <CheckoutButton
           productId={product.productId}
@@ -82,7 +86,7 @@ export default async function SheetPage({
       <ul className={styles.buyList}>
         <li>{product.pages}</li>
         <li>{product.updated}</li>
-        <li>{owned ? 'บัญชีนี้ซื้อแล้ว กดดาวน์โหลดซ้ำได้ทุกเมื่อ' : 'ต้องเข้าสู่ระบบก่อนซื้อ (สมัครฟรี)'}</li>
+        <li>{owned ? (gift ? 'บัญชีนี้ได้รับสิทธิ์แล้ว กดดาวน์โหลดได้ทุกเมื่อ' : 'บัญชีนี้ซื้อแล้ว กดดาวน์โหลดซ้ำได้ทุกเมื่อ') : gift ? `ไม่ใช่สมาชิกรุ่นแรก เล่มนี้อยู่ในชุด ${gift.shortTitle}` : 'ต้องเข้าสู่ระบบก่อนซื้อ (สมัครฟรี)'}</li>
       </ul>
       {product.freeSample && !owned ? <Link className={styles.sample} href={product.freeSample.href}>{product.freeSample.label} →</Link> : null}
     </div>
