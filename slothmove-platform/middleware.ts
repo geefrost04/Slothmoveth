@@ -1,13 +1,10 @@
 import { NextResponse, type NextRequest } from 'next/server';
 
-// นายสิบตำรวจ exams are closed for revision (Dec 2569): every police exam page shows the closed page instead.
-// Notes stay open. The exam data stays in the database untouched; delete this file to reopen.
+// The whole นายสิบตำรวจ course (notes, exams, daily practice) is closed for revision since 15 ธ.ค. 2569:
+// every URL shows the closed page. Data in the database is untouched. To reopen: delete this file and put
+// 'police_admin' back in OPEN_COURSE_IDS (src/courses/registry.ts).
 const CLOSED_POLICE_EXAMS = [
-  /^\/courses\/police_admin\/(mock-test|mini-mock)(\/|$)/,
-  /^\/courses\/police_admin\/[^/]+\/exams(\/|$)/,
-  /^\/courses\/police_admin\/math\/set-1(\/|$)/,
-  /^\/courses\/police_admin\/learn\/.+\/test(\/|$)/,
-  /^\/courses\/police_admin\/learn\/review(\/|$)/,
+  /^\/courses\/police_admin(\/|$)/,
   /^\/daily-practice(\/|$)/
 ];
 

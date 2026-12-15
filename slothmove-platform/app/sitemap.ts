@@ -57,13 +57,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ]);
 
   const summarySections = [
-    ...Array.from({ length: 20 }, (_, index) => `/courses/police_admin/math/summary/chapter-${String(index + 1).padStart(2, '0')}`),
-    '/courses/police_admin/math/summary/quick-review',
-    ...Array.from({ length: 7 }, (_, index) => `/courses/police_admin/computer/summary/lesson-${String(index + 1).padStart(2, '0')}`),
-    '/courses/police_admin/computer/summary/history',
-    '/courses/police_admin/computer/summary/quick-review',
     ...noteSections()
-  ].filter((p, i, all) => all.indexOf(p) === i).map((page) => ({
+  ].filter((p, i, all) => all.indexOf(p) === i && !p.startsWith('/courses/police_admin')).map((page) => ({
     url: absoluteUrl(page),
     lastModified: now,
     changeFrequency: 'monthly' as const,

@@ -1,4 +1,3 @@
-import { PoliceExamsClosedNotice } from '@/components/course/PoliceExamsClosedNotice';
 import type { Metadata } from 'next';
 import { localCourse } from '@/lib/localCourses';
 import { notFound } from 'next/navigation';
@@ -81,7 +80,6 @@ export default async function SubjectPage({
   return (
     <CourseLayout course={course}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(jsonLd) }} />
-      {course.id === 'police_admin' ? <PoliceExamsClosedNotice /> : null}
       <CourseSubjectPage
         course={course}
         subject={subject}

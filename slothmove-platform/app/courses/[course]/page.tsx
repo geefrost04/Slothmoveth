@@ -1,4 +1,3 @@
-import { PoliceExamsClosedNotice } from '@/components/course/PoliceExamsClosedNotice';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -59,7 +58,6 @@ export default async function CoursePage({
         <CourseMaintenancePage course={course} />
       ) : (
         <>
-      {course.id === 'police_admin' ? <PoliceExamsClosedNotice /> : null}
       {course.meta.landing ? <CourseLanding course={course} /> : <CourseHero course={course} />}
 
       {!course.meta.landing && !isMigrated && (

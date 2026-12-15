@@ -54,7 +54,7 @@ export function Hero() {
           พร้อมเฉลยทุกข้อ
         </h1>
         <p className={styles.sub}>
-          นายสิบตำรวจ · สศช. · สทนช. · กทท. โน้ตสรุปและข้อสอบจับเวลา ไม่ต้องสมัครก็เริ่มทำได้
+          ก.พ. · สศช. · สทนช. · กทท. โน้ตสรุปและข้อสอบจับเวลา ไม่ต้องสมัครก็เริ่มทำได้
         </p>
         <div className={styles.ctaRow}>
           <a href="#exam-selection" className={styles.btn}>

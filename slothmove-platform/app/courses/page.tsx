@@ -6,8 +6,8 @@ import { DonatePopup } from '@/components/DonatePopup';
 import { buildMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = buildMetadata({
-  title: 'คอร์สเตรียมสอบราชการและนายสิบตำรวจ',
-  description: 'รวมคอร์สเตรียมสอบราชการ เริ่มจากนายสิบตำรวจครบ 6 วิชา พร้อมชีทสรุป ข้อสอบฟรีพร้อมเฉลย และ Mock Test',
+  title: 'สนามสอบราชการทั้งหมด ข้อสอบพร้อมเฉลย ฟรี',
+  description: 'รวมคอร์สเตรียมสอบราชการ ก.พ. ภาค ก สศช. สทนช. และ กทท. พร้อมโน้ตสรุป ข้อสอบฟรีพร้อมเฉลย และข้อสอบจับเวลา',
   path: '/courses',
 });
 

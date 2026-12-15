@@ -2,14 +2,6 @@ import Link from 'next/link';
 
 const examFields = [
   {
-    title: 'นายสิบตำรวจ สายอำนวยการ',
-    description: 'ข้อสอบรายวิชา + Mock Test',
-    href: '/courses/police_admin',
-    image: '/pic/logo_police.png',
-    cta: 'ดูคอร์สและเริ่มฝึกฟรี',
-    active: true,
-  },
-  {
     title: 'สทนช. นักวิเคราะห์นโยบายและแผน',
     description: 'พนักงานราชการ · สอบ ธ.ค. 2569',
     href: '/courses/onwr',
@@ -40,6 +32,15 @@ const examFields = [
     image: '/pic/logo_ocsc.png',
     cta: 'โน้ตสรุป + ข้อสอบฟรี',
     active: true,
+  },
+  {
+    // Closed for revision since 15 ธ.ค. 2569 (see middleware.ts): greyed out, not clickable.
+    title: 'นายสิบตำรวจ สายอำนวยการ',
+    description: 'ปิดปรับปรุงชั่วคราว',
+    href: '/courses/police_admin',
+    image: '/pic/logo_police.png',
+    cta: 'ปิดปรับปรุง',
+    active: false,
   },
 ];
 

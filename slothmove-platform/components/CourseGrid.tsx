@@ -1,10 +1,11 @@
 import Link from 'next/link';
 import { VISIBLE_COURSES, Course } from '@/lib/courses';
-import { isCourseOpen } from '@/courses/registry';
+import { isCourseOpen, isCourseUnderRevision } from '@/courses/registry';
 
 function CourseCard({ course }: { course: Course }) {
   const isComingSoon = course.status === 'coming-soon' || !isCourseOpen(course.id);
   const isDisabled = isComingSoon || !course.fullLink || course.fullLink === '#';
+  const closedLabel = isCourseUnderRevision(course.id) ? 'ปิดปรับปรุง' : 'เปิดเร็ว ๆ นี้';
   const updatedLabel = new Intl.DateTimeFormat('th-TH', {
     day: 'numeric',
     month: 'short',
@@ -28,11 +29,11 @@ function CourseCard({ course }: { course: Course }) {
       <p className="home-course-desc">{course.desc}</p>
       <div className="home-course-meta">
         {course.subjects ? <span><strong>{course.subjects}</strong> วิชา</span> : null}
-        <span>{isComingSoon ? 'เร็ว ๆ นี้' : 'เรียนฟรี'}</span>
+        <span>{isComingSoon ? (isCourseUnderRevision(course.id) ? 'ปิดปรับปรุง' : 'เร็ว ๆ นี้') : 'เรียนฟรี'}</span>
       </div>
       <div className="home-course-card-footer">
         <span>{course.type}</span>
-        <strong className="home-course-card-cta">{isComingSoon ? 'เปิดเร็ว ๆ นี้' : 'เข้าคอร์ส →'}</strong>
+        <strong className="home-course-card-cta">{isComingSoon ? closedLabel : 'เข้าคอร์ส →'}</strong>
       </div>
     </div>
   );
@@ -47,7 +48,9 @@ function CourseCard({ course }: { course: Course }) {
 }
 
 export function CourseGrid({ previewOnly = false }: { previewOnly?: boolean }) {
-  const coursesToRender = previewOnly ? VISIBLE_COURSES.slice(0, 3) : VISIBLE_COURSES;
+  // Open courses first; closed ones (greyed out) go last.
+  const ordered = [...VISIBLE_COURSES].sort((x, y) => Number(!isCourseOpen(x.id)) - Number(!isCourseOpen(y.id)));
+  const coursesToRender = previewOnly ? ordered.slice(0, 3) : ordered;
 
   return (
     <section id="courses" className="home-courses-section">
@@ -56,7 +59,7 @@ export function CourseGrid({ previewOnly = false }: { previewOnly?: boolean }) {
           <div>
             <div className="section-label">เลือกเส้นทาง</div>
             {previewOnly ? <h2 className="section-title">เริ่มจากสนามที่เปิดอยู่</h2> : <h1 className="section-title">สนามสอบทั้งหมด</h1>}
-            <p className="section-subtitle">ข้อสอบพร้อมเฉลยและโน้ตสรุปฟรี 5 สนาม เลือกสนามที่กำลังเตรียมตัวได้เลย</p>
+            <p className="section-subtitle">ข้อสอบพร้อมเฉลยและโน้ตสรุปฟรี 4 สนาม เลือกสนามที่กำลังเตรียมตัวได้เลย</p>
           </div>
           {previewOnly ? (
             <Link

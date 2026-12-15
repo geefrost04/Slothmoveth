@@ -47,7 +47,7 @@ export function Footer() {
               <SlothMoveLogo size={32} />
             </Link>
             <p className={styles.brandTagline}>
-              แพลตฟอร์มเตรียมสอบราชการและนายสิบตำรวจยุคใหม่ ฝึกตรงจุด วัดผลจริง รู้จุดอ่อนทันที
+              แพลตฟอร์มเตรียมสอบราชการยุคใหม่ ฝึกตรงจุด วัดผลจริง รู้จุดอ่อนทันที
             </p>
           </div>
 
@@ -91,11 +91,6 @@ export function Footer() {
             <h3 className={styles.groupTitle}>สนามสอบราชการ</h3>
             <ul className={styles.linkList}>
               <li>
-                <Link href="/courses/police_admin">
-                  นายสิบตำรวจ (สายอำนวยการ)
-                </Link>
-              </li>
-              <li>
                 <Link href="/courses/onwr">
                   สทนช. นักวิเคราะห์นโยบายและแผน
                 </Link>
@@ -111,8 +106,8 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/courses">
-                  ภาค ก ก.พ. <span className={styles.badgeComingSoon}>เร็ว ๆ นี้</span>
+                <Link href="/courses/kp">
+                  ภาค ก ก.พ.
                 </Link>
               </li>
               <li>
@@ -133,28 +128,28 @@ export function Footer() {
             <h3 className={styles.groupTitle}>ระบบฝึก &amp; ข้อสอบ</h3>
             <ul className={styles.linkList}>
               <li>
-                <Link href="/courses/police_admin/mock-test">
-                  Mock Test 150 ข้อ <span className={styles.badgeNew}>สนามจริง</span>
+                <Link href="/courses/kp/mini-mock/kp-mini_mock-set-01">
+                  ก.พ. Mini Mock 40 ข้อ
                 </Link>
               </li>
               <li>
-                <Link href="/courses/police_admin/mini-mock/police-mini_mock-set-03">
-                  Mini Drill ฟรีรายวิชา 20 ข้อ
+                <Link href="/courses/onwr/mini-drill/onwr-mini_drill-set-01">
+                  สทนช. Mini Drill 10 ข้อ
                 </Link>
               </li>
               <li>
-                <Link href="/courses/police_admin">
-                  คลังข้อสอบแยก 6 หมวด
+                <Link href="/courses/nesdc/mini-drill/nesdc-mini_drill-set-01">
+                  สศช. Mini Drill 10 ข้อ
                 </Link>
               </li>
               <li>
-                <Link href="/courses/police_admin/saraban/summary">
-                  โน้ตสรุปสารบรรณ + ลักษณะที่ 54
+                <Link href="/vocab">
+                  การ์ดคำศัพท์อังกฤษ 3,000 คำ
                 </Link>
               </li>
               <li>
-                <Link href="/courses/police_admin/computer/summary">
-                  ชีทสรุปคอมพิวเตอร์
+                <Link href="/shop">
+                  ร้านค้า ชีทสรุป PDF
                 </Link>
               </li>
             </ul>

@@ -11,11 +11,11 @@ import { isCourseOpen, VISIBLE_COURSES } from '@/courses/registry';
 import { absoluteUrl, buildMetadata, serializeJsonLd, siteConfig } from '@/lib/seo';
 
 export const metadata: Metadata = buildMetadata({
-  title: 'ข้อสอบราชการพร้อมเฉลย ฟรี: ก.พ. ภาค ก นายสิบตำรวจ สศช. สทนช. กทท.',
+  title: 'ข้อสอบราชการพร้อมเฉลย ฟรี: ก.พ. ภาค ก สศช. สทนช. กทท.',
   description:
-    'ข้อสอบราชการออนไลน์ฟรี พร้อมเฉลยละเอียดและโน้ตสรุป ครบ 5 สนาม: ก.พ. ภาค ก นายสิบตำรวจ สศช. สทนช. และการท่าเรือแห่งประเทศไทย (กทท.) จับเวลาเหมือนสนามจริง ไม่ต้องสมัคร',
+    'ข้อสอบราชการออนไลน์ฟรี พร้อมเฉลยละเอียดและโน้ตสรุป ครบ 4 สนาม: ก.พ. ภาค ก สศช. สทนช. และการท่าเรือแห่งประเทศไทย (กทท.) จับเวลาเหมือนสนามจริง ไม่ต้องสมัคร',
   path: '/',
-  keywords: ['ข้อสอบราชการ', 'ข้อสอบ ก.พ.', 'ติวสอบนายสิบตำรวจ', 'ข้อสอบการท่าเรือ', 'ข้อสอบ สศช.', 'ข้อสอบ สทนช.', 'แนวข้อสอบตำรวจ'],
+  keywords: ['ข้อสอบราชการ', 'ข้อสอบ ก.พ.', 'ภาค ก', 'ข้อสอบการท่าเรือ', 'ข้อสอบ สศช.', 'ข้อสอบ สทนช.'],
 });
 
 export default function PlatformHome() {
@@ -23,10 +23,10 @@ export default function PlatformHome() {
     '@context': 'https://schema.org',
     '@type': ['CollectionPage', 'WebPage'],
     '@id': `${siteConfig.baseUrl}/#home`,
-    name: 'SlothMoveTH แพลตฟอร์มเตรียมสอบนายสิบตำรวจ',
+    name: 'SlothMoveTH ข้อสอบราชการพร้อมเฉลย ฟรี',
     url: siteConfig.baseUrl,
     description:
-      'เตรียมสอบนายสิบตำรวจครบ 6 วิชา พร้อมข้อสอบออนไลน์ เฉลยละเอียด Mock Test 150 ข้อ และระบบวิเคราะห์ผล',
+      'ข้อสอบราชการออนไลน์ฟรี พร้อมเฉลยละเอียดและโน้ตสรุป ก.พ. ภาค ก สศช. สทนช. และ กทท.',
     mainEntity: {
       '@type': 'ItemList',
       itemListElement: VISIBLE_COURSES.filter((course) => isCourseOpen(course.id)).map((course, index) => ({
@@ -36,12 +36,6 @@ export default function PlatformHome() {
         url: absoluteUrl(`/courses/${course.id}`),
       })),
     },
-    about: {
-      '@type': 'EducationalOccupationalProgram',
-      name: 'เตรียมสอบนายสิบตำรวจ สายอำนวยการ',
-      provider: { '@id': `${siteConfig.baseUrl}/#organization` },
-      educationalCredentialAwarded: 'การเตรียมความพร้อมสอบนายสิบตำรวจ'
-    }
   };
 
   const faqJsonLd = {

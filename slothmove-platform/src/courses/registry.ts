@@ -30,7 +30,12 @@ export const COURSES: CourseConfig[] = [
 
 // The MVP launches with the police preparation track first. Keep OCSC in the
 // registry so its content can be reopened later without deleting it.
-export const OPEN_COURSE_IDS = new Set(['police_admin', 'onwr', 'nesdc', 'pat', 'kp']);
+export const OPEN_COURSE_IDS = new Set(['onwr', 'nesdc', 'pat', 'kp']);
+// Closed for revision (shown greyed out as "ปิดปรับปรุง"). นายสิบตำรวจ closed 15 ธ.ค. 2569; middleware.ts serves the closed page for all its URLs.
+export const REVISION_COURSE_IDS = new Set(['police_admin']);
+export function isCourseUnderRevision(courseId: string) {
+  return REVISION_COURSE_IDS.has(courseId);
+}
 
 /** Only show courses that aren't hidden from the platform index */
 export const VISIBLE_COURSES = COURSES.filter((c) => !c.hidden && c.id !== 'ocsc'); // ocsc = old game-based ก.พ., replaced by kp
