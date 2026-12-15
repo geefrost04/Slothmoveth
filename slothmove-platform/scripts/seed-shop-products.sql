@@ -55,7 +55,7 @@ insert into public.products (id, title, description, price, type, metadata, is_p
 values (
   'sheet_kp_full',
   'ชุดเตรียมสอบ ก.พ. ภาค ก ฉบับเต็ม 3+1 เล่ม',
-  'ชีท PDF 623 หน้า คิดวิเคราะห์ ภาษาอังกฤษ ข้าราชการที่ดี แถมเล่มคำศัพท์ 3,133 คำ ในไฟล์เดียว',
+  'ชีท PDF 623 หน้า คิดวิเคราะห์ ภาษาอังกฤษ ข้าราชการที่ดี แถมเล่มคำศัพท์ 3,000 คำ ในไฟล์เดียว',
   19900, -- satang (199 THB); keep in step with priceThb in lib/shop.ts
   'sheet',
   '{"access_type":"paid","currency":"thb","shop_slug":"kp-full"}'::jsonb,
@@ -79,7 +79,7 @@ begin;
 insert into public.products (id, title, description, price, type, metadata, is_published)
 values (
   'sheet_kp_vocab',
-  'เล่มคำศัพท์ ก.พ. 3,133 คำ (ของขวัญสมาชิก)',
+  'เล่มคำศัพท์ ก.พ. 3,000 คำ (ของขวัญสมาชิก)',
   'ชีท PDF 215 หน้า ของขวัญสมาชิกที่สมัครถึง 15 ธ.ค. 2569',
   0,
   'sheet',
