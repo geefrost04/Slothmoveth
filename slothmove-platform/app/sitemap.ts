@@ -33,6 +33,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'weekly',
       priority: 0.8,
     },
+    {
+      url: absoluteUrl('/prakat-sob/cdd-pattanakorn-2570'),
+      lastModified: now,
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
     ...LISTED_PRODUCTS.map((product) => ({
       url: absoluteUrl(`/shop/${product.slug}`),
       lastModified: now,
