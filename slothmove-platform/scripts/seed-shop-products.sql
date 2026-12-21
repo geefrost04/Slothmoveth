@@ -93,4 +93,17 @@ select u.id, 'sheet_kp_vocab' from auth.users u
 where u.created_at < '2026-12-16 00:00:00+07'
   and not exists (select 1 from public.entitlements e where e.user_id = u.id and e.product_id = 'sheet_kp_vocab');
 
+-- CDD พัฒนากร set: sold as 4 volume files (parts) in shop-files: cdd-pattanakorn-1..4.pdf
+insert into public.products (id, title, description, price, type, metadata, is_published)
+values (
+  'sheet_cdd_pattanakorn',
+  'สรุปสอบพัฒนากร กรมการพัฒนาชุมชน ชุด 4 เล่ม',
+  'ชีท PDF 436 หน้า ชุด 4 เล่ม ครบ 5 หมวดตามประกาศ 18 ธ.ค. 2569 และสอบสัมภาษณ์',
+  14900,
+  'sheet',
+  '{"access_type":"paid","currency":"thb","shop_slug":"cdd-pattanakorn"}'::jsonb,
+  true
+)
+on conflict (id) do nothing;
+
 commit;

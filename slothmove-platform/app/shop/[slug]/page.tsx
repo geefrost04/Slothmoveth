@@ -67,7 +67,15 @@ export default async function SheetPage({
         <span>{gift ? 'สำหรับสมาชิกที่สมัครถึง 15 ธ.ค. 2569' : 'จ่ายครั้งเดียว ดาวน์โหลดได้ตลอด'}</span>
       </div>
       {owned ? (
-        <a className={styles.primary} href={`/api/shop/download/${product.slug}`}>ดาวน์โหลดไฟล์</a>
+        product.parts ? (
+          <ul className={styles.parts}>
+            {product.parts.map((part, i) => (
+              <li key={part.file}><a href={`/api/shop/download/${product.slug}?part=${i + 1}`}>{part.label}</a></li>
+            ))}
+          </ul>
+        ) : (
+          <a className={styles.primary} href={`/api/shop/download/${product.slug}`}>ดาวน์โหลดไฟล์</a>
+        )
       ) : gift ? (
         <Link className={styles.primary} href={`/shop/${gift.slug}`}>ดูชุด {gift.shortTitle}</Link>
       ) : product.status === 'on_sale' ? (

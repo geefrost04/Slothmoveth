@@ -32,9 +32,14 @@ export async function GET(request: Request, { params }: { params: Promise<{ slug
     return NextResponse.redirect(back);
   }
 
+  // ?part=N picks one of product.parts (phone-sized volumes); no part = the main file.
+  const partNo = Number(new URL(request.url).searchParams.get('part'));
+  const part = partNo ? product.parts?.[partNo - 1] : undefined;
+  if (partNo && !part) return NextResponse.json({ error: 'ไม่พบไฟล์นี้' }, { status: 404 });
+  const target = part ?? product;
   const { data, error } = await admin.storage
     .from(SHOP_BUCKET)
-    .createSignedUrl(product.file, 120, { download: product.downloadName });
+    .createSignedUrl(target.file, 120, { download: target.downloadName });
   if (error || !data?.signedUrl) {
     console.error('Shop download link error', slug, error);
     back.searchParams.set('download', 'unavailable');
