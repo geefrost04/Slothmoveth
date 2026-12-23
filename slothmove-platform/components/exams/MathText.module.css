@@ -1,0 +1,19 @@
+.mathText { white-space: pre-line; }
+
+.mathText sup {
+  position: static;
+  margin-left: 0.06em;
+  font-size: 0.62em;
+  line-height: 0;
+  vertical-align: super;
+}
+
+.mathText a {
+  color: var(--exam-red-dark);
+  font-weight: 800;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.mathText a:hover { color: var(--exam-red); }

@@ -7,6 +7,7 @@ import { recordExamCompletedAndMaybePrompt } from '@/lib/donate-prompt';
 import { ProductPitch } from '@/components/shop/ProductPitch';
 import { pitchProductFor } from '@/lib/shop';
 import { CoffeeNudge } from '@/components/CoffeeNudge';
+import { MathText } from './MathText';
 import { useEffect, useRef, useState } from 'react';
 import { queuePendingAttempt, type PendingAttempt } from '@/lib/pending-attempts';
 import { getSupabase } from '@/lib/supabase';
@@ -73,13 +74,6 @@ const SUBJECT_LABELS: Record<string, string> = {
   mock_test: 'Mock Test',
   mini_mock: 'Mini Mock'
 };
-const RICH_TEXT_PATTERN = /(https?:\/\/[^\s]+|\^\{[^}]+\}|\^[+-]?\d+|[⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁼⁽⁾ⁿ]+)/g;
-const SUPERSCRIPT_CHARACTERS: Record<string, string> = {
-  '⁰': '0', '¹': '1', '²': '2', '³': '3', '⁴': '4',
-  '⁵': '5', '⁶': '6', '⁷': '7', '⁸': '8', '⁹': '9',
-  '⁺': '+', '⁻': '−', '⁼': '=', '⁽': '(', '⁾': ')', 'ⁿ': 'n'
-};
-
 // Score reveal timing, taken from the Lighthouse score gauge (captured with reanimate):
 // the ring starts after 250 ms and fills over 1000 ms with CSS `ease`.
 const SCORE_REVEAL_DELAY_MS = 250;
@@ -131,32 +125,6 @@ function splitExplanation(explanation: string) {
     .split('\n')
     .map((paragraph) => paragraph.trim())
     .filter(Boolean);
-}
-
-function MathText({ text, linkUrls = false }: { text: string; linkUrls?: boolean }) {
-  const parts = text.split(RICH_TEXT_PATTERN).filter(Boolean);
-  return (
-    <span className={styles.mathText}>
-      {parts.map((part, index) => {
-        if (linkUrls && (part.startsWith('http://') || part.startsWith('https://'))) {
-          return (
-            <a key={`${part}-${index}`} href={part} target="_blank" rel="noreferrer">
-              ดูวิดีโอประกอบ
-            </a>
-          );
-        }
-
-        const isCaretExponent = part.startsWith('^');
-        const isUnicodeExponent = [...part].every((character) => character in SUPERSCRIPT_CHARACTERS);
-        if (!isCaretExponent && !isUnicodeExponent) return thaiWrap(part);
-
-        const exponent = isCaretExponent
-          ? part.slice(1).replace(/^\{(.+)\}$/, '$1')
-          : [...part].map((character) => SUPERSCRIPT_CHARACTERS[character]).join('');
-        return <sup key={`${part}-${index}`}>{exponent}</sup>;
-      })}
-    </span>
-  );
 }
 
 function ClockIcon() {
@@ -1243,7 +1211,7 @@ export function ExamRunner({
               <span className={styles.loginPromptEyebrow}>เก็บความก้าวหน้าของคุณ</span>
               <h2 id="save-result-title">เข้าสู่ระบบเพื่อบันทึกผลสอบ</h2>
               <p id="save-result-description">
-                ผลสอบครั้งนี้พักไว้ในอุปกรณ์แล้ว เมื่อเข้าสู่ระบบ ระบบจะนำคะแนนเข้าสู่ Dashboard ให้อัตโนมัติ
+                ผลสอบครั้งนี้พักไว้ในอุปกรณ์แล้ว เมื่อเข้าสู่ระบบ คะแนนจะไปอยู่ในหน้า "ของฉัน" ให้อัตโนมัติ
               </p>
               <div className={styles.loginPromptScore}>
                 <span>คะแนนครั้งนี้</span>

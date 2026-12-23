@@ -162,11 +162,11 @@ export function Footer() {
 
           {/* Column 3: Dashboard & Stats */}
           <div className={styles.navGroup}>
-            <h3 className={styles.groupTitle}>แดชบอร์ด &amp; ผลสอบ</h3>
+            <h3 className={styles.groupTitle}>ของฉัน</h3>
             <ul className={styles.linkList}>
               <li>
                 <Link href="/dashboard">
-                  สถิติ ประวัติคะแนน และข้อที่ตอบผิด
+                  ชีทที่ซื้อ คะแนน และข้อที่เคยผิด
                 </Link>
               </li>
               <li>

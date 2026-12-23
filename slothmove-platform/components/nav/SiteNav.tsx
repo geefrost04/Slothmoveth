@@ -267,7 +267,7 @@ export function SiteNav({ course }: { course?: CourseConfig }) {
           {user ? (
             <>
               <Link href="/dashboard" className={`${styles.action} ${isActive('/dashboard') ? styles.current : ''}`} title={displayName || 'สมาชิก'}>
-                <NavControlIcon type="dashboard" /><span>Dashboard</span>
+                <NavControlIcon type="dashboard" /><span>ของฉัน</span>
               </Link>
               <button type="button" onClick={logout} className={`${styles.action} ${styles.quiet}`}>
                 <NavControlIcon type="logout" /><span>ออกจากระบบ</span>
@@ -354,7 +354,7 @@ export function SiteNav({ course }: { course?: CourseConfig }) {
           </Link>
           <Link href="/dashboard">
             <span className={styles.drawerIcon}><NavControlIcon type="dashboard" /></span>
-            <span><strong>Dashboard ของฉัน</strong><small>ประวัติสอบ · สมุดข้อผิด · จุดที่ควรฝึก</small></span>
+            <span><strong>ของฉัน</strong><small>ชีทที่ซื้อ · ข้อที่เคยผิด · คะแนนล่าสุด</small></span>
             <ArrowIcon />
           </Link>
           {user ? null : (
