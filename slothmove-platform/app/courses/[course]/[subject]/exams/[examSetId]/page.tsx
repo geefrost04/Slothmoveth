@@ -57,8 +57,8 @@ export default async function CourseExamPage({
       initialData={initialData}
       course={{ id: courseId, subjectId, subjectTitle: result.subject.title }}
       freeCompletionOffer={{
-        catalogHref: `/courses/${courseId}/${subjectId}`,
-        catalogLabel: `เลือกชุด${result.subject.title}`,
+        catalogHref: `/courses/${courseId}/exams`,
+        catalogLabel: 'กลับไปเลือกชุด',
         nextSet: next && next.id !== examSetId ? {
           href: `/courses/${courseId}/${subjectId}/exams/${next.id}`,
           title: next.title,

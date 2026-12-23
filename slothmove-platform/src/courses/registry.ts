@@ -18,6 +18,7 @@ import { onwrConfig } from './onwr/config';
 import { nesdcConfig } from './nesdc/config';
 import { patConfig } from './pat/config';
 import { kpConfig } from './kp/config';
+import { cddConfig } from './cdd/config';
 
 export const COURSES: CourseConfig[] = [
   policeAdminConfig,
@@ -26,11 +27,12 @@ export const COURSES: CourseConfig[] = [
   nesdcConfig,
   patConfig,
   kpConfig,
+  cddConfig,
 ];
 
 // The MVP launches with the police preparation track first. Keep OCSC in the
 // registry so its content can be reopened later without deleting it.
-export const OPEN_COURSE_IDS = new Set(['onwr', 'nesdc', 'pat', 'kp']);
+export const OPEN_COURSE_IDS = new Set(['onwr', 'nesdc', 'pat', 'kp', 'cdd']);
 // Closed for revision (shown greyed out as "ปิดปรับปรุง"). นายสิบตำรวจ closed 15 ธ.ค. 2569; middleware.ts serves the closed page for all its URLs.
 export const REVISION_COURSE_IDS = new Set(['police_admin']);
 export function isCourseUnderRevision(courseId: string) {

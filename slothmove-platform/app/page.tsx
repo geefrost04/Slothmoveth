@@ -1,21 +1,25 @@
 import type { Metadata } from 'next';
 import { SiteNav } from '@/components/nav/SiteNav';
-import { Hero } from '@/components/Hero';
-import { ProductShowcase } from '@/components/ProductShowcase';
-import { Why } from '@/components/Why';
+import { HomeExams, HomeHero, HomePrakat, HomeSheets } from '@/components/home/Home';
 import { FAQ } from '@/components/FAQ';
 import { VocabPromo } from '@/components/vocab/VocabPromo';
 import { Footer } from '@/components/Footer';
 import { FAQ_ITEMS } from '@/lib/faq';
 import { isCourseOpen, VISIBLE_COURSES } from '@/courses/registry';
 import { absoluteUrl, buildMetadata, serializeJsonLd, siteConfig } from '@/lib/seo';
+import '@fontsource/anuphan/400.css';
+import '@fontsource/anuphan/600.css';
+import '@fontsource/anuphan/700.css';
+
+// Refresh hourly so the days-left badge and the dates list stay right.
+export const revalidate = 3600;
 
 export const metadata: Metadata = buildMetadata({
-  title: 'ข้อสอบราชการพร้อมเฉลย ฟรี: ก.พ. ภาค ก สศช. สทนช. กทท.',
+  title: 'ประกาศสอบราชการ อ่านง่าย พร้อมชีทและข้อสอบฟรี',
   description:
-    'ข้อสอบราชการออนไลน์ฟรี พร้อมเฉลยละเอียดและโน้ตสรุป ครบ 4 สนาม: ก.พ. ภาค ก สศช. สทนช. และการท่าเรือแห่งประเทศไทย (กทท.) จับเวลาเหมือนสนามจริง ไม่ต้องสมัคร',
+    'สรุปประกาศสอบราชการให้อ่านจบในหน้าเดียว พร้อมชีทเตรียมสอบ และข้อสอบฟรีพร้อมเฉลย ก.พ. ภาค ก สศช. สทนช. และการท่าเรือแห่งประเทศไทย (กทท.)',
   path: '/',
-  keywords: ['ข้อสอบราชการ', 'ข้อสอบ ก.พ.', 'ภาค ก', 'ข้อสอบการท่าเรือ', 'ข้อสอบ สศช.', 'ข้อสอบ สทนช.'],
+  keywords: ['ประกาศสอบราชการ', 'สอบพัฒนากร 2570', 'ข้อสอบราชการ', 'ข้อสอบ ก.พ.', 'ภาค ก', 'ข้อสอบการท่าเรือ', 'ข้อสอบ สศช.', 'ข้อสอบ สทนช.'],
 });
 
 export default function PlatformHome() {
@@ -23,10 +27,10 @@ export default function PlatformHome() {
     '@context': 'https://schema.org',
     '@type': ['CollectionPage', 'WebPage'],
     '@id': `${siteConfig.baseUrl}/#home`,
-    name: 'SlothMoveTH ข้อสอบราชการพร้อมเฉลย ฟรี',
+    name: 'SlothMoveTH ประกาศสอบ ชีท และข้อสอบราชการ',
     url: siteConfig.baseUrl,
     description:
-      'ข้อสอบราชการออนไลน์ฟรี พร้อมเฉลยละเอียดและโน้ตสรุป ก.พ. ภาค ก สศช. สทนช. และ กทท.',
+      'สรุปประกาศสอบราชการ ชีทเตรียมสอบ และข้อสอบฟรีพร้อมเฉลย ก.พ. ภาค ก สศช. สทนช. และ กทท.',
     mainEntity: {
       '@type': 'ItemList',
       itemListElement: VISIBLE_COURSES.filter((course) => isCourseOpen(course.id)).map((course, index) => ({
@@ -60,12 +64,13 @@ export default function PlatformHome() {
       </a>
       <SiteNav />
       <main id="main-content">
-        <Hero />
-        <div style={{ padding: '32px 16px 8px' }}>
+        <HomeHero />
+        <HomePrakat />
+        <HomeExams />
+        <HomeSheets />
+        <div style={{ padding: '0 20px 60px', background: '#fff' }}>
           <VocabPromo from="home" />
         </div>
-        <ProductShowcase />
-        <Why />
         <FAQ />
       </main>
       <Footer />

@@ -7,6 +7,7 @@ import { Footer } from '@/components/Footer';
 import { buildMetadata } from '@/lib/seo';
 import { CheckoutButton } from '@/components/commerce/CheckoutButton';
 import { formatThb, getProduct } from '@/lib/shop';
+import { applyStatus, getPrakat } from '@/lib/prakat';
 import '@fontsource/anuphan/400.css';
 import '@fontsource/anuphan/500.css';
 import '@fontsource/anuphan/600.css';
@@ -27,15 +28,7 @@ export const metadata: Metadata = buildMetadata({
   path: '/prakat-sob/cdd-pattanakorn-2570',
 });
 
-const OPEN = Date.parse('2026-12-28T08:30:00+07:00');
-const CLOSE = Date.parse('2027-01-19T16:30:00+07:00');
-const DAY = 86_400_000;
-
-function applyStatus(now: number) {
-  if (now < OPEN) return { tone: 'soon', text: `เปิดรับสมัครอีก ${Math.ceil((OPEN - now) / DAY)} วัน` };
-  if (now <= CLOSE) return { tone: 'open', text: `เปิดรับสมัครอยู่ · เหลือ ${Math.ceil((CLOSE - now) / DAY)} วัน` };
-  return { tone: 'closed', text: 'ปิดรับสมัครแล้ว' };
-}
+const PRAKAT = getPrakat('cdd-pattanakorn-2570')!;
 
 const M = ({ children }: { children: ReactNode }) => <mark className={styles.mark}>{children}</mark>;
 const Ref = ({ children }: { children: ReactNode }) => <span className={styles.ref}>{children}</span>;
@@ -65,7 +58,7 @@ function Card({ icon, title, tone, children, id }: { icon: string; title: string
 }
 
 export default function CddPattanakorn2570() {
-  const status = applyStatus(Date.now());
+  const status = applyStatus(PRAKAT, Date.now());
   const sheet = getProduct('cdd-pattanakorn');
 
   return (
@@ -74,7 +67,7 @@ export default function CddPattanakorn2570() {
       <main id="main-content" className={styles.page}>
         <div className={styles.wrap}>
           <nav className={styles.crumbs} aria-label="breadcrumb">
-            <span>ประกาศสอบ</span><span aria-hidden="true">/</span><span aria-current="page">พัฒนากร 2570</span>
+            <Link href="/prakat-sob">ประกาศสอบ</Link><span aria-hidden="true">/</span><span aria-current="page">พัฒนากร 2570</span>
           </nav>
 
           {/* หัว */}
@@ -197,6 +190,8 @@ export default function CddPattanakorn2570() {
           </Card>
 
           {/* ชีท: ข้อมูลเดียวกับหน้าสินค้า */}
+          <Link className={styles.goldBtn} href="/courses/cdd/exams">ลองทำข้อสอบพัฒนากรฟรี 16 ชุด มีเฉลยทุกข้อ →</Link>
+
           {sheet ? (
             <section className={styles.sheet} aria-labelledby="sheet">
               <p className={styles.sheetKicker}>ชีทของสนามนี้ · โดย SlothMove</p>

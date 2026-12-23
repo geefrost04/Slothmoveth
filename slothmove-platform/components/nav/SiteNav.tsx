@@ -12,7 +12,7 @@ import { triggerDonatePrompt } from '@/lib/donate-prompt';
 import styles from './SiteNav.module.css';
 
 // One top bar for the whole site. Inside a course it adds the course chip, a back link
-// and the course's main action (police: Mock Test, ONWR: Mini Mock).
+// and the course's main action (police: Mock Test, others: choose an exam set).
 
 type CourseNavMeta = {
   chip: string;
@@ -47,7 +47,7 @@ const COURSE_NAV: Record<string, CourseNavMeta> = {
     hubTitle: 'หน้ารวม 9 หัวข้อ สทนช.',
     hubNote: 'Mini Mock · Mini Drill · โน้ตและข้อสอบรายหัวข้อ',
     topicWord: 'หัวข้อ',
-    primary: { label: 'Mini Mock', href: '/courses/onwr/mini-mock/onwr-mini_mock-set-01', title: 'Mini Mock 30 ข้อ', note: 'คละครบ 9 หัวข้อ จับเวลา 36 นาที' }
+    primary: { label: 'ทำข้อสอบ', href: '/courses/onwr/exams', title: 'ทำข้อสอบ', note: 'เลือกชุดที่อยากทำ มีเฉลยทุกข้อ' }
   },
   nesdc: {
     chip: 'สศช.',
@@ -57,7 +57,7 @@ const COURSE_NAV: Record<string, CourseNavMeta> = {
     hubTitle: 'หน้ารวม 7 หัวข้อ สศช.',
     hubNote: 'Mini Mock · Mini Drill · โน้ตและข้อสอบรายหัวข้อ',
     topicWord: 'หัวข้อ',
-    primary: { label: 'Mini Mock', href: '/courses/nesdc/mini-mock/nesdc-mini_mock-set-01', title: 'Mini Mock 30 ข้อ', note: 'คละครบ 7 หัวข้อ จับเวลา 36 นาที' }
+    primary: { label: 'ทำข้อสอบ', href: '/courses/nesdc/exams', title: 'ทำข้อสอบ', note: 'เลือกชุดที่อยากทำ มีเฉลยทุกข้อ' }
   },
   pat: {
     chip: 'กทท.',
@@ -67,7 +67,7 @@ const COURSE_NAV: Record<string, CourseNavMeta> = {
     hubTitle: 'หน้ารวม 7 หัวข้อ กทท.',
     hubNote: 'Mini Mock · โน้ตและข้อสอบรายหัวข้อ · ภาคปฏิบัติการ · สัมภาษณ์',
     topicWord: 'หัวข้อ',
-    primary: { label: 'Mini Mock', href: '/courses/pat/mini-mock/pat-mini_mock-set-01', title: 'Mini Mock 30 ข้อ', note: 'คละครบ 7 หัวข้อ จับเวลา 36 นาที' }
+    primary: { label: 'ทำข้อสอบ', href: '/courses/pat/exams', title: 'ทำข้อสอบ', note: 'เลือกชุดที่อยากทำ มีเฉลยทุกข้อ' }
   },
   kp: {
     chip: 'ก.พ. ภาค ก',
@@ -79,12 +79,22 @@ const COURSE_NAV: Record<string, CourseNavMeta> = {
     hubTitle: 'หน้ารวม 3 วิชา ก.พ.',
     hubNote: 'Mini Mock · โน้ตและข้อสอบรายวิชา',
     topicWord: 'วิชา',
-    primary: { label: 'Mini Mock', href: '/courses/kp/mini-mock/kp-mini_mock-set-01', title: 'Mini Mock 40 ข้อ', note: 'คละ 3 วิชาตามสัดส่วนคะแนน จับเวลา 48 นาที' }
+    primary: { label: 'ทำข้อสอบ', href: '/courses/kp/exams', title: 'ทำข้อสอบ', note: 'เลือกชุดที่อยากทำ มีเฉลยทุกข้อ' }
+  },
+  cdd: {
+    chip: 'พัฒนากร',
+    accent: '#17653a',
+    soft: '#e2f3e7',
+    line: '#cbe5d3',
+    hubTitle: 'ข้อสอบพัฒนากร 16 หัวข้อ',
+    hubNote: 'หัวข้อละ 1 ชุด มีเฉลยทุกข้อ',
+    topicWord: 'หัวข้อ',
+    primary: { label: 'ทำข้อสอบ', href: '/courses/cdd/exams', title: 'ทำข้อสอบ', note: 'เลือกหัวข้อที่อยากทำ' }
   }
 };
 
 const FACEBOOK_URL = 'https://www.facebook.com/profile.php?id=61589670089745';
-const COURSE_LEVEL_PAGES = new Set(['mini-mock', 'mini-drill', 'mock-test', 'leaderboard']);
+const COURSE_LEVEL_PAGES = new Set(['mini-mock', 'mini-drill', 'mock-test', 'leaderboard', 'exams']);
 
 function CardsIcon() {
   return (
@@ -100,6 +110,14 @@ function BagIcon() {
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M5 8h14l-1.2 12.1a1 1 0 0 1-1 .9H7.2a1 1 0 0 1-1-.9z" />
       <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+    </svg>
+  );
+}
+
+function MegaphoneIcon() {
+  return (
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M4 10v4h3l9 5V5L7 10z" /><path d="M7 14v5h3v-3.3" /><path d="M19.5 9.5a4 4 0 0 1 0 5" />
     </svg>
   );
 }
@@ -122,6 +140,9 @@ function backTarget(course: CourseConfig, segments: string[], topicWord: string)
   if (segments[0] !== 'courses' || segments[1] !== course.id || segments.length <= 2) return null;
   const hub = { href: `/courses/${course.id}`, label: 'กลับหน้าคอร์ส' };
   const area = segments[2];
+  if (course.id === 'cdd' && segments.length === 3) return null; // the picker is the course page
+  // From inside an exam, go back to the page that lists the sets.
+  if (course.id !== 'police_admin' && (['mini-mock', 'mini-drill'].includes(area) || segments[3] === 'exams')) return { href: `/courses/${course.id}/exams`, label: 'กลับไปเลือกชุด' };
   if (segments.length === 3 || COURSE_LEVEL_PAGES.has(area)) return hub;
   const subjectHref = `/courses/${course.id}/${area}`;
   // Police special cases kept from the old police nav.
@@ -223,7 +244,7 @@ export function SiteNav({ course }: { course?: CourseConfig }) {
         </div>
 
         <nav className={styles.actions} aria-label="เมนูหลัก">
-          {meta ? (
+          {meta && pathname !== meta.primary.href ? (
             <Link href={meta.primary.href} className={`${styles.action} ${styles.primary}`} title={meta.primary.title}>
               <SparkIcon /><span>{meta.primary.label}</span>
             </Link>
@@ -231,6 +252,9 @@ export function SiteNav({ course }: { course?: CourseConfig }) {
           <button type="button" className={`${styles.action} ${styles.coffee}`} onClick={() => triggerDonatePrompt('nav')} title="เลี้ยงกาแฟ SlothMove" aria-label="เลี้ยงกาแฟ SlothMove">
             <span aria-hidden="true">☕</span>
           </button>
+          <Link href="/prakat-sob" className={`${styles.action} ${isActive('/prakat-sob') ? styles.current : ''}`}>
+            <MegaphoneIcon /><span>ประกาศสอบ</span>
+          </Link>
           <Link href="/courses" className={`${styles.action} ${isActive('/courses') && !course ? styles.current : ''}`}>
             <NavControlIcon type="exam" /><span>สนามสอบ</span>
           </Link>
@@ -308,6 +332,11 @@ export function SiteNav({ course }: { course?: CourseConfig }) {
               <ArrowIcon />
             </Link>
           ) : null}
+          <Link href="/prakat-sob">
+            <span className={styles.drawerIcon}><MegaphoneIcon /></span>
+            <span><strong>ประกาศสอบ</strong><small>สรุปจากประกาศจริง อ่านจบในหน้าเดียว</small></span>
+            <ArrowIcon />
+          </Link>
           <Link href="/courses">
             <span className={styles.drawerIcon}><NavControlIcon type="exam" /></span>
             <span><strong>สนามสอบทั้งหมด</strong><small>นายสิบตำรวจ · สทนช. · สนามอื่น</small></span>

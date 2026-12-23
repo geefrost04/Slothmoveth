@@ -7,14 +7,10 @@ export function FAQ() {
   const [openIdx, setOpenIdx] = useState<number | null>(0);
 
   return (
-    <section id="faq" className="faq-section">
+    <section id="faq" className="faq-section" style={{ minHeight: 0, padding: '56px 0 64px' }}>
       <div className="container">
         <div style={{ textAlign: 'center', marginBottom: 'var(--space-xl)' }}>
-          <div className="section-label" style={{ justifyContent: 'center' }}>FAQ</div>
-          <h2 className="section-title">คำถามที่พบบ่อย</h2>
-          <p className="section-subtitle" style={{ margin: '0 auto' }}>
-            เรื่องคอร์ส ข้อสอบ และการสนับสนุนโปรเจกต์
-          </p>
+          <h2 className="section-title" style={{ letterSpacing: 0 }}>คำถามที่พบบ่อย</h2>
         </div>
 
         <div className="faq-inner">

@@ -154,11 +154,11 @@
 .drawerPrimary .drawerIcon { background: rgba(255, 255, 255, 0.16); color: var(--nav-on-fill, #fff); }
 .drawerQuiet { margin-top: 6px; color: #64748b !important; }
 
-@media (max-width: 1080px) {
+@media (max-width: 1440px) {
   .back { display: none; }
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1140px) {
   .actions { display: none; }
   .mobile { display: flex; }
   .inner { min-height: 58px; gap: 10px; }

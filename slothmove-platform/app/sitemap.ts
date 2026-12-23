@@ -4,6 +4,7 @@ import type { MetadataRoute } from 'next';
 import { COURSES, isCourseOpen } from '@/courses/registry';
 import { absoluteUrl } from '@/lib/seo';
 import { LISTED_PRODUCTS } from '@/lib/shop';
+import { PRAKATS, prakatHref } from '@/lib/prakat';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
@@ -33,12 +34,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'weekly',
       priority: 0.8,
     },
-    {
-      url: absoluteUrl('/prakat-sob/cdd-pattanakorn-2570'),
+    ...['/prakat-sob', ...PRAKATS.map(prakatHref)].map((path) => ({
+      url: absoluteUrl(path),
       lastModified: now,
-      changeFrequency: 'weekly',
+      changeFrequency: 'weekly' as const,
       priority: 0.8,
-    },
+    })),
     ...LISTED_PRODUCTS.map((product) => ({
       url: absoluteUrl(`/shop/${product.slug}`),
       lastModified: now,
@@ -47,12 +48,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
   ];
 
-  const coursePages: MetadataRoute.Sitemap = COURSES.filter((course) => isCourseOpen(course.id)).flatMap((course) => [
+  const coursePages: MetadataRoute.Sitemap = COURSES.filter((course) => isCourseOpen(course.id)).flatMap((course) => course.id === 'cdd' ? [{
+    // พัฒนากร: the course and topic pages redirect to the picker
+    url: absoluteUrl('/courses/cdd/exams'),
+    lastModified: now,
+    changeFrequency: 'weekly' as const,
+    priority: 0.9,
+  }] : [
     {
       url: absoluteUrl(`/courses/${course.id}`),
       lastModified: now,
       changeFrequency: 'weekly',
       priority: course.meta.migrated ? 0.9 : 0.7,
+    },
+    {
+      url: absoluteUrl(`/courses/${course.id}/exams`),
+      lastModified: now,
+      changeFrequency: 'weekly' as const,
+      priority: 0.8,
     },
     ...course.subjects.map((subject) => ({
       url: absoluteUrl(`/courses/${course.id}/${subject.id}`),

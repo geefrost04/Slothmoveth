@@ -218,11 +218,11 @@ export function ExamRunner({
   const subjectId = course?.subjectId ?? examSetId.match(/^police-([a-z_]+)-(?:set|quick|p54)-/)?.[1] ?? 'math';
   const subjectTitle = course?.subjectTitle ?? SUBJECT_LABELS[subjectId] ?? 'รายวิชา';
   const subjectHref = course
-    ? course.subjectId === 'mini_mock' || course.subjectId === 'mini_drill' ? `/courses/${course.id}` : `/courses/${course.id}/${course.subjectId}`
+    ? `/courses/${course.id}/exams`
     : subjectId === 'mock_test' || subjectId === 'mini_mock'
       ? '/courses/police_admin'
       : `/courses/police_admin/${subjectId}`;
-  const backLabel = ['mini_mock', 'mini_drill', 'mock_test'].includes(subjectId) ? 'กลับหน้าคอร์ส' : course ? 'กลับหน้าหัวข้อ' : `กลับหน้าวิชา${subjectTitle}`;
+  const backLabel = course ? 'กลับไปเลือกชุด' : ['mini_mock', 'mini_drill', 'mock_test'].includes(subjectId) ? 'กลับหน้าคอร์ส' : `กลับหน้าวิชา${subjectTitle}`;
   const dailyPracticeSubjectId = subjectId === 'mock_test' || subjectId === 'mini_mock'
     ? 'math'
     : subjectId;

@@ -175,9 +175,7 @@ export function NesdcCourseHomeClient({
                 </li>
               ))}
             </ol>
-            <Link href={nextStep.href} className={styles.pathCta}>
-              {anyDone ? 'ทำต่อ' : 'เริ่ม'} {nextStep.label} ฟรี <b aria-hidden="true">→</b>
-            </Link>
+            <Link href="/courses/nesdc/exams" className={styles.pathCta}>ทำข้อสอบ เลือกชุด</Link>
           </aside>
         </section>
 

@@ -40,8 +40,8 @@ export default async function NesdcMiniMockPage({ params }: { params: Promise<{ 
       initialData={initialData}
       course={{ id: 'nesdc', subjectId: 'mini_mock', subjectTitle: 'Mini Mock' }}
       freeCompletionOffer={{
-        catalogHref: '/courses/nesdc',
-        catalogLabel: 'กลับหน้าคอร์ส สศช.',
+        catalogHref: '/courses/nesdc/exams',
+        catalogLabel: 'กลับไปเลือกชุด',
         nextSet: next && next.id !== examSetId ? {
           href: `/courses/nesdc/mini-mock/${next.id}`,
           title: next.title,

@@ -68,6 +68,18 @@ export const LOCAL_COURSES: Record<string, LocalCourseMeta> = {
     fill: '#f5b800',
     onFill: '#1c1917',
     onFillMuted: '#4a3b00'
+  },
+  cdd: {
+    id: 'cdd',
+    short: 'พัฒนากร',
+    readerLabel: 'พัฒนากร กรมการพัฒนาชุมชน',
+    accent: '#17653a',
+    accentDark: '#0e4627',
+    accentLight: '#2f8f57',
+    soft: '#e2f3e7',
+    line: '#cbe5d3',
+    ink: '#14281c',
+    accentRgb: '23, 101, 58'
   }
 };
 

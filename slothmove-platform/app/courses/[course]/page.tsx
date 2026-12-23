@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { notFound } from 'next/navigation';
+import { notFound, redirect } from 'next/navigation';
 import { getCourse, isCourseOpen } from '@/courses/registry';
 import { CourseLayout } from '@/components/course/CourseLayout';
 import { CourseHero } from '@/components/course/CourseHero';
@@ -20,6 +20,7 @@ export default async function CoursePage({
   params: Promise<{ course: string }>;
 }) {
   const { course: courseId } = await params;
+  if (courseId === 'cdd') redirect('/courses/cdd/exams'); // exam sets only, no free notes
   const course = getCourse(courseId);
   if (!course) notFound();
   const isOpen = isCourseOpen(course.id);

@@ -40,8 +40,8 @@ export default async function PatMiniMockPage({ params }: { params: Promise<{ ex
       initialData={initialData}
       course={{ id: 'pat', subjectId: 'mini_mock', subjectTitle: 'Mini Mock' }}
       freeCompletionOffer={{
-        catalogHref: '/courses/pat',
-        catalogLabel: 'กลับหน้าคอร์ส กทท.',
+        catalogHref: '/courses/pat/exams',
+        catalogLabel: 'กลับไปเลือกชุด',
         nextSet: next && next.id !== examSetId ? {
           href: `/courses/pat/mini-mock/${next.id}`,
           title: next.title,

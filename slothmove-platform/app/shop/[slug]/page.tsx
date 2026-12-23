@@ -8,6 +8,7 @@ import { CheckoutButton } from '@/components/commerce/CheckoutButton';
 import { ProductThumb } from '@/components/shop/ProductThumb';
 import { buildMetadata } from '@/lib/seo';
 import { formatThb, getProduct, kindLabel, PRODUCTS } from '@/lib/shop';
+import { prakatForSheet, prakatHref } from '@/lib/prakat';
 import { getSupabaseServer } from '@/lib/supabase-server';
 import styles from '@/components/shop/Shop.module.css';
 
@@ -58,6 +59,7 @@ export default async function SheetPage({
   const { download } = await searchParams;
   const owned = product.status === 'on_sale' && (await ownsProduct(product.productId));
   const notice = download ? DOWNLOAD_NOTICE[download] : null;
+  const prakat = prakatForSheet(product.slug);
   const gift = product.giftFor ? getProduct(product.giftFor) : null;
 
   const buyBox = (
@@ -96,6 +98,7 @@ export default async function SheetPage({
         <li>{product.updated}</li>
         <li>{owned ? (gift ? 'บัญชีนี้ได้รับสิทธิ์แล้ว กดดาวน์โหลดได้ทุกเมื่อ' : 'บัญชีนี้ซื้อแล้ว กดดาวน์โหลดซ้ำได้ทุกเมื่อ') : gift ? `ไม่ใช่สมาชิกรุ่นแรก เล่มนี้อยู่ในชุด ${gift.shortTitle}` : 'ต้องเข้าสู่ระบบก่อนซื้อ (สมัครฟรี)'}</li>
       </ul>
+      {prakat ? <Link className={styles.sample} href={prakatHref(prakat)}>อ่านสรุปประกาศสอบ{prakat.short} →</Link> : null}
       {product.freeSample && !owned ? <Link className={styles.sample} href={product.freeSample.href}>{product.freeSample.label} →</Link> : null}
     </div>
   );

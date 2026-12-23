@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { localCourse } from '@/lib/localCourses';
-import { notFound } from 'next/navigation';
+import { notFound, redirect } from 'next/navigation';
 import { getSubject, isCourseOpen } from '@/courses/registry';
 import { getCourseKnowledgeData } from '@/courses/content-registry';
 import { CourseLayout } from '@/components/course/CourseLayout';
@@ -18,6 +18,7 @@ export default async function SubjectPage({
   params: Promise<{ course: string; subject: string }>;
 }) {
   const { course: courseId, subject: subjectId } = await params;
+  if (courseId === 'cdd') redirect('/courses/cdd/exams'); // exam sets only, no free notes
   const result = getSubject(courseId, subjectId);
   if (!result) notFound();
 

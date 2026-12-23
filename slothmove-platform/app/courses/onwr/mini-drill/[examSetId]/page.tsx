@@ -40,8 +40,8 @@ export default async function OnwrMiniDrillPage({ params }: { params: Promise<{ 
       initialData={initialData}
       course={{ id: 'onwr', subjectId: 'mini_drill', subjectTitle: 'Mini Drill' }}
       freeCompletionOffer={{
-        catalogHref: '/courses/onwr',
-        catalogLabel: 'กลับหน้าคอร์ส สทนช.',
+        catalogHref: '/courses/onwr/exams',
+        catalogLabel: 'กลับไปเลือกชุด',
         nextSet: next && next.id !== examSetId ? {
           href: `/courses/onwr/mini-drill/${next.id}`,
           title: next.title,

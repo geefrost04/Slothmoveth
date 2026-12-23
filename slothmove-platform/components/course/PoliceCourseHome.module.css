@@ -74,6 +74,9 @@
 .pathCta:hover { background: var(--accent-fill-hover, #5f111a); color: var(--on-accent-fill, #fff); }
 .pathCta:hover b { transform: translateX(3px); }
 
+.pathShop { display: block; margin-top: 10px; padding: 12px 18px; border: 2px solid currentColor; border-radius: 12px; color: var(--accent, #1c1917); font-size: 16px; font-weight: 700; text-align: center; text-decoration: none; }
+.pathShop:hover { background: rgba(0, 0, 0, .04); }
+
 /* Jump links */
 .jump {
   position: sticky; top: 72px; z-index: 5;

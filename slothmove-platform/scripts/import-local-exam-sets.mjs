@@ -2,7 +2,7 @@
 // Imports the free exam sets of a local-content course (content/exams/<course>-<subject>-set-NN.json)
 // into Supabase. Course defaults to onwr. Dry-run by default; pass --apply to write.
 //
-// Usage: node scripts/import-local-exam-sets.mjs [--course=onwr|nesdc|pat|kp] [--apply] [--sets=id1,id2]
+// Usage: node scripts/import-local-exam-sets.mjs [--course=onwr|nesdc|pat|kp|cdd] [--apply] [--sets=id1,id2]
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -17,10 +17,11 @@ const SOURCE_LABELS = {
   nesdc: 'SlothMove: สศช. งานวิเคราะห์นโยบายและแผน (2569)',
   pat: 'SlothMove: กทท. นักวิชาการ 6 กองแผนวิสาหกิจ (2569)',
   kp: 'SlothMove: สอบ ก.พ. ภาค ก ระดับปริญญาตรี',
+  cdd: 'SlothMove: พัฒนากร กรมการพัฒนาชุมชน (2570)',
   police_admin: 'SlothMove: นายสิบตำรวจ สายอำนวยการ (2569)'
 };
 // Exam set ids start with this prefix (police sets are "police-…", not "police_admin-…").
-const ID_PREFIX = { onwr: 'onwr', nesdc: 'nesdc', pat: 'pat', kp: 'kp', police_admin: 'police' };
+const ID_PREFIX = { onwr: 'onwr', nesdc: 'nesdc', pat: 'pat', kp: 'kp', cdd: 'cdd', police_admin: 'police' };
 if (!SOURCE_LABELS[COURSE]) throw new Error(`Unknown course: ${COURSE}`);
 // Police has many sets built by other scripts: only import the sets named with --sets, never a full run.
 if (COURSE === 'police_admin' && !process.argv.some((arg) => arg.startsWith('--sets='))) {

@@ -106,6 +106,11 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/courses/cdd/exams">
+                  พัฒนากร กรมการพัฒนาชุมชน
+                </Link>
+              </li>
+              <li>
                 <Link href="/courses/kp">
                   ภาค ก ก.พ.
                 </Link>

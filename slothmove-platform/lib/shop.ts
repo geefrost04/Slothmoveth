@@ -79,8 +79,8 @@ export const PRODUCTS: ShopProduct[] = [
     downloadName: 'SlothMove-Saraban-All-in-One.pdf',
     cover: { lines: ['ระเบียบ', 'งานสารบรรณ'], layout: 'letter', note: 'ครบทุกฉบับ ในไฟล์เดียว', tabs: ['2526', '2548', '2560', '2564'], stamp: 'ด่วนที่สุด' },
     mockup: {
-      thumb: { src: '/shop/saraban/thumb-info.webp', width: 438, height: 567 },
-      hero: { src: '/shop/saraban/hero-info.webp', width: 1200, height: 853 },
+      thumb: { src: '/shop/saraban/thumb-v2.webp', width: 438, height: 584 },
+      hero: { src: '/shop/saraban/hero-v2.webp', width: 1200, height: 853 },
       pages: [
         { src: '/shop/saraban/info-08.webp', label: 'ชี้บนภาพ แล้วจำเป็นคำสั้น ๆ' },
         { src: '/shop/saraban/info-39.webp', label: 'อายุการเก็บ ไล่ถามทีละข้อ' },
@@ -127,7 +127,8 @@ export const PRODUCTS: ShopProduct[] = [
       { q: 'ถ้าระเบียบแก้อีก จะได้ไฟล์ใหม่ไหม', a: 'ได้ เราอัปเดตไฟล์ในหน้านี้ คนที่ซื้อแล้วกลับมาดาวน์โหลดฉบับใหม่ได้โดยไม่เสียเงินเพิ่ม' },
       { q: 'ส่งต่อไฟล์ให้เพื่อนได้ไหม', a: 'ขอให้ใช้ส่วนตัว ถ้าเพื่อนอยากได้ ชวนมาซื้อในราคาเดียวกัน เพื่อให้เรามีแรงทำของชิ้นต่อไป' }
     ],
-    freeSample: { label: 'ลองอ่านโน้ตสารบรรณบนเว็บฟรีก่อน', href: '/courses/police_admin/saraban/summary' }
+    freeSample: { label: 'ลองอ่านโน้ตสารบรรณบนเว็บฟรีก่อน', href: '/courses/nesdc/saraban/summary' },
+    ogImage: '/og/shop-saraban-v2.png'
   },
   {
     slug: 'onwr-full',
@@ -147,8 +148,8 @@ export const PRODUCTS: ShopProduct[] = [
     downloadName: 'SlothMove-ONWR-Full-Book.pdf',
     cover: { lines: ['สรุปเตรียมสอบ', 'สทนช.'], layout: 'diagram', tint: '#0b6f9c', note: 'ฉบับเต็ม 222 หน้า' },
     mockup: {
-      thumb: { src: '/shop/onwr/thumb.webp', width: 438, height: 584 },
-      hero: { src: '/shop/onwr/hero.webp', width: 1200, height: 853 },
+      thumb: { src: '/shop/onwr/thumb-v2.webp', width: 438, height: 584 },
+      hero: { src: '/shop/onwr/hero-v2.webp', width: 1200, height: 853 },
       pages: [
         { src: '/shop/onwr/p177.webp', label: 'เทียบคู่ กนช. กับคณะกรรมการลุ่มน้ำ' },
         { src: '/shop/onwr/p138.webp', label: 'NPV คิดทีละขั้น พร้อมตาราง' },
@@ -189,7 +190,7 @@ export const PRODUCTS: ShopProduct[] = [
       { q: 'ส่งต่อไฟล์ให้เพื่อนได้ไหม', a: 'ขอให้ใช้ส่วนตัว ถ้าเพื่อนอยากได้ ชวนมาซื้อในราคาเดียวกันได้' }
     ],
     freeSample: { label: 'ลองอ่านโน้ตและทำข้อสอบ สทนช. บนเว็บฟรีก่อน', href: '/courses/onwr' },
-    ogImage: '/og/shop-onwr-full.png'
+    ogImage: '/og/shop-onwr-full-v2.png'
   },
   {
     slug: 'kp-full',
@@ -209,8 +210,8 @@ export const PRODUCTS: ShopProduct[] = [
     downloadName: 'SlothMove-KP-Phak-Kor-3plus1.pdf',
     cover: { lines: ['ก.พ.', 'ภาค ก'], layout: 'diagram', tint: '#0b6f9c', note: 'ชุด 3+1 เล่ม' },
     mockup: {
-      thumb: { src: '/shop/kp/thumb.webp', width: 438, height: 584 },
-      hero: { src: '/shop/kp/hero.webp', width: 1200, height: 853 },
+      thumb: { src: '/shop/kp/thumb-v2.webp', width: 438, height: 584 },
+      hero: { src: '/shop/kp/hero-v2.webp', width: 1200, height: 853 },
       pages: [
         { src: '/shop/kp/p1.webp', label: 'จัดที่นั่ง ใส่เงื่อนไขทีละข้อ' },
         { src: '/shop/kp/p2.webp', label: 'บทสนทนา ดูว่าใครเป็นคนทำ' },
@@ -247,7 +248,7 @@ export const PRODUCTS: ShopProduct[] = [
       { q: 'ส่งต่อไฟล์ให้เพื่อนได้ไหม', a: 'ขอให้ใช้ส่วนตัว ถ้าเพื่อนอยากได้ ชวนมาซื้อในราคาเดียวกันได้' }
     ],
     freeSample: { label: 'ลองอ่านโน้ตและทำข้อสอบ ก.พ. บนเว็บฟรีก่อน', href: '/courses/kp' },
-    ogImage: '/og/shop-kp-full.png'
+    ogImage: '/og/shop-kp-full-v2.png'
   },
   {
     slug: 'cdd-pattanakorn',
@@ -261,7 +262,7 @@ export const PRODUCTS: ShopProduct[] = [
     shortTitle: 'สรุปสอบพัฒนากร ชุด 4 เล่ม',
     subtitle: 'นักวิชาการพัฒนาชุมชนปฏิบัติการ · ครบ 5 หมวดตามประกาศ 18 ธ.ค. 2569 และสอบสัมภาษณ์',
     priceThb: 149,
-    pages: 'PDF 436 หน้า · ชุด 4 เล่ม 4 ไฟล์ · แบบฝึก 566 ข้อพร้อมเฉลยและเหตุผล',
+    pages: 'PDF 435 หน้า · ชุด 4 เล่ม 4 ไฟล์ · แบบฝึก 566 ข้อพร้อมเฉลยและเหตุผล',
     updated: 'ตรวจกับตัวบทและเอกสารทางการ ณ 21 ธ.ค. 2569',
     file: 'cdd-pattanakorn-1.pdf', // the set is sold as 4 files (parts); a single 60 MB file is over the bucket's size limit
     downloadName: 'SlothMove-CDD-Book1-Community-Development.pdf',
@@ -271,10 +272,10 @@ export const PRODUCTS: ShopProduct[] = [
       { label: 'เล่ม 3 กติกางานราชการ', file: 'cdd-pattanakorn-3.pdf', downloadName: 'SlothMove-CDD-Book3-Office-Rules.pdf' },
       { label: 'เล่ม 4 มองไกลถึงวันสอบ', file: 'cdd-pattanakorn-4.pdf', downloadName: 'SlothMove-CDD-Book4-Strategy-and-Interview.pdf' }
     ],
-    cover: { lines: ['สอบพัฒนากร', 'ชุด 4 เล่ม'], layout: 'diagram', tint: '#1f6b4a', note: '436 หน้า' },
+    cover: { lines: ['สอบพัฒนากร', 'ชุด 4 เล่ม'], layout: 'diagram', tint: '#1f6b4a', note: '435 หน้า' },
     mockup: {
-      thumb: { src: '/shop/cdd/thumb.webp', width: 438, height: 584 },
-      hero: { src: '/shop/cdd/hero.webp', width: 1200, height: 853 },
+      thumb: { src: '/shop/cdd/thumb-v2.webp', width: 438, height: 584 },
+      hero: { src: '/shop/cdd/hero-v2.webp', width: 1200, height: 853 },
       pages: [
         { src: '/shop/cdd/p1.webp', label: 'กฎหมายทั้งฉบับในหน้าเดียว ก่อนอ่านรายมาตรา' },
         { src: '/shop/cdd/p2.webp', label: 'รัฐธรรมนูญเป็นผัง เห็นทุกหมวดในภาพเดียว' },
@@ -304,14 +305,15 @@ export const PRODUCTS: ShopProduct[] = [
       'คนที่อ่านกฎหมายไม่ไหว อยากเห็นภาพรวมทั้งฉบับก่อนลงรายมาตรา'
     ],
     faqs: [
-      { q: 'ซื้อแล้วได้อะไร', a: 'ได้ไฟล์ PDF 4 เล่ม รวม 436 หน้า ดาวน์โหลดแยกทีละเล่มจากหน้านี้ได้ทันทีหลังชำระเงิน และกลับมาโหลดซ้ำได้ตลอด' },
+      { q: 'ซื้อแล้วได้อะไร', a: 'ได้ไฟล์ PDF 4 เล่ม รวม 435 หน้า ดาวน์โหลดแยกทีละเล่มจากหน้านี้ได้ทันทีหลังชำระเงิน และกลับมาโหลดซ้ำได้ตลอด' },
       { q: 'ทำไมแบ่ง 4 เล่ม', a: 'ถ้ารวมเป็นไฟล์เดียวจะใหญ่ราว 60 MB เปิดในมือถือช้า แยกเป็น 4 ไฟล์ ไฟล์ละไม่เกิน 26 MB เลขหน้าต่อกันทั้งชุด' },
       { q: 'ข้อมูลเป็นปัจจุบันไหม', a: 'กฎหมายตรวจกับตัวบทฉบับรวมแก้ไขล่าสุด ส่วนตัวเลขเศรษฐกิจ การเมือง และผู้บริหาร เป็นข้อมูล ณ 21 ธ.ค. 2569 ทุกตัวเลขบอกวันที่ไว้ ถ้ามีการแก้ไข เราอัปเดตไฟล์ในหน้านี้ คนที่ซื้อแล้วโหลดฉบับใหม่ได้ฟรี' },
       { q: 'จ่ายเงินช่องทางไหนได้บ้าง', a: 'จ่ายผ่านหน้าชำระเงินของ Stripe รองรับบัตรและ PromptPay' },
       { q: 'ต้องสมัครสมาชิกไหม', a: 'ต้องเข้าสู่ระบบก่อนซื้อ เพื่อผูกสิทธิ์ดาวน์โหลดไว้กับบัญชีของคุณ' },
       { q: 'ส่งต่อไฟล์ให้เพื่อนได้ไหม', a: 'ขอให้ใช้ส่วนตัว ถ้าเพื่อนอยากได้ ชวนมาซื้อในราคาเดียวกันได้' }
     ],
-    ogImage: '/og/shop-cdd-pattanakorn.png'
+    freeSample: { label: 'ลองทำข้อสอบพัฒนากรบนเว็บฟรีก่อน', href: '/courses/cdd/exams' },
+    ogImage: '/og/shop-cdd-pattanakorn-v2.png'
   },
   {
     slug: 'kp-vocab',
@@ -331,8 +333,8 @@ export const PRODUCTS: ShopProduct[] = [
     downloadName: 'SlothMove-KP-Vocab-3000.pdf',
     cover: { lines: ['คำศัพท์', '3,000 คำ'], layout: 'table', tint: '#c2410c', note: 'ของขวัญสมาชิก' },
     mockup: {
-      thumb: { src: '/shop/kp/vocab-thumb.webp', width: 438, height: 584 },
-      hero: { src: '/shop/kp/vocab-hero.webp', width: 1200, height: 853 },
+      thumb: { src: '/shop/kp/vocab-thumb-v2.webp', width: 438, height: 584 },
+      hero: { src: '/shop/kp/vocab-hero-v2.webp', width: 1200, height: 853 },
       pages: [{ src: '/shop/kp/p5.webp', label: 'ทุกคำมีคำอ่าน ความหมาย และประโยคตัวอย่าง' }]
     },
     pitch:
@@ -348,7 +350,7 @@ export const PRODUCTS: ShopProduct[] = [
       { q: 'ใครดาวน์โหลดได้', a: 'สมาชิกที่สมัครถึงวันที่ 15 ธ.ค. 2569 เข้าสู่ระบบด้วยบัญชีเดิมแล้วกดดาวน์โหลดได้เลย' },
       { q: 'ไม่ใช่สมาชิกรุ่นแรก ได้เล่มนี้ไหม', a: 'ได้ เล่มนี้อยู่ในชุดเตรียมสอบ ก.พ. ภาค ก 3+1 เล่ม' }
     ],
-    ogImage: '/og/shop-kp-full.png'
+    ogImage: '/og/shop-kp-full-v2.png'
   }
 ];
 

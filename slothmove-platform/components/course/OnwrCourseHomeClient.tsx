@@ -150,7 +150,6 @@ export function OnwrCourseHomeClient({
     { label: 'ข้อสอบรายหัวข้อ', title: 'ฝึกครบ 9 หัวข้อ', note: 'อ่านโน้ตแล้วทำชุดของหัวข้อนั้น', set: firstOpen(topicSets), done: done(topicSets), href: '#general' }
   ];
   const nextStep = steps.find((step) => !step.done) ?? steps[2];
-  const nextHref = nextStep.href ?? nextStep.set?.href ?? '#general';
   const anyDone = steps.some((step) => step.done);
 
   return (
@@ -187,9 +186,8 @@ export function OnwrCourseHomeClient({
                   </li>
                 ))}
               </ol>
-              <Link href={nextHref} className={styles.pathCta}>
-                {anyDone ? 'ทำต่อ' : 'เริ่ม'} {nextStep.label} ฟรี <b aria-hidden="true">→</b>
-              </Link>
+              <Link href="/courses/onwr/exams" className={styles.pathCta}>ทำข้อสอบ เลือกชุด</Link>
+              <Link href="/shop?exam=onwr" className={styles.pathShop}>อ่านชีท</Link>
             </aside>
           </section>
         </div>

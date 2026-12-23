@@ -40,8 +40,8 @@ export default async function KpMiniMockPage({ params }: { params: Promise<{ exa
       initialData={initialData}
       course={{ id: 'kp', subjectId: 'mini_mock', subjectTitle: 'Mini Mock' }}
       freeCompletionOffer={{
-        catalogHref: '/courses/kp',
-        catalogLabel: 'กลับหน้าคอร์ส ก.พ.',
+        catalogHref: '/courses/kp/exams',
+        catalogLabel: 'กลับไปเลือกชุด',
         nextSet: next && next.id !== examSetId ? {
           href: `/courses/kp/mini-mock/${next.id}`,
           title: next.title,

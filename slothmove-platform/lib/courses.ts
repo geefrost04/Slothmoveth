@@ -117,6 +117,22 @@ export const COURSES: Course[] = [
     subjects: 3,
     questions: 0,
     status: 'ready'
+  },
+  {
+    id: 'cdd',
+    category: 'กรมการพัฒนาชุมชน',
+    updatedAt: '2026-12-22',
+    priority: 100,
+    title: 'พัฒนากร กรมการพัฒนาชุมชน',
+    subtitle: 'กรมการพัฒนาชุมชน',
+    type: 'ข้าราชการพลเรือน · ป.ตรีทุกสาขา',
+    desc: 'ข้อสอบแยกตามหัวข้อในประกาศ 16 ชุด พร้อมเฉลยทุกข้อ',
+    image: '/prakat/cdd-logo.png',
+    fullLink: platformCourseUrl('cdd'),
+    tags: ['พัฒนาชุมชน', 'กฎหมายราชการ', 'จริยธรรม', 'ยุทธศาสตร์ชาติ'],
+    subjects: 16,
+    questions: 255,
+    status: 'ready'
   }
 ];
 

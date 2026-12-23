@@ -72,7 +72,9 @@ const SUBJECT_TITLES: Record<string, string> = {
   pat_mini_mock: 'Mini Mock กทท.',
   // ก.พ. ภาค ก: saved as kp_<topic>
   kp_analytical: 'ความสามารถในการคิดวิเคราะห์', kp_english: 'ภาษาอังกฤษ', kp_civil: 'ความรู้และลักษณะการเป็นข้าราชการที่ดี',
-  kp_mini_mock: 'Mini Mock ก.พ.'
+  kp_mini_mock: 'Mini Mock ก.พ.',
+  // พัฒนากร (CDD): saved as cdd_<topic>
+  cdd_concept: 'แนวคิดและหลักการพัฒนาชุมชน', cdd_dept: 'ความรู้เกี่ยวกับกรมการพัฒนาชุมชน', cdd_constitution: 'รัฐธรรมนูญ พ.ศ. 2560', cdd_stateadmin: 'ระเบียบบริหารราชการแผ่นดิน', cdd_info: 'ข้อมูลข่าวสารของราชการ', cdd_civil: 'ระเบียบข้าราชการพลเรือน', cdd_pdpa: 'คุ้มครองข้อมูลส่วนบุคคล (PDPA)', cdd_procact: 'พ.ร.บ.จัดซื้อจัดจ้าง พ.ศ. 2560', cdd_procreg: 'ระเบียบจัดซื้อจัดจ้าง พ.ศ. 2560', cdd_goodgov: 'บริหารกิจการบ้านเมืองที่ดี', cdd_secrecy: 'การรักษาความลับของทางราชการ', cdd_saraban: 'งานสารบรรณ', cdd_ethics: 'ประมวลจริยธรรมข้าราชการพลเรือน', cdd_cddethics: 'จริยธรรมกรมการพัฒนาชุมชน', cdd_strategy: 'ยุทธศาสตร์ชาติ แผน และนโยบายรัฐบาล', cdd_current: 'เศรษฐกิจ สังคม และการเมือง'
 };
 const ONWR_TOPIC_IDS = new Set(['org', 'admin', 'rules', 'policy', 'masterplan', 'monitoring', 'project', 'meeting', 'wateract']);
 function isOnwrSubject(subjectId: string) {
@@ -132,6 +134,8 @@ function normalizeAttemptSubject(attempt: Pick<AttemptRow, 'subject_id' | 'quiz_
   if (attempt.quiz_id.startsWith('kp-mini_mock-')) return 'kp_mini_mock';
   const kpSet = attempt.quiz_id.match(/^kp-([a-z]+)-set-\d{2}$/);
   if (kpSet) return `kp_${kpSet[1]}`;
+  const cddSet = attempt.quiz_id.match(/^cdd-([a-z]+)-set-\d{2}$/);
+  if (cddSet) return `cdd_${cddSet[1]}`;
   return attempt.subject_id;
 }
 
@@ -142,6 +146,7 @@ function summarizeAttempts(groupAttempts: AttemptRow[]) {
 }
 
 function getPracticeHref(subjectId: string, examSetId?: string | null) {
+  if (subjectId.startsWith('cdd_')) return `/courses/cdd/${subjectId.slice('cdd_'.length)}/exams/${examSetId ?? `cdd-${subjectId.slice('cdd_'.length)}-set-01`}`;
   if (examSetId?.startsWith('kp-mini_mock-')) return `/courses/kp/mini-mock/${examSetId}`;
   const kpSet = examSetId?.match(/^kp-([a-z]+)-set-\d{2}$/);
   if (kpSet) return `/courses/kp/${kpSet[1]}/exams/${examSetId}`;

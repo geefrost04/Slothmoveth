@@ -1,4 +1,5 @@
 import { getSupabaseServer } from './supabase-server';
+import { localCourseSets, localExamBundle } from './local-exam-preview';
 
 export type ExamSetData = {
   id: string;
@@ -73,6 +74,27 @@ export async function getPublishedExamCatalog(
   }) as CatalogExamSet[];
 }
 
+export type CourseExamSet = {
+  id: string;
+  subject_id: string;
+  title: string;
+  duration_minutes: number | null;
+  total_questions: number;
+};
+
+/** Every published set of a course in one query, for the page that lists them all. */
+export async function getPublishedCourseSets(courseId: string): Promise<CourseExamSet[]> {
+  const supabase = await getSupabaseServer();
+  const { data, error } = await supabase
+    .from('exam_sets')
+    .select('id,subject_id,title,duration_minutes,total_questions')
+    .eq('course_id', courseId)
+    .eq('is_published', true);
+
+  if (error) throw new Error(`Unable to load course exam sets: ${error.message}`);
+  return data?.length ? data : localCourseSets(courseId);
+}
+
 export type ExamAccessSummary = CatalogExamSet & { canAccess: boolean };
 
 export async function getExamAccessSummary(examSetId: string): Promise<ExamAccessSummary | null> {
@@ -85,7 +107,10 @@ export async function getExamAccessSummary(examSetId: string): Promise<ExamAcces
     .maybeSingle();
 
   if (error) throw new Error(`Unable to load exam access: ${error.message}`);
-  if (!data) return null;
+  if (!data) {
+    const local = localExamBundle(examSetId);
+    return local ? { ...local.examSet, access_type: 'free', product_id: null, price: 0, canAccess: true } : null;
+  }
 
   const { data: canAccess, error: accessError } = await supabase.rpc('can_access_exam_set', {
     target_exam_set_id: examSetId
@@ -102,6 +127,7 @@ export async function getExamAccessSummary(examSetId: string): Promise<ExamAcces
 
 export async function getPublishedExamBundle(examSetId: string): Promise<ExamBundle | null> {
   const supabase = await getSupabaseServer();
+  const local = localExamBundle(examSetId);
 
   const [examResponse, mappingsResponse] = await Promise.all([
     supabase
@@ -117,6 +143,7 @@ export async function getPublishedExamBundle(examSetId: string): Promise<ExamBun
       .order('position')
   ]);
 
+  if (examResponse.error && local) return local;
   if (examResponse.error) throw new Error(`Unable to load exam set ${examSetId}: ${examResponse.error.message}`);
   if (!examResponse.data) return null;
   if (mappingsResponse.error) throw new Error(`Unable to load exam mappings ${examSetId}: ${mappingsResponse.error.message}`);

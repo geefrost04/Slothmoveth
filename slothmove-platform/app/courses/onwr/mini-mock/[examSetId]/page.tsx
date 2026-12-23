@@ -40,8 +40,8 @@ export default async function OnwrMiniMockPage({ params }: { params: Promise<{ e
       initialData={initialData}
       course={{ id: 'onwr', subjectId: 'mini_mock', subjectTitle: 'Mini Mock' }}
       freeCompletionOffer={{
-        catalogHref: '/courses/onwr',
-        catalogLabel: 'กลับหน้าคอร์ส สทนช.',
+        catalogHref: '/courses/onwr/exams',
+        catalogLabel: 'กลับไปเลือกชุด',
         nextSet: next && next.id !== examSetId ? {
           href: `/courses/onwr/mini-mock/${next.id}`,
           title: next.title,
